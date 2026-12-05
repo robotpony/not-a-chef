@@ -39,17 +39,19 @@ Optional: 1 cup each large diced celeriac and turnip.
 
 ## Method
 
-Heat fat in a wide, heavy pot over medium-high. Brown the floured meat in batches without [[Crowding the pan|crowding]], about 4 minutes per side. Set aside.
+**Brown the meat.** Heat fat in a wide, heavy pot over medium-high. Brown the floured meat in batches without [[Crowding the pan|crowding]], about 4 minutes per side. Set aside.
 
-Reduce heat to medium. Add onion and cook until soft and translucent, about 8 minutes. Add garlic and bell pepper; cook 2 more minutes.
+Or oven-roast it, which is easier and browns more evenly: season the cubes with salt and pepper, toss in a little oil, and let them rest while the oven heats to 233°C (450°F). Spread them on a sheet pan in one layer and roast until well browned on the top side. A short, hot blast is enough; the meat finishes in the stew. Keep the pan drippings and add them with the meat.
 
-Stir in paprika and caraway. Add tomatoes and cook until they break down slightly, about 3 minutes.
+**Build the base.** Reduce heat to medium. Add onion and cook until soft and translucent, about 8 minutes. Add garlic and bell pepper; cook 2 more minutes.
 
-Add wine and scrape up any browned bits. Add stock, bay leaves, and browned meat. Bring to a simmer.
+**Bloom the spices.** Stir in paprika and caraway. Add tomatoes and cook until they break down slightly, about 3 minutes.
 
-Cover and cook on low for 1 hour. Add potatoes, carrots, and optional root vegetables. Continue cooking until vegetables are tender and the stew is thick, 30–45 more minutes.
+**Deglaze and simmer.** Add wine and scrape up any browned bits. Add stock, bay leaves, and browned meat. Bring to a simmer.
 
-Season with salt and pepper. Remove bay leaves.
+**Add the vegetables.** Cover and cook on low for 1 hour. Add potatoes, carrots, and optional root vegetables. Continue cooking until vegetables are tender and the stew is thick, 30–45 more minutes.
+
+**Finish.** Season with salt and pepper. Remove bay leaves.
 
 ## To serve
 
@@ -61,10 +63,11 @@ With egg noodles, sour cream, and crusty bread. The stew deepens overnight.
 
 From a prep-day session, we substituted sherry and fennel (for the wine and caraway), and added a large bowl of sliced mushrooms. Browning sauce added depth, but can be sweet.
 
-### Simplified goulash with dried mushrooms
+### Oven-roasted pork goulash with dried mushrooms
 
-From another prep day, cleaned the pantry using white onions and dried mushrooms. 233C for the seasoned pork in the oven was perfect. The simpler version was still great.
+Smokier and earthier, from smoked paprika, ancho and dried mushrooms. Oven-roast the seasoned pork at 233°C (450°F) as above. Cook the onions with the spices: crushed fennel and coriander, sweet and smoked paprika, ground ancho, salt and pepper. Add soaked dried mushrooms, garlic, carrot and celery. [[Deglaze]] with white wine, then stir in tomato paste. Add beef stock (from paste), homemade chicken stock, and the strained mushroom soaking water. Finish with 1 tablespoon browning sauce, and salt and [[MSG]] to taste.
 
 ## Notes
 
 - Pork shoulder is more forgiving than chuck; equally good result.
+- Oven-roasting the meat skips the flour and the batch browning, and the drippings carry the browned flavour into the pot. Don't leave them on the pan.
