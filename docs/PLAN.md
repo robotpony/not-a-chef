@@ -16,6 +16,7 @@ Ideas:
 - Make-ahead and storage: an optional `## Make ahead` section in `FORMAT.md`, or a convention inside Notes.
 - "Previously" on Food Log months: the same month in earlier years.
 - "Surprise me": a random recipe, from the recipe index.
+- Saved batches: the site keeps each copied ingredient set as an instance of the recipe, to track how it changes and how each batch turned out. Builds on the copy button below; needs storage, which Fugu defers on purpose (reader-side change tracking, `SPEC.md` §10).
 - PDF output of the cookbook, from the Hugo build or a separate tool (from README's old goals, 2026-11-08).
 
 When a page needs it (fences are specced in hugo-warped, `themes/hugo-warped/fences/`):
@@ -27,4 +28,14 @@ When a page needs it (fences are specced in hugo-warped, `themes/hugo-warped/fen
 
 When Fugu lands it (`themes/fugu/PLAN.md`; bump and check each):
 
+- Copy ingredients (asked 2026-12-06; not yet sent, fugu-agent wasn't running): a copy button on every ingredient list that puts the whole set on the clipboard as shown, at the current scale and units. On a percentage table each line keeps its percentage. The use is pasting a cook's actual batch into notes. Proposed text, a Markdown list that reads cleanly in Obsidian:
+
+  ```
+  Country loaf · 2026-12-06 · scaled to 750 g AP flour
+  - 750 g AP flour (100%)
+  - 540 g water (72%)
+  - 15 g salt (2%)
+  ```
+
+  Regular lists get the same button and format (without percentages, with the scale as "×1.5" or the servings), so the two kinds behave alike. Groups keep their labels as plain lines.
 - The validator (a Fugu feature, after 1.0): run it over all recipes and file each discrepancy as a spec or content bug.
