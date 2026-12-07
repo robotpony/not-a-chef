@@ -28,7 +28,7 @@ When a page needs it (fences are specced in hugo-warped, `themes/hugo-warped/fen
 
 When Fugu lands it (`themes/fugu/PLAN.md`; bump and check each):
 
-- Copy ingredients (asked 2026-12-06; not yet sent, fugu-agent wasn't running): a copy button on every ingredient list that puts the whole set on the clipboard as shown, at the current scale and units. On a percentage table each line keeps its percentage. The use is pasting a cook's actual batch into notes. Proposed text, a Markdown list that reads cleanly in Obsidian:
+- Copy ingredients (asked 2026-12-06, sent to fugu-agent 2026-12-07): a copy button on every ingredient list that puts the whole set on the clipboard as shown, at the current scale and units. On a percentage table each line keeps its percentage. The use is pasting a cook's actual batch into notes. Proposed text, a Markdown list that reads cleanly in Obsidian:
 
   ```
   Country loaf · 2026-12-06 · scaled to 750 g AP flour
