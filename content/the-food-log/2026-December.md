@@ -5,13 +5,42 @@ date: 2026-12-01
 
 Batch cooking for salads and soups to start the month: marinated chicken frozen and then baked, and sale chicken thighs and legs braised in soy, sake and Japanese BBQ sauce, then portioned at 125 g. Saturday's cooking day is another goulash, with plain pork this time and the dried mushrooms braised separately as their own test, plus pork sausage for the freezer.
 
-## Cooking day: Saturday, December 5th #todo 
 
-1. [ ] Goulash → pork, no mushrooms, but test mushroom braise
+## Sunday, December 6th
+
+Ideas:
+
+- A rice/chicken dish built in layers [1](https://www.youtube.com/watch?v=zpbZFhaRnbA)
+- Carrot pasta NYT top dish [1](https://www.youtube.com/watch?v=PgfeKuhy0f0)
+## Cooking day: Saturday, December 5th 
+
+### Prep for freezer #todo 
+
+1. [x] Goulash → pork, no mushrooms, but test mushroom braise
 2. [x] Braised dried mushrooms (test in a separate dish)
-3. [ ] Pork sausage for the freezer (using [[Breakfast sausage]] sheet)
+3. [x] Pork sausage for the freezer (using [[Breakfast sausage]] sheet)
 	- → as sausage blocks? or delis?
 4. [x] Soup stock → 4 carcases
+
+
+### Mushroom braise worked well:
+- 3 cups dried, whole crimini
+- 2 cups of chicken braise (from yesterday), strained, fat removed
+- 1 cup water
+
+Braised in oven 20 minutes, soaked in fridge for another 2 hours. Sliced, and added to goulash aromatics.
+
+### Goulash was good
+
+- added salt, garlic powder
+- froze before fully seasoning
+- ate 2 bowls: meat was tender, flavours solid (possible needs: acid, and 10% less cook time)
+- slightly under-oomph (maybe salt?)
+
+### Pork sausage 
+
+- used more sugar than normal
+- did not have sage on hand
 
 ## Week of December 1st
 
