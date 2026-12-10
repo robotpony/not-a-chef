@@ -5,34 +5,34 @@ source: original
 date: 2026-12-09
 cuisine: Canadian
 servings:
-portions: ~500 g
+portions: ~300 g
 prep_time: 10 min
 cook_time:
 total_time: 10 min, plus overnight
 aka:
 description: A thick, mildly spicy cheddar sour cream dip for ridged chips.
 draft: true
-working_on: Finding the sour cream to Cheez Whiz ratio, starting at 4:1, and keeping it thick.
+working_on: Testing 1.5:1 sour cream to Cheez Whiz, with citric acid for tang.
 ---
 
 ## Mechanic
 
-The dip is **4 : 1 sour cream to Cheez Whiz** by weight. The store-bought version stays thick with starch and gelatin; here, full-fat sour cream and an overnight rest do the work. Anything wet thins it, so squeeze the jalapeños dry and stir gently. The dried peppers and parsley soak up a little moisture as they sit.
+The dip is **1.5 : 1 sour cream to Cheez Whiz** by weight. The store-bought version stays thick with starch and gelatin; here, full-fat sour cream and an overnight rest do the work. Anything wet thins it, so drain the jalapeños well and stir gently. The dried peppers and parsley soak up a little moisture as they sit.
 
 ## Ingredients
 
-- 400 g (2 cups) full-fat sour cream, cold
-- 100 g (⅓ cup) Cheez Whiz, room temperature
-- 30 g (2 tbsp) pickled jalapeños, finely diced and squeezed dry
+- 150 g full-fat sour cream, cold
+- 100 g Cheez Whiz, room temperature
+- 30 g (2 tbsp) pickled jalapeños, finely diced
 - 3 g (1 tbsp) dried red bell pepper flakes
 - 1 g (1 tbsp) dried parsley
 - 2 g (1 tsp) onion powder
 - 1 g (½ tsp) garlic powder
 - 1–2 g (½ tsp) paprika
-- A pinch of turmeric, for colour
-- 2–4 g (½–1 tsp) MSG
-- 1–2 g (¼ tsp) sugar
-- 2 g (½ tsp) kosher salt, plus more to taste
+- 1 g turmeric, for colour
+- 4 g MSG
+- 1–2 g sugar or maple syrup
+- 1 g citric acid
 
 ## Method
 
@@ -50,6 +50,6 @@ Cold, with ridged potato chips.
 
 ## Notes
 
-- If it's still too loose, replace 100 g of the sour cream with cream cheese, beaten into the Whiz first.
+- If it's still too loose, replace 50 g of the sour cream with cream cheese, beaten into the Whiz first.
 - For more heat, add a spoon of the jalapeño brine or a pinch of cayenne; the brine thins it, so go slowly.
 - Finely minced fresh red pepper, patted dry, can stand in for the dried flakes.

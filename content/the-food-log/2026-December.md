@@ -15,7 +15,7 @@ Had mulled wine at the Christmas market today, and added a version of their reci
 
 ### #win-the-fridge this week
 
-- sour cream + jalapeños + cheese spread 
+- sour cream + jalapeños + cheese spread → hela cheese dip 
 
 ## Sunday, December 6th
 
