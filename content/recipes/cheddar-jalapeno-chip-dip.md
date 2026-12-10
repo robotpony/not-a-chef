@@ -12,27 +12,29 @@ total_time: 10 min, plus overnight
 aka: Heluva Good! jalapeño cheddar dip copycat
 description: A thick, mildly spicy cheddar sour cream dip for ridged chips.
 draft: true
-working_on: Less Whiz and turmeric (the original is pale), and equal onion and garlic.
+working_on: Back to 4:1, with nutritional yeast and salt for the cheesy taste instead of more Whiz.
 ---
 
 A copycat of [Heluva Good! jalapeño cheddar dip](https://heluvagood.com/products/Jalapeno-Cheddar-Dip), which we can't get here anymore.
 
 ## Mechanic
 
-The dip is **1.5 : 1 sour cream to Cheez Whiz** by weight. The store-bought version stays thick with starch and gelatin; here, full-fat sour cream and an overnight rest do the work. Anything wet thins it, so drain the jalapeños well and stir gently. The dried peppers and parsley soak up a little moisture as they sit.
+The dip is **4 : 1 sour cream to Cheez Whiz** by weight. The original is mostly seasoned sour cream, with cheddar under 2% on the label, so more Whiz only turns it orange. The cheesy taste comes from salt, MSG, and nutritional yeast (the label's yeast extract), and the turmeric and paprika are only for a pale colour. The store-bought version stays thick with starch and gelatin; here, full-fat sour cream and an overnight rest do the work. Anything wet thins it, so drain the jalapeños well and stir gently. The dried peppers and parsley soak up a little moisture as they sit.
 
 ## Ingredients
 
-- 150 g full-fat sour cream, cold
-- 100 g Cheez Whiz, room temperature
+- 200 g full-fat sour cream, cold
+- 50 g Cheez Whiz, room temperature
 - 30 g (2 tbsp) pickled jalapeños, finely diced
 - 3 g (1 tbsp) dried red bell pepper flakes
 - 1 g (1 tbsp) dried parsley
-- 2 g (1 tsp) onion powder
+- 2–4 g (1–2 tsp) nutritional yeast
+- 1 g (½ tsp) onion powder
 - 1 g (½ tsp) garlic powder
-- 1–2 g (½ tsp) paprika
-- 1 g turmeric, for colour
-- 4 g MSG
+- A pinch of paprika
+- A pinch of turmeric
+- 2 g (½ tsp) kosher salt
+- 3 g MSG
 - 1–2 g sugar or maple syrup
 - 1 g citric acid (optional, can add some jalapeño pickling liquid instead)
 
@@ -42,7 +44,7 @@ Stir the Cheez Whiz in a bowl until smooth and loose. Add about a quarter of the
 
 Fold in the rest of the sour cream, the jalapeños, and all the dry ingredients. Stop as soon as the colour is even; overmixing thins sour cream.
 
-Taste on a chip, not a spoon, since the chip adds salt. Add MSG if it's flat. If you used citric acid, balance its sourness with the sugar.
+Taste on a chip, not a spoon, since the chip adds salt. Add salt or MSG if it's flat. If you used citric acid, balance its sourness with the sugar.
 
 Cover and refrigerate overnight. It should hold a peak on a ruffled chip without dripping.
 
