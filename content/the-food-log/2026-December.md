@@ -18,10 +18,16 @@ Had mulled wine at the Christmas market today, and added a version of their reci
 1. [[Cheddar jalapeño chip dip]]: sour cream + jalapeños + cheese spread → a copy of [Heluva Good! jalapeño cheddar dip](https://heluvagood.com/products/Jalapeno-Cheddar-Dip), out of stock here
 	- *uses up old sour cream and some older pickled jalapeños* 
 	- ran a test, is pretty good + close
-	- too much whiz (the original is pale, see the product photo)
+	- too much whiz (the original is pale, see the photo)
 	- less turmeric (re: colour)
 	- spices are good, but maybe strong (onion == garlic next time)
 	- citric acid is easy to get wrong, but balance with sugar (which I forgot initially)
+
+![A tub of Heluva Good! jalapeño cheddar dip, pale cream with green and red flecks, with a ridged chip dipping in](/images/food-log/2026-heluva-good-jalapeno-cheddar-dip.png)
+
+### Links
+
+- [One pot lasagne](https://www.youtube.com/watch?v=8h9GlC-5sbk)
 
 ## Sunday, December 6th
 
