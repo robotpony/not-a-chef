@@ -32,7 +32,7 @@ The dip is **1.5 : 1 sour cream to Cheez Whiz** by weight. The store-bought vers
 - 1 g turmeric, for colour
 - 4 g MSG
 - 1–2 g sugar or maple syrup
-- 1 g citric acid
+- 1 g citric acid (optional, can add some jalapeño pickling liquid instead)
 
 ## Method
 
@@ -40,7 +40,7 @@ Stir the Cheez Whiz in a bowl until smooth and loose. Add about a quarter of the
 
 Fold in the rest of the sour cream, the jalapeños, and all the dry ingredients. Stop as soon as it's evenly orange; overmixing thins sour cream.
 
-Taste on a chip, not a spoon, since the chip adds salt. Add salt or MSG if it's flat.
+Taste on a chip, not a spoon, since the chip adds salt. Add MSG if it's flat.
 
 Cover and refrigerate overnight. It should hold a peak on a ruffled chip without dripping.
 
