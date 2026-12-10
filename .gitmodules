@@ -8,5 +8,5 @@
 	branch = main
 [submodule "themes/hugo-warped"]
 	path = themes/hugo-warped
-	url = https://github.com/robotpony/hugo-warped
+	url = git@github.com:robotpony/hugo-warped.git
 	branch = main
