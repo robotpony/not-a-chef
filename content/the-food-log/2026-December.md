@@ -2,9 +2,20 @@
 title: December 2026
 date: 2026-12-01
 ---
-
 Batch cooking for salads and soups to start the month: marinated chicken frozen and then baked, and sale chicken thighs and legs braised in soy, sake and Japanese BBQ sauce, then portioned at 125 g. Saturday's cooking day is another goulash, with plain pork this time and the dried mushrooms braised separately as their own test, plus pork sausage for the freezer.
 
+
+## Wednesday, December 9th
+
+Had mulled wine at the Christmas market today, and added a version of their recipe as a draft. Thought about a few other foods:
+
+- mushroom soup (bought some dried mushrooms)
+- split pea needs to be on the menu this month
+- and need to get beef stocks going
+
+### #win-the-fridge this week
+
+- sour cream + jalapeños + cheese spread 
 
 ## Sunday, December 6th
 
