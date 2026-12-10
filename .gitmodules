@@ -4,7 +4,7 @@
 	branch = main
 [submodule "themes/fugu"]
 	path = themes/fugu
-	url = https://github.com/robotpony/hugo-theme-fugu.git
+	url = git@github.com:robotpony/hugo-theme-fugu.git
 	branch = main
 [submodule "themes/hugo-warped"]
 	path = themes/hugo-warped
