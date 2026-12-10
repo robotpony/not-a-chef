@@ -15,7 +15,13 @@ Had mulled wine at the Christmas market today, and added a version of their reci
 
 ### #win-the-fridge this week
 
-- sour cream + jalapeños + cheese spread → hela cheese dip 
+1. [[Cheddar jalapeño chip dip]]: sour cream + jalapeños + cheese spread → a copy of [Heluva Good! jalapeño cheddar dip](https://heluvagood.com/products/Jalapeno-Cheddar-Dip), out of stock here
+	- *uses up old sour cream and some older pickled jalapeños* 
+	- ran a test, is pretty good + close
+	- too much whiz (the original is pale, see the product photo)
+	- less turmeric (re: colour)
+	- spices are good, but maybe strong (onion == garlic next time)
+	- citric acid is easy to get wrong, but balance with sugar (which I forgot initially)
 
 ## Sunday, December 6th
 

@@ -9,11 +9,13 @@ portions: ~300 g
 prep_time: 10 min
 cook_time:
 total_time: 10 min, plus overnight
-aka:
+aka: Heluva Good! jalapeño cheddar dip copycat
 description: A thick, mildly spicy cheddar sour cream dip for ridged chips.
 draft: true
-working_on: Testing 1.5:1 sour cream to Cheez Whiz, with citric acid for tang.
+working_on: Less Whiz and turmeric (the original is pale), and equal onion and garlic.
 ---
+
+A copycat of [Heluva Good! jalapeño cheddar dip](https://heluvagood.com/products/Jalapeno-Cheddar-Dip), which we can't get here anymore.
 
 ## Mechanic
 
@@ -38,9 +40,9 @@ The dip is **1.5 : 1 sour cream to Cheez Whiz** by weight. The store-bought vers
 
 Stir the Cheez Whiz in a bowl until smooth and loose. Add about a quarter of the sour cream and stir until no streaks remain.
 
-Fold in the rest of the sour cream, the jalapeños, and all the dry ingredients. Stop as soon as it's evenly orange; overmixing thins sour cream.
+Fold in the rest of the sour cream, the jalapeños, and all the dry ingredients. Stop as soon as the colour is even; overmixing thins sour cream.
 
-Taste on a chip, not a spoon, since the chip adds salt. Add MSG if it's flat.
+Taste on a chip, not a spoon, since the chip adds salt. Add MSG if it's flat. If you used citric acid, balance its sourness with the sugar.
 
 Cover and refrigerate overnight. It should hold a peak on a ruffled chip without dripping.
 
