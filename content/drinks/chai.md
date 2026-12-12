@@ -58,6 +58,10 @@ Put the spices, lightly crushed, into a tea ball or filter with the tea. Pour ov
 ### Iced
 Froths without the stove-side boil-overs. Make the spiced tea as above but stop before the milk: simmer the spices, simmer the tea, then strain and chill. For each glass, shake 250 ml of the cold spiced tea with 30 ml cream, 1 tsp sugar, and ice until it foams, then pour over fresh ice.
 
+### Batch concentrate
+
+For a week of chai on hand, brew the spiced tea strong and pour it over ice to make a 2 L jug of plain concentrate; the recipe is in [[Subtle tea]]. Use it in place of the simmered spiced tea: finish with the milk boil-overs for hot, or shake it as for iced.
+
 ## Notes
 
 - Scottish breakfast tea is the go-to; strong enough to stand up to the spice and milk.
