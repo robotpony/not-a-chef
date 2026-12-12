@@ -22,11 +22,12 @@ What the automated checks can't see. Run `/preview`, then on a phone and in a de
 - [x] In Obsidian: click a `[[Title]]` link in a recipe, with Space Command's "Resolve wiki links by page title" on.
 - [ ] `/image-add` with one real phone photo: it lands upright, and `exiftool` shows no GPS.
 
-## Iced tea and iced chai #todo
+## Workflow ideas #todo
 
-From the iced tea merge, 2026-11-12.
-
-- [x] [[Chai]] › Iced: I guessed the per-glass amounts (250 ml spiced tea, 30 ml cream, 1 tsp sugar, shaken). Correct them to what you use.
+- [ ] **Food log TODOs show up in Space Command.** Open items in the food log carry `#todo` (five tagged 2026-12-12). `/food-log-summary` lists any open `#todo` lines in the month it summarizes, and older months' plain "TODO" notes get tagged or cleared when one is touched.
+- [ ] **A glossary pass at publish time.** `/publish` prints the count from `make glossary-check` without blocking, so suggestions get handled in small batches instead of piling up in new food log months (8 today).
+- [ ] **Every draft says what's next.** `make drafts` or `/lint` flags a draft with an empty `working_on`, so its banner has something to say. Subtle tea and Mulled wine are empty today.
+- [ ] **One blueprint a month.** 27 of the 33 test kitchen pages are method and blueprint pages. Choose one blueprint a month to cook through and promote; muesli is the easiest place to start.
 
 ## Deferred by Bruce
 

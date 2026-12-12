@@ -13,6 +13,7 @@ A family cookbook: a Hugo site, the Fugu theme over Blowfish, at https://bruce-l
 | Visual design | `mockups/STYLE.md` (ratified), `mockups/COMPONENTS.md` (every component tried) |
 | Fence and glossary specs | `themes/hugo-warped/` (pinned submodule) |
 | Work to do, questions for Bruce | `docs/PLAN.md`, `docs/REVIEW.md` |
+| What the site needs to build and deploy, and why | `docs/LIBRARIES.md` |
 | Tools | each tool's `--help` (`tools/publish.sh help`) |
 
 ## Who owns what
