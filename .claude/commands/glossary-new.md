@@ -15,7 +15,7 @@ For each term:
 5. **Write the definition** as the file's body, under frontmatter of `title`, `also` (if any), `params: {kind: ingredient}` (only for something you buy; never a top-level `kind`) and `date` (today):
    - The first sentence is the hover and the start of `index.json`'s `def`: it has to stand alone, say what the thing is, and stay under about 200 characters.
    - One or two more sentences at most: what it does in cooking, what it tastes like, how it's sold, or the stand-in a home cook can find.
-   - Canadian English, metric with imperial where a quantity matters, plain and practical. The voice is the recipes': instructional, no stories (`~/.claude/skills/recipe-writing/SKILL.md`).
+   - Canadian English, metric with imperial where a quantity matters, plain and practical. The voice is the recipes': instructional, no stories (`.claude/skills/recipe-writing/SKILL.md`).
    - Facts you can check. If unsure of one, leave it out rather than guess, and say so in the review note.
 6. **Build** with `hugo --quiet -d <scratchpad>/build`. Fix any glossary warning it prints for the new file (duplicate-key, aliases-not-also).
 

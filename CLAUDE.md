@@ -26,7 +26,7 @@ A family cookbook: a Hugo site, the Fugu theme over Blowfish, at https://bruce-l
 
 - Questions about the collection (gaps, overlap, metadata): read `public/recipes/index.json` first. `hugo --quiet` refreshes it.
 - Visual or layout work: read `mockups/STYLE.md` (or `style.html`) first, and check `COMPONENTS.md` before building a component. Update both when a decision lands.
-- Writing or editing a recipe: load the `recipe-writing` skill. Essays: `docs/FORMAT.md` §Essays.
+- Writing or editing a recipe: load the `recipe-writing` skill (`.claude/skills/recipe-writing/`, kept in this repo so every machine has it). Essays: `docs/FORMAT.md` §Essays.
 - Wiki links (`[[Title]]`) resolve by frontmatter title, not filename.
 
 ## Commands

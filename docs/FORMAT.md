@@ -71,7 +71,7 @@ Avoid em-dashes.
 
 ## Recipes
 
-Instructional voice, not storytelling; the full style guide is the `recipe-writing` skill (`~/.claude/skills/recipe-writing/SKILL.md`), including the bold lead phrase on each method step.
+Instructional voice, not storytelling; the full style guide is the `recipe-writing` skill (`.claude/skills/recipe-writing/SKILL.md`), including the bold lead phrase on each method step.
 
 - **Mechanic**: one paragraph, when a ratio or a non-obvious technique drives the result. Bold the key ratio. It opens the recipe as a callout above Ingredients (`recipeSidebar` leaves it out).
 - **Method** is prose, not an ordered list.
