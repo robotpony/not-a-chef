@@ -26,6 +26,8 @@ The cookbook theme, a git submodule in `themes/fugu/` ([hugo-theme-fugu](https:/
 
 The base theme under Fugu, a git submodule in `themes/blowfish/` ([docs](https://blowfish.page)). Fugu overrides most of its layouts, since none matched the settled design (`mockups/STYLE.md`); what's left from Blowfish is the base page shell and CSS, anything neither Fugu nor this repo overrides, and the vendored Fuse.js.
 
+**Version:** pinned at the `v3.12.0` tag (2026-12-04), which supports Hugo 0.168.0 to 0.171.0. Move it with Fugu, following `themes/fugu/docs/blowfish.md` "Moving to a new Blowfish".
+
 ### Fuse.js
 
 Fuzzy search, vendored by Blowfish (`themes/blowfish/assets/lib/fuse/`, v7.5.0 at the pinned submodule). Fugu's `partials/head.html` loads it, and `themes/fugu/assets/js/search.js` searches the site's index with it, pinned pages first.
