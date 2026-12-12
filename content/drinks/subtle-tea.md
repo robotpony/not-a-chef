@@ -20,6 +20,7 @@ glass: rocks
 fill: [latte]
 ice: true
 ---
+This is a nice winter drink that can be served warm or cold. I don't love eggnog, but I love the warming spices. Chai uses the same types of warming spices and is 100% less eggy.
 
 ## Mechanic
 
@@ -42,7 +43,7 @@ The concentrate is brewed hot and strong, then poured straight over ice. The ice
 - 30 ml (1 oz) rum
 - 15 ml (½ oz) simple syrup
 - 90 ml (3 oz) chai concentrate
-- Cream, to top
+- Cream (or cream substitute), to top
 - Ice
 
 ## Method
