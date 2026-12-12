@@ -22,12 +22,14 @@ Had mulled wine at the Christmas market today, and added a version of their reci
 	- less turmeric (re: colour)
 	- spices are good, but maybe strong (onion == garlic next time)
 	- citric acid is easy to get wrong, but balance with sugar (which I forgot initially)
+		- hint: I added too much citric acid. I'll retest without it with the other adjustments.
 
 ![A tub of Heluva Good! jalapeño cheddar dip, pale cream with green and red flecks, with a ridged chip dipping in](/images/food-log/2026-heluva-good-jalapeno-cheddar-dip.png)
-
 ### Links
 
 - [One pot lasagne](https://www.youtube.com/watch?v=8h9GlC-5sbk)
+- "Hot dish" [1](https://www.youtube.com/watch?v=bilv8DYcAsw) → VLQ recipes, but a lineage I didn't know about
+- Turkey leg technique [1](https://www.youtube.com/watch?v=Af7BDSdJ_yQ)
 
 ## Sunday, December 6th
 
