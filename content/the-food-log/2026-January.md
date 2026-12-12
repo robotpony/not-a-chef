@@ -14,8 +14,8 @@ _Post-holidays grind (fresher foods)_
 We had some Indian food this week that has me wanting to add a few dishes to my book:
 
 - some forms of dal → [[Dal tadka]]
-- paratha (bread) for dipping (Ethan has a great video recipe for this)
-- homemade yogurt, seasoned
+- [ ] paratha (bread) for dipping (Ethan has a great video recipe for this) #todo
+- [ ] homemade yogurt, seasoned #todo
 
 ## Wednesday, January 14th
 

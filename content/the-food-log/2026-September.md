@@ -59,8 +59,8 @@ This week's menu:
 - [Enchilada pie](https://www.goodhousekeeping.com/food-recipes/a43480219/enchilada-pie-recipe/)
 - [Chicken curry](https://www.goodhousekeeping.com/food-recipes/a7386/chicken-curry/) (simplified recipe, but likely good weeknight meal)
 - [Chicken pho](https://www.goodhousekeeping.com/food-recipes/a29760153/instant-pot-chicken-pho-recipe/)
-- TODO: Chutney recipes
-- TODO: Dry vindaloo spice blend (write it up; offer it in [[Vindaloo wing sauce]] as an alternative to the paste)
+- [ ] Chutney recipes #todo
+- [ ] Dry vindaloo spice blend (write it up; offer it in [[Vindaloo wing sauce]] as an alternative to the paste) #todo
 
 Do a deep dive on [mennonitegirlscancook](http://www.mennonitegirlscancook.ca/) and [The Woks of Life](https://thewoksoflife.com/)
 
