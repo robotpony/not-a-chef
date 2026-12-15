@@ -10,8 +10,10 @@ total_time: 70 min
 aka: Roasted garlic mash
 description: "Mash made from baked potatoes, skins and all, with a head of garlic roasted in the same oven and butter, olive oil, or both."
 draft: true
-working_on: Tested once with Yukon Golds (2026-12-14). Next, the oil-to-butter split.
+working_on: Tested once with Yukon Golds (2026-12-14), and it worked well.
 ---
+
+These are some of the best mashed potatoes we've had in a while, and they're a bit less effort than boiled mashed potatoes.
 
 ## Mechanic
 
@@ -22,7 +24,8 @@ Baking dries the potatoes out where boiling waterlogs them, so the flesh is fluf
 - 1 kg (2 lb) Yukon Gold potatoes, about 4 medium, scrubbed
 - 1 head garlic
 - 1 tsp olive oil, for the garlic
-- 60 g butter, 60 ml olive oil, or half of each
+- 30 g unsalted butter
+- 30 ml (2 tbsp) good olive oil
 - 60 ml (¼ cup) 18% cream, plus more to loosen
 - 1 tsp kosher salt, to taste
 - black pepper
@@ -48,5 +51,6 @@ Beside roast chicken, sausages, or anything with gravy.
 ## Notes
 
 - Mash the potatoes warm. They mash smoothly and take up the fat; cold baked potato goes gluey when worked.
+- All butter or all olive oil works too; with a good oil, the 1:1 mix keeps the oil's flavour in it.
 - A ricer leaves the skins behind, so use a masher to keep them.
 - With olive oil only and an unsweetened plant milk in place of the cream, it's vegan.
