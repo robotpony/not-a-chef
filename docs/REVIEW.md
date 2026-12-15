@@ -29,15 +29,6 @@ What the automated checks can't see. Run `/preview`, then on a phone and in a de
 - [ ] **Every draft says what's next.** `make drafts` or `/lint` flags a draft with an empty `working_on`, so its banner has something to say. Subtle tea and Mulled wine are empty today.
 - [ ] **One blueprint a month.** 27 of the 33 test kitchen pages are method and blueprint pages. Choose one blueprint a month to cook through and promote; muesli is the easiest place to start.
 
-## Roast poultry and the dry brine method #todo
-
-From the 2026-12-14 update to [[Roast poultry]] and the new [[Dry brine, then season]] method.
-
-- [ ] **Turkey timing.** The table now says dark meat alone at 165°C for 30–45 min, then both at 205°C for 45 min, from "Turkey v2" (2025-October). The log also says "dark meat 165°C × ~1 hour". If that hour is the dark meat's whole time at 165°C (two ovens, or the oven stays at 165°C), the table needs changing.
-- [ ] **Breast pull temperature.** v2 pulled the breasts at 63°C; the recipe still says 65°C. At 63°C the safety page asks for a 13-minute hold, which a 10-minute rest may not give.
-- [ ] **Safety hold.** The recipe says chicken needs 5 minutes at 65°C; [[Food safety: time and temperature]] says 6. Which is right?
-- [ ] **Herb coat amounts.** About 1 tbsp oil and 2 tbsp chopped herbs per kg, on 2–4 hours before cooking, are my estimates.
-
 ## Deferred by Bruce
 
 Not questions for now, kept so they aren't lost: the drafts (`make drafts`). The cornmeal-breaded chicken patty research is now a test kitchen recipe, [[Cornmeal fried chicken]].

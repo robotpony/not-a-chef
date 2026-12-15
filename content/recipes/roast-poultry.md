@@ -20,13 +20,13 @@ Dark and light meat have different target temperatures. Splitting them into sepa
 
 **Dry brine, a day or more ahead.** Break the birds down into pieces. Salt and pepper all sides, about 10 g salt per kg of meat. Set the pieces on racks over trays, dark meat (thighs, legs, wings) on one and breasts on another, and refrigerate uncovered for at least 24 hours.
 
-**Coat, a few hours before.** Mix olive oil with chopped fresh poultry herbs, black pepper, ground coriander, and ground fennel if you like it, about 1 tbsp oil and 2 tbsp herbs per kg. Rub it over the pieces and under the breast skin. Return them to the fridge uncovered. For a same-day roast, season with [[Bruce's poultry and pork spice rub]] instead and rest 40 minutes.
+**Coat, a few hours before.** Mix olive oil with chopped fresh poultry herbs, black pepper, ground coriander, and ground fennel if you like it, about 2 tbsp oil and 4 tbsp herbs per kg. Rub it over the pieces and under the breast skin. Return them to the fridge uncovered. For a same-day roast, season with [[Bruce's poultry and pork spice rub]] instead and rest 40 minutes.
 
 **Start the dark meat.** Set the dark meat in a roasting pan with a little oil. Roast at the low temperature in the table, **150–165°C (300–325°F)**.
 
 **Add the breasts and finish hot.** Add the breasts in a second pan. Raise the oven to **205–220°C (400–425°F)**. Roast both until the dark meat reaches 77–91°C (171–196°F) and the thickest part of the breasts reads 65°C (149°F).
 
-**Rest and deglaze.** Rest 10 minutes. For bone-in breasts this rest is the safety hold: they stay above 65°C for the 5 minutes chicken needs at that temperature (see [[Food safety: time and temperature]]). Pull boneless breasts at 68°C (154°F) instead, since they cool faster. [[Deglaze]] pans with a little water or stock; use the cooking liquid in stock or gravy.
+**Rest and deglaze.** Rest 10 minutes. For bone-in breasts this rest is the safety hold: they stay above 65°C for the 6 minutes poultry needs at that temperature. The hold isn't only the rest: the slow climb through the low 60s in the oven counts toward it too, so a big piece that rises slowly has more margin than the number suggests (see "The climb counts" in [[Food safety: time and temperature]]). Pull boneless breasts at 68°C (154°F) instead, since they cool faster. [[Deglaze]] pans with a little water or stock; use the cooking liquid in stock or gravy.
 
 ## Timing examples
 

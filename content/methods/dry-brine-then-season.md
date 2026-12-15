@@ -15,7 +15,7 @@ Salt and flavour work on different clocks, so they go on at different times. Sal
 - **Brine time.** 24 hours at least, up to 2–3 days for a turkey. Under about 12 hours the salt is still sitting in the juice on the surface.
 - **Uncovered in the fridge.** The air dries the skin, so it browns and crisps instead of steaming.
 - **Coat time.** A few hours before cooking, 2–4 hours. Long enough for the oil to carry the flavour over the surface; short enough that the herbs stay green.
-- **The coat.** Olive oil, fresh herbs, and ground spices, about 1 tbsp oil and 2 tbsp chopped herbs per kg. Herbs: any poultry herbs (sage, thyme, rosemary, marjoram, savory). Spices: black pepper and ground coriander, and fennel seed if you like it. No more salt: the brine has it covered.
+- **The coat.** Olive oil, fresh herbs, and ground spices, about 2 tbsp oil and 4 tbsp chopped herbs per kg. Herbs: any poultry herbs (sage, thyme, rosemary, marjoram, savory). Spices: black pepper and ground coriander, and fennel seed if you like it. No more salt: the brine has it covered.
 
 ## Steps
 
