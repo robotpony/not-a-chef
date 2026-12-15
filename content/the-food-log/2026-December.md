@@ -9,8 +9,7 @@ Batch cooking for salads and soups to start the month: marinated chicken frozen 
 
 - [[Baked mashed potatoes]]: first test, worked well
 	- Yukon Golds baked at 200°C until the skins browned, just under an hour (centre ~95°C)
-	- cooled about halfway, then mashed with butter, olive oil, salt, pepper, and roasted garlic
-	- no milk needed
+	- cooled about halfway, then mashed with butter, olive oil, ¼ cup 18% cream, salt, pepper, and roasted garlic
 
 ## Wednesday, December 9th
 
