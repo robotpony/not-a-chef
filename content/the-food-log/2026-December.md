@@ -5,6 +5,13 @@ date: 2026-12-01
 Batch cooking for salads and soups to start the month: marinated chicken frozen and then baked, and sale chicken thighs and legs braised in soy, sake and Japanese BBQ sauce, then portioned at 125 g. Saturday's cooking day is another goulash, with plain pork this time and the dried mushrooms braised separately as their own test, plus pork sausage for the freezer.
 
 
+## Monday, December 14th
+
+- [[Baked mashed potatoes]]: first test, worked well
+	- Yukon Golds baked at 200°C until the skins browned, just under an hour (centre ~95°C)
+	- cooled about halfway, then mashed with butter, olive oil, salt, pepper, and roasted garlic
+	- no milk needed
+
 ## Wednesday, December 9th
 
 Had mulled wine at the Christmas market today, and added a version of their recipe as a draft. Thought about a few other foods:
