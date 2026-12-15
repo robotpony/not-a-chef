@@ -15,7 +15,7 @@ working_on: Tested once with Yukon Golds (2026-12-14). Next, the oil-to-butter s
 
 ## Mechanic
 
-Baking dries the potatoes out where boiling waterlogs them, so the flesh is fluffy and takes up more fat without going gluey. The garlic roasts in the same oven for the same hour, so it costs no extra time. Keep the skins: they mash in for texture and flavour.
+Baking dries the potatoes out where boiling waterlogs them, so the flesh is fluffy and takes up more fat without going gluey. The garlic roasts in the same oven for the same hour, so it costs no extra time. Keep the skins: baked until brown and crisp, they give the mash a nutty flavour that stands out, so bake them until they're properly browned.
 
 ## Ingredients
 
