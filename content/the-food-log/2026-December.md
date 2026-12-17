@@ -5,6 +5,17 @@ date: 2026-12-01
 Batch cooking for salads and soups to start the month: marinated chicken frozen and then baked, and sale chicken thighs and legs braised in soy, sake and Japanese BBQ sauce, then portioned at 125 g. Saturday's cooking day is another goulash, with plain pork this time and the dried mushrooms braised separately as their own test, plus pork sausage for the freezer.
 
 
+## Thursday, December 17th
+
+- Roasting prep: simple dry brine first, then the fancy day of roasting/braising. I used to do this all at once, but a few chefs I've seen split this into 2 steps.
+
+## Wednesday, December 16th
+
+### Holiday weeks menu #ideas
+
+- [ ] cheeseburger salad
+- [ ] taco salad
+
 ## Monday, December 14th
 
 - [[Baked mashed potatoes]]: first test, worked well
