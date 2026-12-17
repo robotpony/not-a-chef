@@ -9,6 +9,11 @@ Batch cooking for salads and soups to start the month: marinated chicken frozen 
 
 - Roasting prep: simple dry brine first, then the fancy day of roasting/braising. I used to do this all at once, but a few chefs I've seen split this into 2 steps.
 
+### Turkey dinner prep (for tomorrow)
+
+- Broke down a turkey: braising the legs, thighs and wing forearms, but prepping those and the breasts with a simple salt/pepper dry brine tonight (maybe MSG)
+- Deveined the breast cutlet (tenderloin): not super elegant, but getting better
+
 ## Wednesday, December 16th
 
 ### Holiday weeks menu #ideas
