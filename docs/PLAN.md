@@ -1,5 +1,22 @@
 # Plan
 
+Goal: a family cookbook we cook from and keep adding to. Done when every published page has been cooked and is clear enough to cook from, and the Test kitchen shrinks by about one blueprint a month. (Bruce, 2026-12-20)
+
+## Path
+
+The milestones, in order, with no dates set.
+
+1. Fugu 1.0 on the site: Fugu's open work lands (`themes/fugu/PLAN.md`), and the site bumps to it and renders the same.
+2. One blueprint a month cooked through and promoted out of the Test kitchen, starting with muesli (`docs/REVIEW.md` › Workflow ideas, approved).
+3. Every draft carries a `working_on` line, so its banner says what's next (`make drafts`).
+
+## Non-goals
+
+- Theme work in this repo: templates, render hooks, JS and content tools are Fugu's, and fence specs are hugo-warped's, each changed in its own repo by its lane (`CLAUDE.md` › Sessions). This repo only bumps the submodules. (Bruce, 2026-12-20)
+- Server-side features: no accounts, comments, database or app server; the site stays plain static files. (Bruce, 2026-12-20)
+- Recipes we haven't cooked: no filling gaps with untested recipes; untested pages stay in the Test kitchen. (Bruce, 2026-12-20)
+- Growing an audience: no SEO, newsletter, analytics or social work. (Bruce, 2026-12-20)
+
 Open work only: things that can start now. Finished items are cut, not ticked; git history has them (`git log -- docs/PLAN.md`). Ideas and work waiting on a trigger go under Later, without checkboxes, and move up when they're ready to start. Theme work lives in `themes/fugu/PLAN.md` and goes to fugu-agent; after each Fugu change, bump the submodule and check the site renders the same. A single draft's work lives in its `working_on` line (`make drafts`). Questions waiting on Bruce live in `docs/REVIEW.md`.
 
 ## Site
