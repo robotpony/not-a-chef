@@ -4,6 +4,51 @@ date: 2026-12-01
 ---
 Batch cooking for salads and soups to start the month: marinated chicken frozen and then baked, and sale chicken thighs and legs braised in soy, sake and Japanese BBQ sauce, then portioned at 125 g. Saturday's cooking day is another goulash, with plain pork this time and the dried mushrooms braised separately as their own test, plus pork sausage for the freezer.
 
+## Week of Wednesday, December 23rd
+
+- French onion soup (needed more stock, otherwise great)
+- Beef stock (recovered shredded beef for freezer)
+- Soup with beef stock / beef shred (Hong kong style?)
+
+
+## Week of Sunday, December 20th
+
+- **Saturday** ← turkey 1
+- **Sunday**
+	- Left over casserole (dinner) +. mac
+	- Sandwiches
+- **Monday**
+	- Sandwiches
+	- Left over casserole and salad
+	- Prep
+		- Soup stock
+		- Pizza dough (if there is room)
+- **Tuesday**
+	- Prep
+		- French onion
+		- Small stew
+- **Wednesday**
+	- Soup
+	- Sandwiches
+- **Thursday** (*Christmas Eve)*
+	- Appies
+		- Spinach dip
+		- Pizza
+		- Naan/tziki 
+- **Friday** (*Christmas*)
+	- Christmas breakfast
+	- Snacky snacks
+- **Saturday** (*Boxing day*)
+	- Christmas breakfast, leftovers
+	- Burgers
+- **Sunday** **← buy a turkey here**
+- **Monday**
+- **Tuesday**
+- **Wednesday** (30th)
+	- Turkey
+- **Thursday** (NYE)
+- **Friday** (NYD)
+
 
 ## Thursday, December 17th
 
@@ -13,6 +58,7 @@ Batch cooking for salads and soups to start the month: marinated chicken frozen 
 
 - Broke down a turkey: braising the legs, thighs and wing forearms, but prepping those and the breasts with a simple salt/pepper dry brine tonight (maybe MSG)
 - Deveined the breast cutlet (tenderloin): not super elegant, but getting better
+- made stock immediately (so no need to store the bones, just roasted them up). should make 2-4L of stock, will note here once done.
 
 ## Wednesday, December 16th
 
