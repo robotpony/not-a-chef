@@ -51,5 +51,6 @@ Take it out of the pan right away and cool on a rack for at least 20 minutes bef
 
 ## Notes
 
+- For a lighter, more flavourful crumb, make the dough with a [[Poolish|poolish]] (see the notes in [[Pizza dough]]).
 - The brine is traditional but tends to wash the herbs off. Worth trying, but optional.
 - Leftovers keep well at room temperature for 1 day. Reheat in a hot oven for 5 minutes to refresh the crust.

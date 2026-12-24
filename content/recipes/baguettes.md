@@ -53,4 +53,5 @@ Bake until deep golden brown and hollow-sounding when tapped, about 20 minutes p
 
 ## Notes
 
+- For more flavour, start with a [[Poolish|poolish]]: mix 150 g of the flour, 150 g of the water, and a pinch of the yeast, and leave it covered at room temperature overnight, until it just starts to sink. Then mix the dough with everything that's left.
 - Based on [Ethan Chlebowski's tutorial video](https://www.ethanchlebowski.com/cooking-techniques-recipes/sandwich-baguettes). Also see [Paul Hollywood's recipe](https://www.paulhollywood.com/post/baguettes).

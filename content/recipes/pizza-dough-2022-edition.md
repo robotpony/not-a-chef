@@ -55,6 +55,8 @@ Bake on the middle rack until the crust is golden and crisp underneath, 10–15 
 
 ## Notes
 
+For more flavour, start with a [[Poolish|poolish]]: mix 200 g of the flour, 200 g of the water, and a pinch of the yeast, and leave it covered at room temperature overnight, until it just starts to sink. Then mix the dough with everything that's left.
+
 ### Making other breads
 
 When you have leftover pizza dough you can make other breads with it. Since leftovers have usually cold-fermented more than 72 hours, you'll get something closer to a sourdough.

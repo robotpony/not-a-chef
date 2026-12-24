@@ -92,4 +92,5 @@ The challenge is getting everything cooked to the right [[Doneness|doneness]] wi
 
 Keep practising and track your results. A mediocre home pizza is usually better than most quick delivery pizzas (assuming good ingredients and assembly).
 
+- For more flavour, start with a [[Poolish|poolish]]: mix 200 g of the flour, 200 g of the water, and a pinch of the yeast, and leave it covered at room temperature overnight, until it just starts to sink. Then mix the dough with everything that's left.
 - See also [[The Aldersons’ epic 12 days of pizza]], our family's 12-pizza Christmas marathon.

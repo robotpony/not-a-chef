@@ -55,4 +55,5 @@ Bake one of two ways. Grandma-style pizza is easiest in a home oven: 175°C (350
 
 ## Notes
 
+- For more flavour, start with a [[Poolish|poolish]]: mix 200 g of the flour, 200 g of the water, and a pinch of the yeast, and leave it covered at room temperature overnight, until it just starts to sink. Then mix the dough with everything that's left.
 - See also [[The Aldersons’ epic 12 days of pizza]], our family's 12-pizza Christmas marathon.

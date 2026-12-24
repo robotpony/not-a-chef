@@ -36,4 +36,5 @@ Divide the dough into 4–6 balls, depending on the size of your pizzas. Cover a
 
 ## Notes
 
+- For more flavour, start with a [[Poolish|poolish]]: mix 1 cup of the flour, 125 ml (½ cup) of the water, and a pinch of the yeast, and leave it covered at room temperature overnight, until it just starts to sink. Then mix the dough with everything that's left.
 - See also [[The Aldersons’ epic 12 days of pizza]], our family's 12-pizza Christmas marathon.
