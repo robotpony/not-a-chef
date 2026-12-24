@@ -10,13 +10,21 @@ Batch cooking for salads and soups to start the month: marinated chicken frozen 
 - Beef stock (recovered shredded beef for freezer)
 - Soup with beef stock / beef shred (Hong kong style?)
 - pizza dough
-	- [[Poolish|poolish]]
+	- 45m [[Poolish|poolish]] / autolyze ← which is it?
 		- 100g flour
 		- 372 water
 		- salt/sugar
 		- 30 minutes
-	- dough, add to poolish
+	- dough, add starter
 		- remaining flour (445g)
+		- stir, fold, ball
+	- counter rise:
+		- 6h
+		- size?
+	- fridge
+		- 16h
+	- rise/warm
+		- 2h
 
 
 ## Week of Sunday, December 20th
@@ -39,6 +47,10 @@ Batch cooking for salads and soups to start the month: marinated chicken frozen 
 	- Soup
 	- Sandwiches
 - **Thursday** (*Christmas Eve)*
+	- Prep
+		- Breakfast sausage and bacon
+		- Potatoes
+		- Hot sauce?
 	- Appies
 		- Spinach dip
 		- Pizza
