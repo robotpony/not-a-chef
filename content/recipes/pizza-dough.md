@@ -19,24 +19,26 @@ The **vital wheat gluten** supplements bread flour to push gluten content higher
 
 ## Ingredients
 
-- 990 g white bread flour
-- 10 g vital wheat gluten
-- 700 g water (70% hydration)
-- 25 g kosher salt
-- 25 g sugar
-- 15 g instant yeast (1.5%)
+| Ingredient | % | Weight | Notes |
+|---|---|---|---|
+| White bread flour | 100% | 990 g | |
+| Vital wheat gluten | 1% | 10 g | |
+| Water | 70.7% | 700 g | 70% hydration, counting the gluten as flour |
+| Kosher salt | 2.5% | 25 g | |
+| Sugar | 2.5% | 25 g | |
+| Instant yeast | 1.5% | 15 g | |
 
 ## Method
 
-Combine the flour, vital wheat gluten, and yeast. Add the water and mix until just combined. Cover and rest 30 minutes ([[Autolyse|autolyse]]).
+**Mix and rest.** Combine the flour, vital wheat gluten, and yeast. Add the water and mix until just combined. Cover and rest 30 minutes ([[Autolyse|autolyse]]).
 
-Add salt and sugar. Mix on medium speed for 7 minutes, or knead by hand until a smooth, slightly tacky ball forms.
+**Knead.** Add the salt and sugar. Mix on medium speed for 7 minutes, or knead by hand until a smooth, slightly tacky ball forms.
 
-Divide into 200 g portions. Shape into tight balls. Place in the fridge for 24–48 hours (minimum 12 hours).
+**Portion and chill.** Divide into 200 g portions. Shape into tight balls. Place in the fridge for 24–48 hours (minimum 12 hours).
 
-Remove from fridge 30 minutes before shaping. Stretch on a lightly floured surface to 15–20 cm.
+**Stretch.** Remove from the fridge 30 minutes before shaping. Stretch on a lightly floured surface to 15–20 cm.
 
-Bake at 233°C (450°F) with the convection fan on, on a hot carbon steel pan or baking stone (parchment underneath makes the transfer easier), until the bottom is browned and the cheese is bubbling, 12–16 minutes depending on thickness and toppings. About 14 minutes is typical.
+**Bake.** Bake at 233°C (450°F) with the convection fan on, on a hot carbon steel pan or baking stone (parchment underneath makes the transfer easier), until the bottom is browned and the cheese is bubbling, 12–16 minutes depending on thickness and toppings. About 14 minutes is typical.
 
 ## Notes
 
