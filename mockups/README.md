@@ -333,8 +333,18 @@ at `/mockups/`.
   sidebar runs 265px past the article as built, 33px with B, and 422px
   with C. The questions are in `docs/REVIEW.md`.
 
-- **`mechanic-notes.html`**: proposal, round 1 (2026-12-23), for a clearer
-  Mechanic and harder-to-miss Notes. Not decided. Five versions of each
+- **`notes-variations.html`**: proposal, round 2 (2026-12-23), building on M2
+  and N2 from `mechanic-notes.html`. Not decided. Four looks for the Notes
+  section (NV2 to NV5), four for Variations in the sidebar (V2 to V5), the
+  phone's box, print, and two whole pages (P1, P2), each checked against
+  considering, cooking and listing. Recommended: P1, which is NV3 (Notes on
+  their own leaf) and V4 (Variations in a warm panel, long ones folded). Uses
+  the same snapshots, through `round2.js` and `round2.css`. The questions are
+  in its side panel.
+
+- **`mechanic-notes.html`**: round 1 (2026-12-23), for a clearer Mechanic
+  and harder-to-miss Notes. **M2 and N2 chosen (Bruce, 2026-12-23)**; kept as
+  the record. Five versions of each
   (M1 and N1 are today), then two whole pages (C1, C2), on four real
   recipes at phone and desktop widths, light and dark. Recommended: C1,
   which is M2 (the Mechanic's first sentence and a small ratio, with "Why

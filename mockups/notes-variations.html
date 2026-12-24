@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Notes and Variations</title>
+<!--
+  Mock, round 2 (2026-12-23), after mechanic-notes.html, where Bruce picked M2
+  and N2. Four looks for the Notes section (NV2-NV5; NV1 is N2 as picked), four
+  for Variations in the sidebar (V2-V5; V1 is today), then whole pages (P1, P2)
+  and paper. The frames are snapshots of real built pages in mechanic-notes/,
+  restyled there by round2.js and round2.css. Opens from disk; no server needed.
+-->
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Libre+Franklin:ital,wght@0,400;0,500;0,600;0,700;1,500&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap');
+:root {
+  --bg: #F8F8F3; --surface: #FDFDFA; --surface-2: #F0F0E8;
+  --ink: #2B2C25; --ink-muted: #6A6B61; --ink-faint: #828377;
+  --border: #E0E0D3; --border-strong: #CDCEBD;
+  --accent: #A8865A; --accent-strong: #8A4F37; --accent-soft: #F3ECE2;
+}
+:root[data-theme="dark"] {
+  --bg: #22231C; --surface: #282920; --surface-2: #1D1E17;
+  --ink: #E2E4D8; --ink-muted: #A2A493; --ink-faint: #7F8073;
+  --border: #33352A; --border-strong: #45473A;
+  --accent: #BF9D72; --accent-strong: #D6A992; --accent-soft: #2E2620;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.6 'Lora', Georgia, serif;
+  --qp-accent: var(--accent-strong); --qp-on-accent: var(--bg); --qp-bg: var(--surface); --qp-ink: var(--ink); --qp-dim: var(--ink-muted); --qp-rule: var(--border-strong);
+  --qp-font: 'Libre Franklin', system-ui, sans-serif; --qp-mono: 'IBM Plex Mono', monospace; }
+.wrap { max-width: 1240px; margin: 0 auto; padding: 28px 18px 60px; }
+h1, h2, h3 { font-family: 'Libre Franklin', system-ui, sans-serif; line-height: 1.25; letter-spacing: -.01em; }
+h1 { font-size: 1.9rem; margin: 2px 0 8px; }
+h2 { font-size: 1.5rem; margin: 64px 0 6px; padding-top: 22px; border-top: 1px solid var(--border-strong); }
+h3 { font-size: 1.12rem; margin: 0; }
+p { margin: 0 0 12px; max-width: 74ch; }
+.muted, .lede { color: var(--ink-muted); }
+.kicker { font: 600 .72rem 'Libre Franklin', sans-serif; letter-spacing: .1em; text-transform: uppercase; color: var(--accent-strong); }
+code, pre { font: .84em/1.5 'IBM Plex Mono', monospace; }
+code { background: var(--surface-2); padding: 1px 4px; border-radius: 3px; }
+a { color: var(--accent-strong); }
+ul { padding-left: 1.2em; margin: 0 0 12px; max-width: 74ch; } li { margin-bottom: 5px; }
+.bar { position: sticky; top: 0; z-index: 5; background: var(--bg); border-bottom: 1px solid var(--border); padding: 9px 0; margin-top: 20px; display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; font: .82rem 'Libre Franklin', sans-serif; }
+.seg { display: inline-flex; flex-wrap: wrap; border: 1px solid var(--border-strong); border-radius: 6px; overflow: hidden; }
+.seg button { font: inherit; border: 0; background: var(--surface); color: var(--ink-muted); padding: 6px 10px; cursor: pointer; }
+.seg button + button { border-left: 1px solid var(--border-strong); }
+.seg button[aria-pressed="true"] { background: var(--accent-soft); color: var(--accent-strong); font-weight: 600; }
+.bar label { display: inline-flex; gap: 6px; align-items: center; cursor: pointer; color: var(--ink-muted); }
+.id { font: 600 .82rem 'IBM Plex Mono', monospace; color: var(--accent-strong); background: var(--accent-soft); border-radius: 4px; padding: 3px 7px; margin-right: 8px; }
+.rec { font: 600 .68rem 'Libre Franklin', sans-serif; letter-spacing: .08em; text-transform: uppercase; color: var(--accent-strong); margin-left: 8px; }
+.glance { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 14px 0 6px; }
+.glance a { text-decoration: none; color: var(--ink); font: 600 .78rem/1.35 'Libre Franklin', sans-serif; display: block; }
+.glance a .cap { display: block; min-height: 3.4em; margin-top: 8px; }
+.glance a .cap .id { font-size: .72rem; padding: 2px 5px; margin-right: 5px; }
+.fr { overflow: hidden; border: 1px solid var(--border-strong); border-radius: 8px; background: var(--bg); position: relative; }
+.fr iframe { border: 0; display: block; transform-origin: 0 0; }
+.glance iframe { pointer-events: none; }
+.opt { margin-top: 40px; scroll-margin-top: 64px; }
+.opt.is-rec > .head { border-left: 3px solid var(--accent); padding-left: 12px; }
+.head p { margin: 4px 0 12px; }
+.frames { display: flex; gap: 18px; align-items: flex-start; }
+.frames figure { margin: 0; flex: none; }
+.frames figcaption { font: 500 .74rem 'Libre Franklin', sans-serif; color: var(--ink-muted); margin-bottom: 6px; display: flex; justify-content: space-between; gap: 10px; }
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 4px 26px; margin-top: 14px; font-size: .92rem; line-height: 1.5; }
+.facts h4 { font: 600 .72rem 'Libre Franklin', sans-serif; color: var(--ink-muted); margin: 8px 0 2px; }
+.facts p { margin: 0 0 6px; }
+pre { background: var(--surface); border: 1px solid var(--border); border-radius: 6px; padding: 10px 12px; margin: 4px 0 8px; white-space: pre-wrap; font-size: .78rem; }
+table { border-collapse: collapse; font-size: .88rem; margin: 10px 0 14px; }
+th, td { padding: 6px 14px 6px 0; border-bottom: 1px solid var(--border); text-align: right; }
+th:first-child, td:first-child { text-align: left; }
+th { font: 600 .74rem/1.35 'Libre Franklin', sans-serif; color: var(--ink-muted); }
+td { font-family: 'IBM Plex Mono', monospace; font-variant-numeric: tabular-nums; } td:first-child { font-family: inherit; }
+.scroll { overflow-x: auto; }
+.two { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px; margin: 12px 0; scroll-margin-top: 64px; }
+.two > div { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 14px 18px; }
+.two ul { list-style: none; padding: 0; margin: 6px 0 0; } .two li { position: relative; padding-left: 1.4em; } .two li::before { content: '—'; position: absolute; left: 0; color: var(--ink-faint); }
+.lbl { font: 600 .74rem 'Libre Franklin', sans-serif; color: var(--ink-muted); }
+[id] { scroll-margin-top: 64px; }
+footer.site { margin-top: 56px; padding-top: 14px; border-top: 1px solid var(--border); font: .8rem 'Libre Franklin', sans-serif; color: var(--ink-faint); display: flex; gap: 14px; flex-wrap: wrap; }
+@media (max-width: 760px) { .frames { flex-direction: column; } .glance { grid-template-columns: repeat(4, 190px); overflow-x: auto; } }
+.uses { width: 100%; min-width: 620px; } .uses td { font: .9rem/1.45 'Lora', serif; text-align: left; vertical-align: top; } .uses th { text-align: left; } .uses td:first-child { font-weight: 600; }
+.pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; } .pair figure { margin: 0; } .pair figcaption { font: 500 .74rem 'Libre Franklin', sans-serif; color: var(--ink-muted); margin-bottom: 6px; }
+@media (max-width: 760px) { .pair { grid-template-columns: minmax(0, 1fr); } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="kicker">Mock · round 2 · 2026-12-23</div>
+  <h1>Notes and Variations</h1>
+  <p class="lede">Round 1 settled the Mechanic (M2, one line, then the rest) and where Notes go (N2, after the method). This round gives Notes a look of their own, and gives Variations more weight in the sidebar, where they stay. <a href="mechanic-notes.html">Round 1</a> is kept as the record.</p>
+  <p><strong>Recommended: P1.</strong> Notes on their own leaf after the method (NV3), and Variations in a warm panel in the sidebar, with long ones folded to their first sentence (V4).</p>
+
+  <h2 id="uses">Three ways a recipe gets used</h2>
+  <p>Each design below is checked against these.</p>
+  <ul>
+    <li><strong>Considering:</strong> learning how it works, and deciding whether to make it, and which version.</li>
+    <li><strong>Cooking:</strong> following it at the stove, with messy hands.</li>
+    <li><strong>Listing:</strong> taking a grocery list or a nutrition summary from it.</li>
+  </ul>
+  <p>Variations belong to considering, and they change the list. That's why they sit beside the ingredients and need to be seen before you start. Notes belong to cooking and to next time, so they follow the method.</p>
+
+  <div class="bar" role="toolbar" aria-label="Mock controls">
+    <span class="seg" id="n" aria-label="Recipe for the Notes frames">
+      <button data-v="pizza-dough-2022-edition">Notes: mixed</button>
+      <button data-v="lazy-pizza-dough-2022">Longest</button>
+      <button data-v="beef-stew">Two short</button>
+      <button data-v="oklahoma-fried-onion-burger">Typical</button>
+    </span>
+    <span class="seg" id="v" aria-label="Recipe for the Variations frames and whole pages">
+      <button data-v="baked-oatmeal">Variations: four swaps</button>
+      <button data-v="oklahoma-fried-onion-burger">Two short</button>
+      <button data-v="goulash">Three, long</button>
+    </span>
+    <span class="seg" id="t"><button data-v="light">Light</button><button data-v="dark">Dark</button></span>
+    <label><input type="checkbox" id="lead"> Lead phrases on notes</label>
+  </div>
+  <p class="muted" style="margin-top:10px">The first group sets the recipe in the Notes frames, the second in the Variations frames and whole pages. The frames are working pages: scroll them and open things.</p>
+
+  <h2 id="notes">Notes that read like notes</h2>
+  <p>Notes read as notes when they look added to the recipe afterwards, by the person who cooked it. On this site that comes down to four things:</p>
+  <ul>
+    <li><strong>A step down in scale.</strong> Slightly smaller text and a smaller heading than Method, so they don't look like the next step.</li>
+    <li><strong>Separate remarks.</strong> Each note is complete by itself, so each needs an edge. Today's bullets look like one list to work through.</li>
+    <li><strong>A place of their own.</strong> A margin, a rule or a change of paper says the instructions have ended.</li>
+    <li><strong>The cook's voice.</strong> That's in the writing already. Type can hint at it, but can't supply it.</li>
+  </ul>
+  <div class="glance" id="gn"></div>
+  <div id="ns"></div>
+
+  <h2 id="variations">Variations with more weight</h2>
+  <p>Today they're set exactly like To serve: small grey text under a small grey label. Nothing marks them as a choice. 44 recipes and drinks have them, with a median of 65 words. Most hold one to four short versions, but 22 have at least one longer than 35 words, and the longest section is 332.</p>
+  <div class="glance" id="gv"></div>
+  <div id="vs"></div>
+  <h3 id="heights" style="margin-top:44px">How tall the sidebar gets</h3>
+  <p class="muted">Whole sidebar at 1280&nbsp;px wide, in px. It stays pinned while the recipe scrolls, so past about 850 the end is cut off on a laptop until you reach the bottom.</p>
+  <div class="scroll"><table>
+    <thead><tr><th>Design</th><th>Onion burger</th><th>Baked oatmeal</th><th>Goulash</th></tr></thead>
+    <tbody>
+      <tr><td><span class="id">V1</span>Today</td><td>490</td><td>705</td><td>1,189</td></tr>
+      <tr><td><span class="id">V2</span>Tighter headline</td><td>511</td><td>737</td><td>1,325</td></tr>
+      <tr><td><span class="id">V3</span>Or, or, or</td><td>542</td><td>770</td><td>1,449</td></tr>
+      <tr><td><span class="id">V4</span>Warm panel, nothing folded</td><td>562</td><td>808</td><td>1,468</td></tr>
+      <tr><td><span class="id">V4</span>Warm panel, long ones folded</td><td>562</td><td>808</td><td>813</td></tr>
+      <tr><td><span class="id">V5</span>Band and sheet</td><td>571</td><td>803</td><td>825</td></tr>
+    </tbody></table></div>
+
+  <h2 id="phone">On a phone</h2>
+  <p>The sidebar becomes a closed box above the intro, labelled "Recipe notes", so nothing says a recipe has variations. Naming them on the box fixes that without opening it. The extra lines take 19 to 76&nbsp;px on these three recipes. The box also needs a new name, since the notes have moved out.</p>
+  <div class="pair" id="ph"></div>
+
+  <h2 id="paper">On paper</h2>
+  <p>The sidebar doesn't print, so today a printed recipe has no servings, times, To serve or Variations, and prints an empty "Recipe notes" bar. The proposal puts the facts and the names of the variations under the title, and prints To serve and Variations after the method, with everything folded opened. Notes print as an outlined box, since browsers drop background colours.</p>
+  <div class="pair" id="pp"></div>
+  <p class="muted" style="margin-top:8px">Both are drawn on screen to match what prints. Fugu, medium: a script that moves the sections back before printing, and print styles.</p>
+
+  <h2 id="pages">Whole pages</h2>
+  <p>Mechanic, Variations and Notes together, from the top. Scroll down inside a frame to reach the notes.</p>
+  <div id="ps"></div>
+  <h3 id="check" style="margin-top:44px">P1 against the three uses</h3>
+  <div class="scroll"><table class="uses">
+    <thead><tr><th>Use</th><th>What helps</th><th>What could get in the way</th></tr></thead>
+    <tbody>
+      <tr><td>Considering</td><td>The principle in one line, and the variations named near the top on every screen and on paper.</td><td>"Why it works" is one tap away.</td></tr>
+      <tr><td>Cooking</td><td>Nothing sits between ingredients and method. Notes come right after the last step, at reading size.</td><td>On a phone, the variation's text is in the box at the top, so a cook making one scrolls back up for it.</td></tr>
+      <tr><td>Listing</td><td>The ingredient list stays whole and in one place, with the variations beside it on a desktop.</td><td>A variation's changes are in its prose, so its list is still worked out by hand. No styling fixes that.</td></tr>
+    </tbody></table></div>
+
+  <h2 id="considered">Left out, and why</h2>
+  <ul>
+    <li><strong>Moving Variations on a desktop.</strong> The sidebar works for them.</li>
+    <li><strong>Tape, sticky notes and handwriting type.</strong> They date quickly and are hard to read from across a counter.</li>
+    <li><strong>A new colour.</strong> The palette's warm accent is enough, and the other hues already mean something: olive for cuisine, blue for drafts, green for plant-based.</li>
+  </ul>
+  <footer class="site"><span>© 2026 Bruce Alderson</span><span>Built in Canada 🇨🇦</span><span>mockups/notes-variations.html</span></footer>
+</div>
+
+<script src="questions-panel.js"></script>
+<script>
+(function () {
+  var N = [
+    { id: 'NV2', n: 2, name: 'Subjects in the margin', idea: "Each note's subject hangs in the left margin, with a hairline between notes, like an annotated cookbook page.",
+      good: 'The fastest to scan: run down the margin to "Storage" and read across.', cost: 'It depends on lead phrases. Without them the margin holds only dashes. On a phone the margin folds away and the subject sits above its note.',
+      uses: 'Cooking: best for finding one note. Neutral for the rest.', write: 'A bold lead phrase or a <code>###</code> heading on each note.', ex: '- **Drier onion.** Salting the sliced\n  onion and squeezing it in a towel…', files: 'Nearly all 171 pages with notes, to look as intended.', repo: 'Fugu, medium: splitting out the lead phrase, and styles.' },
+    { id: 'NV3', n: 3, rec: 1, name: 'Their own leaf', idea: 'Notes sit on a slightly darker paper, ruled between remarks, like the notes page at the back of a cookbook.',
+      good: "It's plain where the recipe ends and the notes begin, at any length. Two short notes look finished, and three hundred words still hold together.", cost: 'A tinted area carries more weight on the page than two short notes strictly need.',
+      uses: 'Cooking: easy to spot when you scroll back with one finger. Out of the way for considering and listing.', write: 'As now. Lead phrases and <code>###</code> headings both help.', files: 'None.', repo: 'Fugu, small: styles.' },
+    { id: 'NV4', n: 4, name: "In the cook's voice", idea: 'Indented Lora italic with the dash hung outside, like a remark written beside the recipe.',
+      good: 'The most personal, and the lightest on the page. Lovely for a line or two.', cost: 'Long italics are tiring, and harder to read at the stove. Try it on "Longest".',
+      uses: 'Considering: adds character. Cooking: the weakest of the four.', write: 'As now.', files: 'None, though long notes would want trimming.', repo: 'Fugu, small: styles.' },
+    { id: 'NV5', n: 5, name: 'Numbered', idea: 'Each note gets a number in the margin, like endnotes.',
+      good: 'You can say "see note 3", and the count matches the "4 notes" link at the top.', cost: 'Numbers suggest an order that notes do not have, right after a method that does.',
+      uses: 'Cooking: easy to refer back to, but could be taken for more steps.', write: 'As now.', files: 'None.', repo: 'Fugu, small: styles.' }
+  ];
+  var V = [
+    { id: 'V2', v: 2, name: 'Tighter headline', idea: 'The light touch. A warm rule and label with a count, larger names set close to their text, and dark text in place of grey.',
+      good: 'Stands out from To serve with very little added. It suits the quiet sidebar.', cost: 'Still one block of text, so four variations take some picking apart. Long ones run on.',
+      uses: 'Considering: easier to notice. No effect on cooking or listing.', write: 'As now.', files: 'None.', repo: 'Fugu, small: styles and a count.' },
+    { id: 'V3', v: 3, name: 'Or, or, or', idea: 'An italic "or" hangs beside each name, with a hairline above it.',
+      good: 'The only one that says in words that this is a choice. It has a voice, and uses type rather than boxes.', cost: 'The indent narrows an already narrow column. "Or" is wrong for the few that are extras you add, such as those on Thai curry.',
+      uses: 'Considering: the clearest about choosing. No effect on cooking or listing.', write: 'As now, with names that read after "or".', files: 'A few names or extras to move.', repo: 'Fugu, small: styles.' },
+    { id: 'V4', v: '4&fold=1', rec: 1, name: 'Warm panel', idea: "The palette's soft terracotta behind the section, names in the darker accent, and rules between. Variations over 35 words fold to their first sentence.",
+      good: "The one tinted thing in the sidebar, so it's seen first. It stays distinct from the Notes leaf, which is grey and in the main column.", cost: 'It outweighs the times and To serve above it. A folded one needs a first sentence that says what is different.',
+      uses: 'Considering: seen at once, and quick to compare. Listing: beside the ingredients, where the changes matter.', write: 'As now, opening with what is different.', ex: '### Oven-roasted pork goulash\n\nSmokier and earthier, from smoked paprika,\nancho and dried mushrooms. Oven-roast…', files: 'Up to 22 first sentences to check. 10 pages need <code>###</code> names (all designs).', repo: 'Fugu, medium: styles, the fold, and opening it for links and printing.' },
+    { id: 'V5', v: 5, name: 'Band and sheet', idea: 'The most layered. A tinted heading band over an outlined sheet, one row for each variation, with long ones folded.',
+      good: 'Crisp separation, and it reads like an index card for the recipe.', cost: 'Close in look to the recipe cards and search box, so it can pass for something to click.',
+      uses: 'Considering: the easiest to compare row by row. No effect on cooking.', write: 'As V4.', files: 'As V4.', repo: 'Fugu, medium: as V4.' }
+  ];
+  var P = [
+    { id: 'P1', n: 3, v: '4&fold=1', rec: 1, name: 'Leaf and panel (M2 + NV3 + V4)', idea: 'Two tinted areas with different jobs: warm and beside the ingredients for choices, grey and after the method for notes.',
+      good: 'You can tell what each area is for before reading it.', cost: 'The most visual weight of the two pages.', uses: 'All three; see the table below.', write: 'As now.', files: 'Up to 22 first sentences for Variations, about 8 for the Mechanic, and 10 pages without <code>###</code> names.', repo: 'Fugu, medium. This site, small: take <code>notes</code> out of <code>recipeSidebar</code>.' },
+    { id: 'P2', n: 2, v: 3, name: 'Type only (M2 + NV2 + V3)', idea: 'No tints. Margins, rules and an italic "or" do the work.',
+      good: 'The most bookish, and prints exactly as it looks.', cost: 'Needs lead phrases on notes to look right (tick them above), and long variations are not folded.', uses: 'Considering and cooking. Listing as P1.', write: 'A bold lead phrase on each note.', files: 'Nearly all 171 pages with notes.', repo: 'Fugu, medium. This site, small.' }
+  ];
+
+  var S = { n: 'pizza-dough-2022-edition', v: 'baked-oatmeal', t: matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light', lead: false };
+  try { Object.assign(S, JSON.parse(localStorage.getItem('notes-variations') || '{}')); } catch (e) {}
+  var $ = function (s) { return document.querySelector(s); };
+  // qs is the option part of the address; pick says which recipe control it follows.
+  function url(pick, qs) { return 'mechanic-notes/' + S[pick] + '.html?m=2&n=2&' + qs + (S.t === 'dark' && qs.indexOf('paper') < 0 ? '&t=dark' : '') + (S.lead ? '&lead=1' : ''); }
+  // crop = [x, y, w, h] shows part of the frame.
+  function frame(w, h, pick, qs, title, crop) { return '<div class="fr" data-w="' + w + '" data-h="' + h + '"' + (crop ? ' data-crop="' + crop + '"' : '') + '><iframe loading="lazy" title="' + title + '" data-pick="' + pick + '" data-qs="' + qs + '" width="' + w + '" height="' + h + '"></iframe></div>'; }
+  function option(o, pick, qs, atPhone, atDesk, capPhone, capDesk) {
+    return '<section class="opt' + (o.rec ? ' is-rec' : '') + '" id="' + o.id + '"><div class="head"><h3><span class="id">' + o.id + '</span>' + o.name + (o.rec ? '<span class="rec">Recommended</span>' : '') + '</h3><p>' + o.idea + '</p></div>' +
+      '<div class="frames"><figure class="ph"><figcaption>' + capPhone + '</figcaption>' + frame(390, 844, pick, qs + atPhone, o.id + ' on a phone') + '</figure>' +
+      '<figure class="dk"><figcaption><span>' + capDesk + '</span><a class="full" target="_blank" data-pick="' + pick + '" data-qs="' + qs + '">Open full size</a></figcaption>' + frame(1280, 1060, pick, qs + atDesk, o.id + ' on a desktop') + '</figure></div>' +
+      '<div class="facts"><div><h4>What it does well</h4><p>' + o.good + '</p><h4>What it costs</h4><p>' + o.cost + '</p></div>' +
+      '<div><h4>Which use it serves</h4><p>' + o.uses + '</p><h4>What you write</h4><p>' + o.write + '</p>' + (o.ex ? '<pre>' + o.ex + '</pre>' : '') + '</div>' +
+      '<div><h4>Recipes to edit</h4><p>' + o.files + '</p><h4>Where it changes</h4><p>' + o.repo + '</p></div></div></section>';
+  }
+  function cell(id, name, fr) { return '<a href="#' + id + '">' + fr + '<span class="cap"><span class="id">' + id + '</span>' + name + '</span></a>'; }
+  $('#gn').innerHTML = N.map(function (o) { return cell(o.id, o.name, frame(390, 844, 'n', 'nv=' + o.n + '&at2=notes', o.id + ' at a glance')); }).join('');
+  $('#gv').innerHTML = V.map(function (o) { return cell(o.id, o.name, frame(1280, 1000, 'v', 'nv=3&v=' + o.v, o.id + ' at a glance', [868, 150, 330, 740])); }).join('');
+  $('#ns').innerHTML = N.map(function (o) { return option(o, 'n', 'nv=' + o.n, '&at2=notes', '&at2=notes', "Phone, 390 px, at the method's end", "Desktop, 1280 px, at the method's end"); }).join('');
+  $('#vs').innerHTML = V.map(function (o) { return option(o, 'v', 'nv=3&v=' + o.v, '&open=1&at2=vars', '', 'Phone, 390 px, with the box open', 'Desktop, 1280 px, from the top'); }).join('');
+  $('#ps').innerHTML = P.map(function (o) { return option(o, 'v', 'nv=' + o.n + '&v=' + o.v, '', '', 'Phone, 390 px, from the top', 'Desktop, 1280 px, from the top'); }).join('');
+  $('#ph').innerHTML = '<figure><figcaption>Today</figcaption>' + frame(390, 660, 'v', 'm=1&n=1', 'The phone box today').replace('data-qs="', 'data-raw="1" data-qs="') + '</figure><figure><figcaption>Proposed: variations named on the box</figcaption>' + frame(390, 660, 'v', 'nv=3&v=4&fold=1', 'The phone box, proposed') + '</figure>';
+  $('#pp').innerHTML = '<figure><figcaption>Prints today</figcaption>' + frame(760, 1100, 'v', 'paper=today', 'Paper today').replace('data-qs="', 'data-raw="1" data-qs="') + '</figure><figure><figcaption>Proposed (scroll it for Variations and Notes)</figcaption>' + frame(760, 1100, 'v', 'nv=3&v=4&paper=1', 'Paper, proposed') + '</figure>';
+
+  function size() {
+    document.querySelectorAll('.fr').forEach(function (f) {
+      var w = +f.dataset.w, h = +f.dataset.h, box = f.closest('.frames'), k, c = f.dataset.crop && f.dataset.crop.split(',').map(Number);
+      var i = f.firstChild;
+      if (!box) k = Math.min(1, f.parentNode.clientWidth / (c ? c[2] : w));
+      else {
+        var all = box.clientWidth, stack = innerWidth <= 760, ph = stack ? Math.min(all, 390) : Math.min(330, all * .32);
+        k = w === 390 ? ph / 390 : (stack ? all : all - ph - 18) / w;
+        if (w === 1280 && !stack) h = Math.min(1300, ph / 390 * 844 / k);
+      }
+      f.style.width = (c ? c[2] : w) * k + 'px'; f.style.height = (c ? c[3] : h) * k + 'px';
+      i.style.transform = 'scale(' + k + ')' + (c ? ' translate(' + -c[0] + 'px,' + -c[1] + 'px)' : ''); i.style.height = h + 'px';
+    });
+  }
+  function draw() {
+    document.documentElement.dataset.theme = S.t;
+    document.querySelectorAll('iframe').forEach(function (f) {
+      var u = f.dataset.raw ? 'mechanic-notes/' + S[f.dataset.pick] + '.html?' + f.dataset.qs + (S.t === 'dark' && f.dataset.qs.indexOf('paper') < 0 ? '&t=dark' : '') : url(f.dataset.pick, f.dataset.qs);
+      if (f.getAttribute('src') !== u) f.src = u;
+    });
+    document.querySelectorAll('a.full').forEach(function (a) { a.href = url(a.dataset.pick, a.dataset.qs); });
+    ['n', 'v', 't'].forEach(function (k) { document.querySelectorAll('#' + k + ' button').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.v === S[k])); }); });
+    $('#lead').checked = S.lead;
+  }
+  function keep() { try { localStorage.setItem('notes-variations', JSON.stringify(S)); } catch (e) {} }
+  ['n', 'v', 't'].forEach(function (k) { $('#' + k).addEventListener('click', function (e) { var b = e.target.closest('button'); if (b) { S[k] = b.dataset.v; draw(); keep(); } }); });
+  $('#lead').addEventListener('change', function (e) { S.lead = e.target.checked; draw(); keep(); });
+
+  // Sized before the panel mounts: full-width frames would make a phone report a wide window.
+  size(); draw(); new ResizeObserver(size).observe($('.wrap'));
+
+  QuestionsPanel.mount({
+    key: 'notes-variations-r2',
+    title: 'Notes and Variations',
+    note: 'Copy Answers, then paste them to the commander. Add anything else by ID, such as "V4: less tint".',
+    questions: [
+      { q: 'Which look for <b>Notes</b>?', options: ['NV2 Subjects in the margin', 'NV3 Their own leaf', "NV4 In the cook's voice", 'NV5 Numbered', 'Notes: keep N2 plain', 'Notes: needs another round'], rec: 1, target: '#notes' },
+      { q: 'Which look for <b>Variations</b> in the sidebar?', options: ['V2 Tighter headline', 'V3 Or, or, or', 'V4 Warm panel', 'V5 Band and sheet', 'Variations: needs another round'], rec: 2, target: '#variations' },
+      { q: 'Fold variations over 35 words to their first sentence? It keeps Goulash on one screen.', options: ['Fold long variations: yes', 'Fold long variations: no, show it all'], rec: 0, target: '#heights' },
+      { q: 'On a phone, name the variations on the closed box?', options: ['Phone: name them on the box', 'Phone: only a count', 'Phone: leave it as is'], rec: 0, target: '#phone' },
+      { q: 'What should that box be called, now that Notes have left it?', options: ['Phone box: Recipe details', 'Phone box: keep Recipe notes', "Phone box: another name, I'll say"], rec: 0, target: '#phone' },
+      { q: 'Print the facts, To serve and Variations as shown?', options: ['Print: yes, as shown', 'Print: yes, but Variations before the ingredients', 'Print: leave as today'], rec: 0, target: '#paper' },
+      { q: 'Which <b>whole page</b> should be built?', options: ['P1 Leaf and panel', 'P2 Type only', 'Build the NV and V I picked above', 'Page: needs another round'], rec: 0, target: '#pages' },
+      { q: 'From round 1: where does the Mechanic\'s short line come from? Automatic needs about 8 first sentences rewritten.', options: ['M2 line: first sentence, automatic', 'M2 line: I mark it with a blank line'], rec: 0, target: '#P1' },
+      { q: 'From round 1: show a link such as "4 notes" under the Mechanic, down to the notes?', options: ['Notes link: yes', 'Notes link: no'], rec: 0, target: '#P1' },
+      { q: 'From round 1: open each note with a bold lead phrase? NV2 needs them; the others only gain from them.', options: ['Lead phrases: on new and edited notes', 'Lead phrases: also go back over the long ones', 'Lead phrases: no'], rec: 0, target: '#NV3' }
+    ]
+  });
+})();
+</script>
+</body>
+</html>

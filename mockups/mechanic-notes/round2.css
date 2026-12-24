@@ -1,0 +1,109 @@
+/* Round 2: note treatments (NV) and sidebar Variations (V) for ../notes-variations.html,
+   on top of options.css (which draws M2 and N2). Classes are nv-* and v-*. */
+
+/* --- Notes ------------------------------------------------------------- */
+.mn-notes[class*="nv-"] { font-size: .97rem; line-height: 1.55; }
+.mn-notes[class*="nv-"] p { margin: 0 0 .6em; }
+.mn-notes[class*="nv-"] p:last-child, .mn-notes[class*="nv-"] ul:last-child { margin-bottom: 0; }
+.article-content .mn-notes[class*="nv-"] > h2 { font-size: 1.2rem; margin: 0 0 12px; }
+.article-content .mn-notes[class*="nv-"] h3 { margin: 0; }
+.nv-row { position: relative; }
+
+/* NV2: subjects in the margin */
+.nv-2 { margin-top: 48px; border-top: 1px solid var(--border-strong); padding-top: 16px; container-type: inline-size; }
+.nv-2 .nv-row { padding: 10px 0; }
+.nv-2 .nv-row + .nv-row { border-top: 1px solid var(--border); }
+.nv-2 .nv-lab, .article-content .nv-2 .nv-lab h3 { font: 600 .84rem/1.4 var(--font-sans); color: var(--accent-strong); }
+.nv-2 .nv-row.nolab { padding-left: 1.6em; }
+.nv-2 .nv-row.nolab::before { content: '—'; position: absolute; left: 0; color: var(--accent); }
+@container (min-width: 520px) {
+  .nv-2.leads .nv-row { display: grid; grid-template-columns: 132px minmax(0, 1fr); gap: 22px; padding-left: 0; }
+  .nv-2.leads .nv-row .nv-lab { text-align: right; padding-top: 2px; }
+  .nv-2.leads .nv-row.nolab::before { position: static; text-align: right; }
+}
+
+/* NV3: their own leaf */
+.nv-3 { margin-top: 48px; background: var(--surface-2); border-radius: 6px; padding: 20px 26px 22px; }
+.nv-3 .nv-row { padding: 11px 0; }
+.nv-3 .nv-row + .nv-row { border-top: 1px solid var(--border-strong); }
+.nv-3 .nv-row:last-child { padding-bottom: 0; }
+.nv-3 .nv-lab { display: inline; font: 600 .95rem/1.5 var(--font-sans); margin-right: 6px; }
+.nv-3 .nv-row.group .nv-lab { display: block; margin-bottom: 4px; }
+.article-content .nv-3 .nv-lab h3 { font: inherit; }
+.nv-3 .nv-row:not(.group) .nv-txt, .nv-3 .nv-row:not(.group) .nv-txt > p:first-child { display: inline; }
+@media (max-width: 680px) { .nv-3 { margin-inline: -20px; border-radius: 0; padding-inline: 20px; } }
+
+/* NV4: in the cook's voice */
+.nv-4 { margin-top: 48px; padding-left: 44px; }
+.nv-4 .nv-row { margin: 0 0 14px; }
+.nv-4 .nv-txt { font-style: italic; }
+.nv-4 .nv-txt em { font-style: normal; }
+.nv-4 .nv-row::before { content: '—'; position: absolute; left: -30px; color: var(--accent); }
+.nv-4 .nv-row.group::before { content: none; }
+.nv-4 .nv-lab, .article-content .nv-4 .nv-lab h3 { font: 600 1rem/1.5 var(--font-serif, 'Lora', serif); font-style: normal; }
+.nv-4 .nv-row:not(.group) .nv-lab { display: inline; margin-right: 5px; }
+.nv-4 .nv-row:not(.group) .nv-txt, .nv-4 .nv-row:not(.group) .nv-txt > p:first-child { display: inline; }
+@media (max-width: 680px) { .nv-4 { padding-left: 28px; } .nv-4 .nv-row::before { left: -28px; } .article-content .nv-4 > h2 { margin-left: -28px; } }
+
+/* NV5: numbered, like endnotes */
+.nv-5 { margin-top: 48px; border-top: 1px solid var(--border-strong); padding-top: 16px; counter-reset: nv; }
+.nv-5 .nv-row { padding-left: 2.3em; margin-bottom: 12px; counter-increment: nv; }
+.nv-5 .nv-row::before { content: counter(nv); position: absolute; left: 0; top: .1em; font: 600 .92rem/1.55 var(--font-mono); color: var(--accent-strong); }
+.nv-5 .nv-lab, .article-content .nv-5 .nv-lab h3 { font: 600 .97rem/1.55 var(--font-sans); }
+.nv-5 .nv-row:not(.group) .nv-lab { display: inline; margin-right: 6px; }
+.nv-5 .nv-row:not(.group) .nv-txt, .nv-5 .nv-row:not(.group) .nv-txt > p:first-child { display: inline; }
+
+/* --- Variations, in the sidebar ------------------------------------------ */
+.recipe-sidebar .v-side { font-size: .86rem; line-height: 1.5; color: var(--ink); }
+.v-side .v-item p, .v-side .v-item ul { font: inherit; font-family: 'Lora', Georgia, serif; margin: 0; color: var(--ink); }
+.v-side .v-item p + p, .v-side .v-item ul + p { margin-top: .5em; }
+.recipe-sidebar .v-side h2 { color: var(--accent-strong); display: flex; align-items: baseline; gap: 7px; }
+.v-side .v-n { font: 500 .74rem/1 var(--font-mono); letter-spacing: 0; color: var(--ink-muted); }
+.recipe-sidebar .v-side h3 { font: 700 .95rem/1.3 var(--font-sans); letter-spacing: -.005em; margin: 0 0 1px; color: var(--ink); }
+/* V2: tighter headline */
+.recipe-sidebar .vs-2 { border-top: 2px solid var(--accent); padding-top: 9px; }
+.vs-2 .v-item + .v-item { margin-top: 11px; }
+/* V3: or, or, or */
+.vs-3 .v-item { position: relative; padding: 10px 0 11px 30px; border-top: 1px solid var(--border-strong); }
+.vs-3 .v-item::before { content: 'or'; position: absolute; left: 0; top: 8px; font: italic 500 1.05rem/1.35 'Lora', Georgia, serif; color: var(--accent-strong); }
+.vs-3 .v-item:last-child { padding-bottom: 0; }
+/* V4: a tinted panel */
+.recipe-sidebar .vs-4 { background: var(--accent-soft); border-radius: 8px; padding: 13px 16px 15px; }
+.vs-4 .v-item { padding: 10px 0; }
+.vs-4 .v-item + .v-item { border-top: 1px solid color-mix(in srgb, var(--accent) 38%, transparent); }
+.vs-4 .v-item:last-child { padding-bottom: 0; }
+.recipe-sidebar .vs-4 h2 { margin-bottom: 0; }
+.recipe-sidebar .vs-4 h3 { color: var(--accent-strong); }
+/* V5: band and sheet, long ones fold */
+.recipe-sidebar .vs-5 { background: var(--surface); border: 1px solid var(--border-strong); border-radius: 8px; overflow: hidden; }
+.recipe-sidebar .vs-5 h2 { background: var(--accent-soft); margin: 0; padding: 9px 14px; border-bottom: 1px solid var(--border-strong); }
+.vs-5 .v-item { padding: 11px 14px 12px; }
+.vs-5 .v-item + .v-item { border-top: 1px solid var(--border); }
+.vs-5 details[open] > summary { margin-bottom: 2px; }
+/* The phone's box */
+.recipe-sidebar-toggle > span > b { display: block; }
+.recipe-sidebar-toggle > span > small { display: block; font: 500 .84rem/1.4 var(--font-sans); color: var(--ink-muted); margin-top: 1px; }
+.recipe-sidebar-toggle > span > small i { font-style: normal; color: var(--accent-strong); font-weight: 600; }
+@media (max-width: 1023px) { .recipe-sidebar .v-side { font-size: .97rem; } .recipe-sidebar .v-side h3 { font-size: 1.02rem; } }
+
+/* --- Paper --------------------------------------------------------------- */
+/* paper=1 draws the page as it prints, on white, so the proposal can be seen
+   beside today's. The proposed rules are the .is-print ones. */
+html.paper { --bg: #fff; background: #fff; }
+html.paper body { background: #fff; padding: 34px 44px; max-width: none; color: #000; }
+html.paper header:not(#single_header), html.paper [class*="print:hidden"] { display: none !important; }
+html.paper .article-content { margin-bottom: 0; }
+html.is-print .recipe-sidebar-toggle, html.is-print .ing-config, html.is-print .recipe-sidebar-wrap,
+html.is-print .mn-ctl, html.is-print .mn-row, html.is-print .mn-strip, html.is-print .single-related, html.is-print .ing-config-panel { display: none !important; }
+.v-facts { display: none; }
+html.is-print .v-facts { display: flex; flex-wrap: wrap; gap: 2px 22px; margin: 10px 0 14px; padding: 7px 0; border: solid var(--border-strong); border-width: 1px 0; font: .82rem/1.5 var(--font-mono); }
+.v-facts b { font: 700 .68rem/1.5 var(--font-sans); letter-spacing: .05em; text-transform: uppercase; margin-right: 7px; }
+html.is-print .nv-3 { background: none; border: 1px solid var(--border-strong); margin-inline: 0; padding-inline: 22px; }
+.v-full { margin-top: 32px; }
+.article-content .v-print h3 { font: 700 1.02rem/1.35 var(--font-sans); margin: 0 0 2px; }
+.v-print { break-inside: avoid; margin-bottom: 12px; }
+.v-print p { margin: 0 0 .4em; }
+html.is-print .nv-row { break-inside: avoid; }
+
+/* In the dark the darker paper all but disappears, so the leaf is lighter there, with an edge. */
+html.dark:not(.is-print) .nv-3 { background: var(--surface); box-shadow: 0 0 0 1px var(--border-strong); }

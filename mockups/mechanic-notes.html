@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex">
 <title>Mechanic and Notes</title>
 <!--
-  Mock, round 1 (2026-12-23): how a recipe page's Mechanic and Notes could be
+  Mock, round 1 (2026-12-23; M2 and N2 chosen by Bruce that day): how a recipe page's Mechanic and Notes could be
   clearer and harder to miss. Five versions of each (M1 and N1 are today), then
   two whole pages (C1, C2). The frames are snapshots of real built recipe pages
   in mechanic-notes/, with the site's own CSS and scripts, restyled there by
@@ -88,7 +88,8 @@ footer.site { margin-top: 56px; padding-top: 14px; border-top: 1px solid var(--b
   <div class="kicker">Mock · round 1 · 2026-12-23</div>
   <h1>Mechanic and Notes</h1>
   <p class="lede">Notes should be easy to find however long they get, and the Mechanic should read as part of the recipe, not an aside before it. Here are five versions of each, with today's first, then two whole pages that put the picks together. The questions are in the panel on the right.</p>
-  <p><strong>Recommended: C1.</strong> The Mechanic becomes one line and a small ratio, with the rest a tap away (M2). Notes move out of the sidebar to follow the method at full size, with a link to them at the top (N2).</p>
+  <p><strong>Decided (Bruce, 2026-12-23): M2 and N2.</strong> Kept as the record. <a href="notes-variations.html">Round 2</a> works out how Notes look, and what to do with Variations. The questions still open have moved there.</p>
+  <p><strong>Recommended at the time: C1.</strong> The Mechanic becomes one line and a small ratio, with the rest a tap away (M2). Notes move out of the sidebar to follow the method at full size, with a link to them at the top (N2).</p>
 
   <h2 id="found">What the recipes show</h2>
   <ul>
@@ -163,7 +164,7 @@ footer.site { margin-top: 56px; padding-top: 14px; border-top: 1px solid var(--b
       good: 'Nothing is hidden, and the diagram is large. It was the fix for a Mechanic that used to be lost in the sidebar.',
       cost: 'A box with a coloured edge looks like a side remark, and it pushes the ingredients past the first phone screen on two of these four recipes.',
       write: 'As now.', files: 'None.', repo: 'No change.' },
-    { id: 'M2', n: 2, rec: 1, name: 'One line, then the rest', idea: 'The first sentence and a small ratio always show. "Why it works" opens the rest, in place, with the full diagram.',
+    { id: 'M2', n: 2, rec: 1, won: 1, name: 'One line, then the rest', idea: 'The first sentence and a small ratio always show. "Why it works" opens the rest, in place, with the full diagram.',
       good: 'You get the point without a tap, so it reads as part of the recipe. A Mechanic of one sentence shows no control at all.',
       cost: "The rest is folded, and not every browser's find-in-page looks inside a fold. A weak first sentence now stands alone.",
       write: 'As now, with a first sentence that states the principle by itself.', ex: '## Mechanic\n\nThe onion is smashed into the patty,\nnot cooked beside it. A ball of beef goes\non a hot griddle under a pile of…',
@@ -185,7 +186,7 @@ footer.site { margin-top: 56px; padding-top: 14px; border-top: 1px solid var(--b
     { id: 'N1', n: 1, name: "Today's sidebar", idea: 'Small grey text in the sidebar on a desktop, inside the closed Recipe notes box on a phone.',
       good: 'Short notes sit beside the recipe on a wide screen.', cost: "A phone shows nothing at the end of the method, and long notes get the narrowest column. They don't print.",
       write: 'As now.', files: 'None.', repo: 'No change.' },
-    { id: 'N2', n: 2, rec: 1, name: 'After the method', idea: 'Notes follow the method as a full section at reading size, and "4 notes" under the intro links down to them.',
+    { id: 'N2', n: 2, rec: 1, won: 1, name: 'After the method', idea: 'Notes follow the method as a full section at reading size, and "4 notes" under the intro links down to them.',
       good: 'You reach them by reading on, at any length, with sub-headings, on every screen and on paper. Two short notes look just as natural.',
       cost: 'On a desktop they are no longer beside the ingredients, so a tip for before you start depends on the link at the top.',
       write: 'As now. <code>###</code> headings work for long ones.', files: 'None. Notes are already last on 168 of 171 pages.', repo: 'This site, small: take <code>notes</code> out of <code>recipeSidebar</code>. Fugu, small: the link, the dash bullets.' },
@@ -215,7 +216,7 @@ footer.site { margin-top: 56px; padding-top: 14px; border-top: 1px solid var(--b
   function url(m, n, at) { return 'mechanic-notes/' + S.r + '.html?m=' + m + '&n=' + n + (at ? '&at=' + at : '') + (S.t === 'dark' ? '&t=dark' : '') + (S.lead ? '&lead=1' : ''); }
   function frame(w, h, m, n, at, title) { return '<div class="fr" data-w="' + w + '" data-h="' + h + '"><iframe loading="lazy" title="' + title.replace(/"/g, '&quot;') + '" data-m="' + m + '" data-n="' + n + '" data-at="' + (at || '') + '" width="' + w + '" height="' + h + '"></iframe></div>'; }
   function option(o, m, n, atPhone, atDesk, capPhone, capDesk) {
-    return '<section class="opt' + (o.rec ? ' is-rec' : '') + '" id="' + o.id + '"><div class="head"><h3><span class="id">' + o.id + '</span>' + o.name + (o.rec ? '<span class="rec">Recommended</span>' : '') + '</h3><p>' + o.idea + '</p></div>' +
+    return '<section class="opt' + (o.rec ? ' is-rec' : '') + '" id="' + o.id + '"><div class="head"><h3><span class="id">' + o.id + '</span>' + o.name + (o.won ? '<span class="rec">Chosen (Bruce, 2026-12-23)</span>' : o.rec ? '<span class="rec">Recommended</span>' : '') + '</h3><p>' + o.idea + '</p></div>' +
       '<div class="frames"><figure class="ph"><figcaption>' + capPhone + '</figcaption>' + frame(390, 844, m, n, atPhone, o.id + ' on a phone') + '</figure>' +
       '<figure class="dk"><figcaption><span>' + capDesk + '</span><a class="full" target="_blank" data-m="' + m + '" data-n="' + n + '">Open full size</a></figcaption>' + frame(1280, 1060, m, n, atDesk, o.id + ' on a desktop') + '</figure></div>' +
       '<div class="facts"><div><h4>What it does well</h4><p>' + o.good + '</p><h4>What it costs</h4><p>' + o.cost + '</p></div>' +

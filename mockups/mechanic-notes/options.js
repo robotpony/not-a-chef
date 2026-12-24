@@ -25,6 +25,12 @@
     [/^If the dough isn.t crispy/, 'Soft bottom.', /^Bake on the middle rack/],
     [/^For future pizzas/, 'Next time.', /^Bake on the middle rack/],
     [/^Electric ovens recover/, 'Heat loss.', /^Heat the oven to/],
+    [/^Mix and bake immediately/, "Don't wait.", null],
+    [/^For gluten-free, use oats/, 'Gluten-free.', null],
+    [/^Keeps refrigerated 5 days/, 'Storage.', null],
+    [/^Frozen fruit works/, 'Frozen fruit.', null],
+    [/^Pork shoulder is more/, 'Pork or beef.', null],
+    [/^Oven-roasting the meat/, 'Oven-roasting.', null],
     [/^See also The Aldersons/, '', null]
   ];
   function info(node) {
