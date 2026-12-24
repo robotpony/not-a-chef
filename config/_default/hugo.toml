@@ -7,6 +7,9 @@ summaryLength = 30
 buildDrafts = true
 buildFuture = false
 enableEmoji = true
+# A tag with no page of its own is titled as it's written, with a capital:
+# "Make-ahead", not Hugo's "Make-Ahead".
+titleCaseStyle = "firstupper"
 # Page .Lastmod comes from each file's last git commit; the sidebars show
 # it as "Updated" (themes/fugu/layouts/partials/sidebar/date-rows.html).
 enableGitInfo = true

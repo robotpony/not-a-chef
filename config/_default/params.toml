@@ -92,10 +92,10 @@ mainSections = ["recipes"]
   # tokens to this site's colours and faces, and adds the site's own pieces.
   styles = true
 
-  # Recipe sidebar boxes, top to bottom (Fugu's default puts notes last).
-  # No "mechanic": it stays in the article as a callout above Ingredients
-  # (mockups/recipe-mechanic.html, approved 2026-11-07).
-  recipeSidebar = ["photos", "to-serve", "notes", "variations", "equipment"]
+  # Recipe sidebar boxes, top to bottom. No "mechanic" or "notes": the
+  # Mechanic stays in the article above Ingredients, and Notes after the
+  # method, on their own sheet (mockups/STYLE.md, 2026-12-23).
+  recipeSidebar = ["photos", "to-serve", "variations", "equipment"]
 
   # Methods are their own top-level section, content/methods/, whose page
   # (/methods/) is the methods list (docs/METHODS.md).

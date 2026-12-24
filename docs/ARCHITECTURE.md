@@ -68,7 +68,7 @@ Custom layouts:
 - `themes/fugu/layouts/_default/_markup/`: render hooks for wiki and glossary links, headings, images, tables and the diagram fences (DESIGN.md "Other render hooks" has what each does)
 - `assets/css/custom.css`: the design system's CSS; `themes/fugu/assets/icons/formula/` and `themes/fugu/assets/icons/layers/` hold the formula and stack diagram kits
 
-Client-side JS (`themes/fugu/assets/js/`) is plain, dependency-free, and progressive: `ingredients.js` (check-off, scaling, unit conversion), `automagic-sidebar.js` (moves the sections named in `recipeSidebar`, `config/_default/params.toml`, into the sidebar; photo viewer), `popover.js` (places the shared glossary, principle and draft popovers), `glossary.js` (the glossary page's filter), `search.js` (Fuse.js search, pinned results first). With JS off every page still reads and prints.
+Client-side JS (`themes/fugu/assets/js/`) is plain, dependency-free, and progressive: `ingredients.js` (check-off, scaling, unit conversion), `automagic-sidebar.js` (moves the sections named in `recipeSidebar`, `config/_default/params.toml`, into the sidebar; the Mechanic's and variations' folds, the Notes sheet, the printed recipe; photo viewer), `folds.js` (opens and closes every fold without moving its control), `popover.js` (places the shared glossary, principle and draft popovers), `glossary.js` (the glossary page's filter), `search.js` (Fuse.js search, pinned results first). With JS off every page still reads and prints.
 
 ### .claude/commands/
 

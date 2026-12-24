@@ -8,7 +8,7 @@ Six sections, each with a list view and individual pages. Every listing uses the
 
 **Recipes** (`/recipes/`, `themes/fugu/layouts/recipes/list.html`)
 - Listing: card grid (taxonomy row, title, intro, Prep/Cook/Serves)
-- Individual: ingredients with check-off, scaling and unit conversion (ARCHITECTURE.md lists the client JS), method, and a right sidebar that the sections in `recipeSidebar` (`config/_default/params.toml`: photos, To serve, Notes, Variations, Equipment) are moved into; Mechanic stays in the article as a callout
+- Individual: ingredients with check-off, scaling and unit conversion (ARCHITECTURE.md lists the client JS), method, and a right sidebar that the sections in `recipeSidebar` (`config/_default/params.toml`: photos, To serve, Variations, Equipment) are moved into. The Mechanic opens the article, its first paragraph always showing and the rest folded; Notes follow the method on their own sheet. Printing puts the sidebar's sections back in the article. How each behaves: `themes/fugu/docs/features.md`; how each looks: `mockups/STYLE.md` §Components
 - Filterable by tag and cuisine (term pages, `themes/fugu/layouts/_default/term.html`)
 - Searchable via Fuse.js (Blowfish built-in, project override in `themes/fugu/assets/js/search.js`)
 
@@ -57,7 +57,7 @@ Unresolved wiki links fall back to plain text with a `broken-link` CSS class so 
 
 All in `themes/fugu/layouts/_default/_markup/`:
 
-- `render-heading.html`: flags each h2 as an ingredient section or a sidebar section (To serve, Notes, …) for the client-side walks in `ingredients.js` and `automagic-sidebar.js`
+- `render-heading.html`: flags each h2 as an ingredient section or a section with a set place (To serve, Notes, …) for the client-side walks in `ingredients.js` and `automagic-sidebar.js`
 - `render-image.html`: builds thumbnail and display copies for the Photos sidebar module (`FORMAT.md` §Photos)
 - `render-table.html`: wraps tables in a scroll container so wide ones don't push a phone page sideways
 - `render-codeblock-formula.html`: formula diagrams, below
@@ -72,7 +72,7 @@ A ```` ```formula ```` fenced block (`themes/hugo-warped/fences/formula.md`) is 
 
 - `render-codeblock-formula.html` takes the parsed block: one slot per line, fields split on `|`, operator at the start of each later line, an optional closing `=` result, optional `caption:` and `bar:` lines. An unknown icon key draws a dashed placeholder; what warns is in the spec, not here. The figure gets an `aria-label` built from the slot text; the icons are `aria-hidden`.
 - `themes/fugu/layouts/partials/formula-slot.html` draws one slot. Icons come from `assets/icons/formula/<key>.svg` via `resources.Get` and are inlined, not `<img>`, so `currentColor` and the theme tokens apply and dark mode works.
-- CSS is in `assets/css/custom.css` (the "Formula diagram" block). The compact size keys off `.recipe-sidebar-section`, so a formula in a sidebar section (Notes, say) shrinks to fit on its own; nothing for the author to set. Mechanic stays in the article now, so its formulas draw full size.
+- CSS is in `assets/css/custom.css` (the "Formula diagram" block). The compact size keys off `.recipe-sidebar-section`, so a formula in a sidebar section (Variations, say) shrinks to fit on its own; nothing for the author to set. The Mechanic's is in the article: a small row of icons and amounts on screen, open or closed, and full size on paper.
 - `themes/fugu/layouts/recipes/list.json.json` sets `has_formula` per recipe in `public/recipes/index.json`.
 - Design and the icon kit gallery: `mockups/formula-diagrams.html`; component spec: `mockups/STYLE.md` "Formula diagram". The card strip from that mockup's §5 is `themes/fugu/layouts/partials/formula-strip.html`, drawn on recipe cards.
 
