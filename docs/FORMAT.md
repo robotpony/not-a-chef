@@ -78,6 +78,19 @@ Instructional voice, not storytelling; the full style guide is the `recipe-writi
 - **Substitutions**: one swap per line, `- <ingredient> → <alternative(s)>[, <note>]`. The arrow (`→`) is a required delimiter, so a swap can be handled by code; the left side should match an ingredient line.
 - **Equipment** is a flat list (no nesting). `## Special equipment` and the legacy `## Hardware` are the same section.
 
+### How a recipe gets used
+
+People come to a recipe in at least three ways (Bruce, 2026-12-23). A change to the recipe format or page should help one of them without getting in the way of the others.
+
+| Use | The question | What it leans on |
+|---|---|---|
+| **Considering**: learning how it works, evaluating it, deciding whether and how to make it | Is this the one, and which version? | intro, times and portions, Mechanic, Variations, photos |
+| **Cooking**: at the stove, often on a phone | What's next, how much, and is it done? | ingredients with scaling, method steps and their lead phrases, Notes |
+| **Listing**: making a grocery list or a nutrition summary | What do I need, and how much in all? | ingredient lines with clear names, amounts and units; portions |
+
+- A variation is a choice made before cooking, so it belongs to considering. (Bruce, 2026-12-23)
+- Listing is often done by a tool, or by copying the list out of the page, so an ingredient line should make sense without the method beside it.
+
 ### Formula diagrams
 
 A ratio stated in the Mechanic can also be drawn with a `formula` block. It illustrates the sentence and MUST NOT replace it. Grammar: Fugu's recipe-format.md, and hugo-warped's `fences/formula.md`.
