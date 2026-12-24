@@ -67,13 +67,13 @@ one.
 | Ingredient check (`.ing`, custom checkbox) | ✅ | recipe-spec-sheet, style-guide (mini demo) | 19px target, no native chrome |
 | Ingredient sub-head (`.subhead`) | 🟡 | recipe-spec-sheet | Groups a long ingredient list into named sections (e.g. "Based on 1 kg ground meat"). Real, useful, not yet in `STYLE.md`'s list |
 | Ingredient sub-note (`.ing.sub`) | 🟡 | recipe-spec-sheet | A non-checkable tip line nested under an ingredient (e.g. "add split peas for more texture"), indented, smaller, no checkbox. Not yet documented |
-| Mechanic callout (`.mechanic`, `.ratio`) | ✅ | recipe-spec-sheet, style-guide | |
+| Mechanic callout (`.mechanic`, `.ratio`) | ✅ | recipe-spec-sheet, style-guide | Replaced 2026-12-23 by `STYLE.md`'s Mechanic line (`mechanic-notes.html`) |
 | Procedure — prose (`.procedure.prose`) | 🟡 | recipe-spec-sheet | The **default** procedure treatment (plain paragraphs) — used in 4 of 5 example recipes. `STYLE.md` currently only documents the numbered-step variant below; this one is actually more common and should be documented as the default, with numbered steps as the exception |
 | Procedure — numbered step (`.procedure ol`, CSS counter) | ✅ | recipe-spec-sheet, style-guide (mini demo) | Reserved for order-dependent steps (Pulled Pork's pressure-cooker sequence) |
 | "To serve" / "Notes" section shell (`.section`, `.section-label`) | ✅ | recipe-spec-sheet | Generic labeled section wrapper, reused for To serve/Variations/Notes |
-| Notes list (`.notes-list`, em-dash bullets) | 🟡 | recipe-spec-sheet | Real, distinct list style (dash bullet via `::before`), not separately named in `STYLE.md` |
+| Notes list (`.notes-list`, em-dash bullets) | 🟡 | recipe-spec-sheet | Real, distinct list style (dash bullet via `::before`), not separately named in `STYLE.md`. On recipes, replaced 2026-12-23 by its Notes sheet (`notes-variations.html`). A link to it with the count ("4 notes") was built and dropped the same day: it distracted, and would rarely be used (Bruce) |
 | Notes sub-section (`.notes-sub`) | 🟡 | recipe-spec-sheet | A labeled sub-block *within* Notes (Dal Tadka's "Spice levels across the three recipes") — a heading + prose nested one level deeper than a plain note |
-| Variation block (`.variation`, h3 + prose) | 🟡 | recipe-spec-sheet | Each variation gets its own heading + paragraphs. Not yet named in `STYLE.md`'s component list despite being a real, repeated pattern (3 variations in Dal Tadka alone) |
+| Variation block (`.variation`, h3 + prose) | 🟡 | recipe-spec-sheet | Each variation gets its own heading + paragraphs. Not yet named in `STYLE.md`'s component list despite being a real, repeated pattern (3 variations in Dal Tadka alone). Now `STYLE.md`'s Variations panel (2026-12-23, `notes-variations.html`), on methods and builds too |
 | Draft banner (`.draft-banner`) | ✅ | recipe-spec-sheet, style-guide | Block-level, top of a draft recipe |
 | Inline draft badge (`.badge-tag`) | ✅ | recipe-spec-sheet, style-guide | Smaller inline variant, used inside a Notes bullet rather than at the top of the page |
 | Wikilink (`.wikilink`) | 🟡 | recipe-spec-sheet | Internal cross-reference: dotted underline + trailing `→`. Real, used (Pulled Pork → its spice rub recipe), not in `STYLE.md` |
@@ -118,7 +118,7 @@ one.
 | Component | Status | Where | Notes |
 |---|---|---|---|
 | Site footer (`.site-footer`, brand blurb, link columns, theme toggle) | 🟡 | homepage | Built new for homepage.html since no real site footer existed before this round — follows the real Hugo config (`footer.showAppearanceSwitcher = true`) by putting the theme toggle here rather than in the header. Not yet folded into `style-guide.html` — should be, it's the only footer built against the system |
-| Theme toggle — labeled pill (`.theme-toggle`) | ✅ | style-guide, recipe-spec-sheet (in the review toolbar), homepage (in the real footer) | Cycles system → light → dark, shows current mode as text |
+| Theme toggle — labeled pill (`.theme-toggle`) | ✅ | style-guide, recipe-spec-sheet (in the review toolbar), homepage (in the real footer) | Shows the current mode as text. A button with 3px corners, not a pill (`STYLE.md`) |
 | Theme toggle — icon-only square | 🔴 | landing-page-alt | See Navigation section above — competes with the labeled pill for the same control |
 | Simple footer (`footer`, `.foot-brand`, `.foot-links`) | 🔴 | landing-page-alt | An earlier, simpler footer shape (no theme toggle, no `.foot-meta` line). Superseded by homepage's `.site-footer`, which is more complete and Hugo-config-aware |
 

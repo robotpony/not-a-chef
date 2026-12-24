@@ -21,7 +21,10 @@ Open work only: things that can start now. Finished items are cut, not ticked; g
 
 ## Site
 
-Nothing open. The 2026-11-08 review's theme items and Fugu's default CSS (§5) have landed (Fugu `9db520a`), and so have scaled yields and ingredient group labels (`c82d16f`). Fugu's open work, toward `v1.0.0`, is in `themes/fugu/PLAN.md`.
+- [ ] Check the new recipe page on a real phone and in Safari, and print one recipe on paper. Only headless Chrome has been tested (2026-12-23).
+- [ ] Homepage: the Methods band leaves a gap under its card (`mockups/design-review.html` › Other notes).
+
+The 2026-12-23 design review (`mockups/design-review.html`) meets 104 of the style guide's 110 rules; what's left of it in the theme is in `themes/fugu/PLAN.md` §11. The 2026-11-08 review's theme items and Fugu's default CSS (§5) have landed (Fugu `9db520a`), and so have scaled yields and ingredient group labels (`c82d16f`). Fugu's open work, toward `v1.0.0`, is in `themes/fugu/PLAN.md`.
 
 ## Later
 

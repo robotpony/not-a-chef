@@ -4,6 +4,15 @@ Everything waiting on Bruce, in one place. Tick a box to approve it, or write "n
 
 Local links need the dev server (`/preview`). Each open section's heading carries `#todo` for Bruce's todo tool; a section is removed once it's answered.
 
+## Design review leftovers #todo
+
+From the 2026-12-23 design review (`mockups/design-review.html`). None of these blocks a publish.
+
+- [ ] 1. Should the style guide say the homepage search is a button that opens the search window? It says a real input. Recommended: yes, change the guide.
+- [ ] 2. Merge the near-duplicate tags, Bread into Breads and Stock into Stocks? Each odd one out has a single page. Recommended: yes.
+- [ ] 3. Shorten Goulash's variation names? They run to five lines in the phone's Recipe details box. Recommended: yes, such as "Mushroom and sherry", "Oven-roasted pork" and "First principles".
+- [ ] 4. Keep these defaults? Groups in the phone menu no longer close each other, so the one you press stays put; cuisine and tag pages mark Recipes in the nav. Recommended: keep both.
+
 ## Fugu decisions #todo
 
 From fugu-agent, 2026-11-11. Nothing here blocks Fugu's work.

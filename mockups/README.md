@@ -20,6 +20,8 @@ at `/mockups/`.
   visual/layout work.
 - **`style.html`**: full visual mock of `STYLE.md`: every token, typeface,
   and ratified component rendered at real scale, not described in a table.
+  Built by `style.py` from the site's own CSS and pages, so it can't drift:
+  after a change to the look, run `python3 mockups/style.py`.
   If this page and `STYLE.md` disagree, fix whichever one is wrong. Also published as an
   artifact: https://claude.ai/artifact/CHRDGGH91g4Hovd7yVZceP
 - **`COMPONENTS.md`**: the full component inventory, broader than
@@ -334,7 +336,9 @@ at `/mockups/`.
   with C. The questions are in `docs/REVIEW.md`.
 
 - **`notes-variations.html`**: proposal, round 2 (2026-12-23), building on M2
-  and N2 from `mechanic-notes.html`. Not decided. Four looks for the Notes
+  and N2 from `mechanic-notes.html`. **NV3 and V4 chosen (Bruce,
+  2026-12-23)**, with lead phrases in the accent; the notes link it shows
+  was built, then dropped the same day. Four looks for the Notes
   section (NV2 to NV5), four for Variations in the sidebar (V2 to V5), the
   phone's box, print, and two whole pages (P1, P2), each checked against
   considering, cooking and listing. Recommended: P1, which is NV3 (Notes on
