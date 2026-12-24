@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Mechanic and Notes</title>
+<!--
+  Mock, round 1 (2026-12-23): how a recipe page's Mechanic and Notes could be
+  clearer and harder to miss. Five versions of each (M1 and N1 are today), then
+  two whole pages (C1, C2). The frames are snapshots of real built recipe pages
+  in mechanic-notes/, with the site's own CSS and scripts, restyled there by
+  options.js and options.css. Opens from disk; no server needed.
+-->
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Libre+Franklin:ital,wght@0,400;0,500;0,600;0,700;1,500&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap');
+:root {
+  --bg: #F8F8F3; --surface: #FDFDFA; --surface-2: #F0F0E8;
+  --ink: #2B2C25; --ink-muted: #6A6B61; --ink-faint: #828377;
+  --border: #E0E0D3; --border-strong: #CDCEBD;
+  --accent: #A8865A; --accent-strong: #8A4F37; --accent-soft: #F3ECE2;
+}
+:root[data-theme="dark"] {
+  --bg: #22231C; --surface: #282920; --surface-2: #1D1E17;
+  --ink: #E2E4D8; --ink-muted: #A2A493; --ink-faint: #7F8073;
+  --border: #33352A; --border-strong: #45473A;
+  --accent: #BF9D72; --accent-strong: #D6A992; --accent-soft: #2E2620;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.6 'Lora', Georgia, serif;
+  --qp-accent: var(--accent-strong); --qp-on-accent: var(--bg); --qp-bg: var(--surface); --qp-ink: var(--ink); --qp-dim: var(--ink-muted); --qp-rule: var(--border-strong);
+  --qp-font: 'Libre Franklin', system-ui, sans-serif; --qp-mono: 'IBM Plex Mono', monospace; }
+.wrap { max-width: 1240px; margin: 0 auto; padding: 28px 18px 60px; }
+h1, h2, h3 { font-family: 'Libre Franklin', system-ui, sans-serif; line-height: 1.25; letter-spacing: -.01em; }
+h1 { font-size: 1.9rem; margin: 2px 0 8px; }
+h2 { font-size: 1.5rem; margin: 64px 0 6px; padding-top: 22px; border-top: 1px solid var(--border-strong); }
+h3 { font-size: 1.12rem; margin: 0; }
+p { margin: 0 0 12px; max-width: 74ch; }
+.muted, .lede { color: var(--ink-muted); }
+.kicker { font: 600 .72rem 'Libre Franklin', sans-serif; letter-spacing: .1em; text-transform: uppercase; color: var(--accent-strong); }
+code, pre { font: .84em/1.5 'IBM Plex Mono', monospace; }
+code { background: var(--surface-2); padding: 1px 4px; border-radius: 3px; }
+a { color: var(--accent-strong); }
+ul { padding-left: 1.2em; margin: 0 0 12px; max-width: 74ch; } li { margin-bottom: 5px; }
+.bar { position: sticky; top: 0; z-index: 5; background: var(--bg); border-bottom: 1px solid var(--border); padding: 9px 0; margin-top: 20px; display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; font: .82rem 'Libre Franklin', sans-serif; }
+.seg { display: inline-flex; flex-wrap: wrap; border: 1px solid var(--border-strong); border-radius: 6px; overflow: hidden; }
+.seg button { font: inherit; border: 0; background: var(--surface); color: var(--ink-muted); padding: 6px 10px; cursor: pointer; }
+.seg button + button { border-left: 1px solid var(--border-strong); }
+.seg button[aria-pressed="true"] { background: var(--accent-soft); color: var(--accent-strong); font-weight: 600; }
+.bar label { display: inline-flex; gap: 6px; align-items: center; cursor: pointer; color: var(--ink-muted); }
+.id { font: 600 .82rem 'IBM Plex Mono', monospace; color: var(--accent-strong); background: var(--accent-soft); border-radius: 4px; padding: 3px 7px; margin-right: 8px; }
+.rec { font: 600 .68rem 'Libre Franklin', sans-serif; letter-spacing: .08em; text-transform: uppercase; color: var(--accent-strong); margin-left: 8px; }
+.glance { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; margin: 14px 0 6px; }
+.glance a { text-decoration: none; color: var(--ink); font: 600 .78rem/1.35 'Libre Franklin', sans-serif; display: block; }
+.glance a .cap { display: block; min-height: 3.4em; margin-top: 8px; }
+.glance a .cap .id { font-size: .72rem; padding: 2px 5px; margin-right: 5px; }
+.fr { overflow: hidden; border: 1px solid var(--border-strong); border-radius: 8px; background: var(--bg); position: relative; }
+.fr iframe { border: 0; display: block; transform-origin: 0 0; }
+.glance iframe { pointer-events: none; }
+.opt { margin-top: 40px; scroll-margin-top: 64px; }
+.opt.is-rec > .head { border-left: 3px solid var(--accent); padding-left: 12px; }
+.head p { margin: 4px 0 12px; }
+.frames { display: flex; gap: 18px; align-items: flex-start; }
+.frames figure { margin: 0; flex: none; }
+.frames figcaption { font: 500 .74rem 'Libre Franklin', sans-serif; color: var(--ink-muted); margin-bottom: 6px; display: flex; justify-content: space-between; gap: 10px; }
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 4px 26px; margin-top: 14px; font-size: .92rem; line-height: 1.5; }
+.facts h4 { font: 600 .72rem 'Libre Franklin', sans-serif; color: var(--ink-muted); margin: 8px 0 2px; }
+.facts p { margin: 0 0 6px; }
+pre { background: var(--surface); border: 1px solid var(--border); border-radius: 6px; padding: 10px 12px; margin: 4px 0 8px; white-space: pre-wrap; font-size: .78rem; }
+table { border-collapse: collapse; font-size: .88rem; margin: 10px 0 14px; }
+th, td { padding: 6px 14px 6px 0; border-bottom: 1px solid var(--border); text-align: right; }
+th:first-child, td:first-child { text-align: left; }
+th { font: 600 .74rem/1.35 'Libre Franklin', sans-serif; color: var(--ink-muted); }
+td { font-family: 'IBM Plex Mono', monospace; font-variant-numeric: tabular-nums; } td:first-child { font-family: inherit; }
+.scroll { overflow-x: auto; }
+.two { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px; margin: 12px 0; scroll-margin-top: 64px; }
+.two > div { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 14px 18px; }
+.two ul { list-style: none; padding: 0; margin: 6px 0 0; } .two li { position: relative; padding-left: 1.4em; } .two li::before { content: '—'; position: absolute; left: 0; color: var(--ink-faint); }
+.lbl { font: 600 .74rem 'Libre Franklin', sans-serif; color: var(--ink-muted); }
+[id] { scroll-margin-top: 64px; }
+footer.site { margin-top: 56px; padding-top: 14px; border-top: 1px solid var(--border); font: .8rem 'Libre Franklin', sans-serif; color: var(--ink-faint); display: flex; gap: 14px; flex-wrap: wrap; }
+@media (max-width: 760px) { .frames { flex-direction: column; } .glance { grid-template-columns: repeat(5, 170px); overflow-x: auto; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="kicker">Mock · round 1 · 2026-12-23</div>
+  <h1>Mechanic and Notes</h1>
+  <p class="lede">Notes should be easy to find however long they get, and the Mechanic should read as part of the recipe, not an aside before it. Here are five versions of each, with today's first, then two whole pages that put the picks together. The questions are in the panel on the right.</p>
+  <p><strong>Recommended: C1.</strong> The Mechanic becomes one line and a small ratio, with the rest a tap away (M2). Notes move out of the sidebar to follow the method at full size, with a link to them at the top (N2).</p>
+
+  <h2 id="found">What the recipes show</h2>
+  <ul>
+    <li><strong>Notes are missed because of where they are.</strong> On a phone they're in a closed box above the ingredients, and nothing at the end of the method mentions them. On a desktop they're small grey text beside it.</li>
+    <li><strong>Printing drops them.</strong> The sidebar doesn't print, so a printed recipe has no Notes, To serve or Variations.</li>
+    <li><strong>Long notes have the least room.</strong> In Pizza dough 2022 edition, the notes alone run 878&nbsp;px down a 299&nbsp;px column that stays pinned while the recipe scrolls, so the end of them is cut off until you reach the bottom.</li>
+    <li><strong>Most notes are short.</strong> 171 pages have them, with a median of 2 notes and 38 words. Only 6 pages pass 100 words; the longest is 302. A design has to suit two lines as well as a page.</li>
+    <li><strong>Mechanics are already short, and open well.</strong> 114 pages have one, always before the ingredients: median 47 words, 4 over 100, the longest 140. The first sentence has a median of 17 words, and in all but about 8 it states the principle by itself.</li>
+    <li><strong>Only 35 of the 114 have a ratio diagram</strong>, so nothing can depend on one.</li>
+  </ul>
+  <p class="muted">Counts cover the 235 recipe and drink pages, drafts included, on 2026-12-23.</p>
+
+  <div class="bar" role="toolbar" aria-label="Mock controls">
+    <span class="seg" id="r">
+      <button data-v="oklahoma-fried-onion-burger">Onion burger: long Mechanic</button>
+      <button data-v="pizza-dough-2022-edition">Pizza dough: long Notes</button>
+      <button data-v="beef-stew">Beef stew: typical</button>
+      <button data-v="chicken-milanese">Milanese: one line, no Notes</button>
+    </span>
+    <span class="seg" id="t"><button data-v="light">Light</button><button data-v="dark">Dark</button></span>
+    <label><input type="checkbox" id="lead"> Lead phrases on notes</label>
+  </div>
+  <p class="muted" style="margin-top:10px">Every frame below follows these controls. The frames are working pages: scroll them, open things, tick ingredients.</p>
+
+  <h2 id="mechanic">Mechanic</h2>
+  <p>The same moment on a phone: you've read the intro and want to start.</p>
+  <div class="glance" id="gm"></div>
+  <div id="ms"></div>
+
+  <h3 id="measured" style="margin-top:44px">How far down the ingredients start</h3>
+  <p class="muted">Phone, 390&nbsp;px wide, in px from the top of the page. One screen is about 844&nbsp;px.</p>
+  <div class="scroll"><table>
+    <thead><tr><th>Option</th><th>Onion burger</th><th>Pizza dough</th><th>Beef stew</th><th>Milanese</th></tr></thead>
+    <tbody><tr><td><span class="id">M1</span>Today's callout</td><td>1,002</td><td>1,040</td><td>736</td><td>525</td></tr>
+<tr><td><span class="id">M2</span>One line, then the rest</td><td>590</td><td>863</td><td>597</td><td>538</td></tr>
+<tr><td><span class="id">M3</span>The ratio as a figure</td><td>988</td><td>1,086</td><td>716</td><td>541</td></tr>
+<tr><td><span class="id">M4</span>After the method</td><td>460</td><td>652</td><td>503</td><td>447</td></tr>
+<tr><td><span class="id">M5</span>Popout by the ingredients</td><td>396</td><td>588</td><td>439</td><td>383</td></tr></tbody>
+  </table></div>
+
+  <h2 id="notes">Notes</h2>
+  <p>The same moment on a phone: you've just finished the method.</p>
+  <div class="glance" id="gn"></div>
+  <div id="ns"></div>
+
+  <h3 id="leads" style="margin-top:44px">Lead phrases on notes</h3>
+  <p>Method steps now open with a bold lead phrase. Notes could too, which lets a long list be scanned without folding any of it. Tick "Lead phrases on notes" above to see them in the frames.</p>
+  <div class="two">
+    <div><span class="lbl">As written</span><ul><li>Salting the sliced onion and squeezing it in a towel takes out water, so it browns faster and doesn't steam the crust off the beef.</li><li>A burger press, a heavy pot, or a second spatula stacked on the first all work. Thin spatulas bend.</li><li>Don't oil the griddle. The beef renders enough fat for the onion.</li></ul></div>
+    <div><span class="lbl">With lead phrases</span><ul><li><strong>Drier onion.</strong> Salting the sliced onion and squeezing it in a towel takes out water, so it browns faster and doesn't steam the crust off the beef.</li><li><strong>What to press with.</strong> A burger press, a heavy pot, or a second spatula stacked on the first all work. Thin spatulas bend.</li><li><strong>No oil.</strong> Don't oil the griddle. The beef renders enough fat for the onion.</li></ul></div>
+  </div>
+
+  <h2 id="together">Whole pages</h2>
+  <p>The two sections have to work together, so here are two complete pages, from the top.</p>
+  <div id="cs"></div>
+
+  <h2 id="considered">Left out, and why</h2>
+  <ul>
+    <li><strong>The Mechanic at the top of the sidebar.</strong> Turned down on 2026-11-07 (<a href="recipe-mechanic.html">recipe-mechanic.html</a>, C): it made the sidebar run 422&nbsp;px past Chai's article.</li>
+    <li><strong>Opening on hover.</strong> It doesn't work on a phone, and the site keeps popups to the ones a reader asks for.</li>
+    <li><strong>Sorting notes by kind</strong> (storage, swaps, fixes). About half of the 415 bulleted notes don't match any of those, so every page would need rewriting.</li>
+    <li><strong>A new fence for either section.</strong> Both are prose, and read best in Obsidian as prose.</li>
+  </ul>
+  <footer class="site"><span>© 2026 Bruce Alderson</span><span>Built in Canada 🇨🇦</span><span>mockups/mechanic-notes.html</span></footer>
+</div>
+
+<script src="questions-panel.js"></script>
+<script>
+(function () {
+  var M = [
+    { id: 'M1', n: 1, name: "Today's callout", idea: 'The whole Mechanic in a bordered box between the intro and the ingredients.',
+      good: 'Nothing is hidden, and the diagram is large. It was the fix for a Mechanic that used to be lost in the sidebar.',
+      cost: 'A box with a coloured edge looks like a side remark, and it pushes the ingredients past the first phone screen on two of these four recipes.',
+      write: 'As now.', files: 'None.', repo: 'No change.' },
+    { id: 'M2', n: 2, rec: 1, name: 'One line, then the rest', idea: 'The first sentence and a small ratio always show. "Why it works" opens the rest, in place, with the full diagram.',
+      good: 'You get the point without a tap, so it reads as part of the recipe. A Mechanic of one sentence shows no control at all.',
+      cost: "The rest is folded, and not every browser's find-in-page looks inside a fold. A weak first sentence now stands alone.",
+      write: 'As now, with a first sentence that states the principle by itself.', ex: '## Mechanic\n\nThe onion is smashed into the patty,\nnot cooked beside it. A ball of beef goes\non a hot griddle under a pile of…',
+      files: 'About 8 need a better first sentence, such as "Two methods for different results."', repo: 'Fugu, medium: script and styles, plus opening it for links and printing.' },
+    { id: 'M3', n: 3, name: 'The ratio as a figure', idea: 'The diagram leads at full size, and the text is its explanation, like a figure in a cookbook.',
+      good: 'The most handsome version, and the numbers can be read from across the counter.',
+      cost: 'Only 35 of 114 Mechanics have a diagram. The rest fall back to plain text between two rules (see Beef stew). It saves almost no height on a phone.',
+      write: 'As now, with a <code>formula</code> block where there is a ratio.', files: 'None to start. Up to 79 have no diagram, and many have no ratio to draw.', repo: 'Fugu, small: mostly styles.' },
+    { id: 'M4', n: 4, name: 'After the method', idea: 'The Mechanic becomes "Why it works", a full section after the method, with a link to it under the intro.',
+      good: 'The recipe starts right away, and the explanation gets room to grow. Nothing is folded.',
+      cost: "The site's promise is ratios, and this puts them last. Some Mechanics are instructions you need first, such as adding the baking powder just before cooking.",
+      write: 'As now; the page moves it.', files: 'None, though Mechanics that hold an instruction would need it in the method too.', repo: 'Fugu, small to medium: script, styles, one label.' },
+    { id: 'M5', n: 5, name: 'Popout by the ingredients', idea: 'A Mechanic button beside the ingredients heading opens it over the page: a card on a desktop, a sheet from the bottom on a phone.',
+      good: 'The cleanest page, in a pattern the scale menu already uses.',
+      cost: "Nothing on the page says what's inside, so new readers will pass it by. It covers the recipe while open, and it's in one place, so you scroll back up for it mid-method.",
+      write: 'As now.', files: 'None.', repo: 'Fugu, medium: script and styles, focus and Escape handling.' }
+  ];
+  var N = [
+    { id: 'N1', n: 1, name: "Today's sidebar", idea: 'Small grey text in the sidebar on a desktop, inside the closed Recipe notes box on a phone.',
+      good: 'Short notes sit beside the recipe on a wide screen.', cost: "A phone shows nothing at the end of the method, and long notes get the narrowest column. They don't print.",
+      write: 'As now.', files: 'None.', repo: 'No change.' },
+    { id: 'N2', n: 2, rec: 1, name: 'After the method', idea: 'Notes follow the method as a full section at reading size, and "4 notes" under the intro links down to them.',
+      good: 'You reach them by reading on, at any length, with sub-headings, on every screen and on paper. Two short notes look just as natural.',
+      cost: 'On a desktop they are no longer beside the ingredients, so a tip for before you start depends on the link at the top.',
+      write: 'As now. <code>###</code> headings work for long ones.', files: 'None. Notes are already last on 168 of 171 pages.', repo: 'This site, small: take <code>notes</code> out of <code>recipeSidebar</code>. Fugu, small: the link, the dash bullets.' },
+    { id: 'N3', n: 3, name: 'A peek, then all of it', idea: 'Notes stay in the sidebar in darker, larger text, cut to a few lines with "Show all". On a phone they follow the method the same way.',
+      good: 'Keeps notes beside the recipe on a desktop, and the page stays short.', cost: 'It hides the long notes you want to encourage, and still gives them a narrow column.',
+      write: 'As now.', files: 'None.', repo: 'Fugu, medium: script and styles.' },
+    { id: 'N4', n: 4, name: 'On the step', idea: 'Each note sits under the step it helps with, as a small line that opens. Notes about no one step stay at the end.',
+      good: "The best timing: you read about the press as you're about to press.",
+      cost: 'Somebody has to place each note, it breaks up the method, and typical notes (keeps 3 days, freezes well) belong to no step. See Beef stew.',
+      write: 'Markdown footnotes, which Obsidian also reads.', ex: 'Press each ball flat through the onion.[^press]\n\n[^press]: **What to press with.** A burger\npress, a heavy pot, or a second spatula…',
+      files: 'Every page that uses it, note by note: 415 bulleted notes on 171 pages.', repo: 'Fugu, large: turning footnotes into step notes.' },
+    { id: 'N5', n: 5, name: 'Topics that open', idea: 'After the method, Notes is a list of topics, each opening in place.',
+      good: 'The shortest view of very long notes, and you see every topic at once.', cost: 'On most pages it hides one or two lines behind a tap. Every note needs a name.',
+      write: 'A <code>###</code> heading or a bold lead phrase on every note.', ex: '- **Drier onion.** Salting the sliced onion\n  and squeezing it in a towel…', files: 'Nearly all 171: only two pages have either today. The names here were written for this mock.', repo: 'Fugu, medium: script and styles.' }
+  ];
+  var C = [
+    { id: 'C1', m: 2, n: 2, rec: 1, name: 'The point up top, notes at the end (M2 + N2)', idea: 'One line of Mechanic with "Why it works" and "4 notes" together under it. Then ingredients, method, and notes at full size.',
+      good: 'Each part shows up when it helps: the principle before you start, the detail if you want it, the notes once the method is done.', cost: 'Two changes to learn at once, and the phone box needs a new name, since the notes have left it.',
+      write: 'As now, with a first sentence that stands alone.', files: 'About 8 first sentences.', repo: 'Fugu, medium. This site, small.' },
+    { id: 'C2', m: 4, n: 2, name: 'Cook first, read after (M4 + N2)', idea: 'The intro, two links, and straight to the ingredients. "Why it works" and Notes follow the method as one read.',
+      good: 'The plainest page, with nothing folded anywhere. It prints as it looks.', cost: 'The ratio is out of sight until the end.',
+      write: 'As now.', files: 'None required.', repo: 'Fugu, small to medium. This site, small.' }
+  ];
+
+  var S = { r: 'oklahoma-fried-onion-burger', t: matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light', lead: false };
+  try { Object.assign(S, JSON.parse(localStorage.getItem('mechanic-notes') || '{}')); } catch (e) {}
+  function url(m, n, at) { return 'mechanic-notes/' + S.r + '.html?m=' + m + '&n=' + n + (at ? '&at=' + at : '') + (S.t === 'dark' ? '&t=dark' : '') + (S.lead ? '&lead=1' : ''); }
+  function frame(w, h, m, n, at, title) { return '<div class="fr" data-w="' + w + '" data-h="' + h + '"><iframe loading="lazy" title="' + title.replace(/"/g, '&quot;') + '" data-m="' + m + '" data-n="' + n + '" data-at="' + (at || '') + '" width="' + w + '" height="' + h + '"></iframe></div>'; }
+  function option(o, m, n, atPhone, atDesk, capPhone, capDesk) {
+    return '<section class="opt' + (o.rec ? ' is-rec' : '') + '" id="' + o.id + '"><div class="head"><h3><span class="id">' + o.id + '</span>' + o.name + (o.rec ? '<span class="rec">Recommended</span>' : '') + '</h3><p>' + o.idea + '</p></div>' +
+      '<div class="frames"><figure class="ph"><figcaption>' + capPhone + '</figcaption>' + frame(390, 844, m, n, atPhone, o.id + ' on a phone') + '</figure>' +
+      '<figure class="dk"><figcaption><span>' + capDesk + '</span><a class="full" target="_blank" data-m="' + m + '" data-n="' + n + '">Open full size</a></figcaption>' + frame(1280, 1060, m, n, atDesk, o.id + ' on a desktop') + '</figure></div>' +
+      '<div class="facts"><div><h4>What it does well</h4><p>' + o.good + '</p><h4>What it costs</h4><p>' + o.cost + '</p></div>' +
+      '<div><h4>What you write</h4><p>' + o.write + '</p>' + (o.ex ? '<pre>' + o.ex + '</pre>' : '') + '</div>' +
+      '<div><h4>Recipes to edit</h4><p>' + o.files + '</p><h4>Where it changes</h4><p>' + o.repo + '</p></div></div></section>';
+  }
+  function glance(list, isM) { return list.map(function (o) { return '<a href="#' + o.id + '">' + frame(390, 844, isM ? o.n : 1, isM ? 1 : o.n, isM ? 'intro' : 'end', o.id + ' at a glance') + '<span class="cap"><span class="id">' + o.id + '</span>' + o.name + '</span></a>'; }).join(''); }
+  var $ = function (s) { return document.querySelector(s); };
+  $('#gm').innerHTML = glance(M, true); $('#gn').innerHTML = glance(N, false);
+  $('#ms').innerHTML = M.map(function (o) { return option(o, o.n, 1, 'intro', '', 'Phone, 390 px, from the intro', 'Desktop, 1280 px, from the top'); }).join('');
+  $('#ns').innerHTML = N.map(function (o) { return option(o, 1, o.n, 'end', o.n === 1 || o.n === 3 ? '' : 'end', "Phone, 390 px, at the method's end", o.n === 1 || o.n === 3 ? 'Desktop, 1280 px, from the top' : "Desktop, 1280 px, at the method's end"); }).join('');
+  $('#cs').innerHTML = C.map(function (o) { return option(o, o.m, o.n, '', '', 'Phone, 390 px, from the top', 'Desktop, 1280 px, from the top'); }).join('');
+
+  function size() {
+    document.querySelectorAll('.fr').forEach(function (f) {
+      var w = +f.dataset.w, h = +f.dataset.h, box = f.closest('.frames'), k;
+      if (!box) k = f.parentNode.clientWidth / w;
+      else {
+        var all = box.clientWidth, stack = innerWidth <= 760, ph = stack ? Math.min(all, 390) : Math.min(330, all * .32);
+        k = w === 390 ? ph / 390 : (stack ? all : all - ph - 18) / w;
+        // Both frames end level when they sit side by side.
+        if (w === 1280 && !stack) h = Math.min(1300, ph / 390 * 844 / k);
+      }
+      f.style.width = w * k + 'px'; f.style.height = h * k + 'px';
+      var i = f.firstChild; i.style.transform = 'scale(' + k + ')'; i.style.height = h + 'px';
+    });
+  }
+  function draw() {
+    document.documentElement.dataset.theme = S.t;
+    document.querySelectorAll('iframe').forEach(function (f) { f.src = url(f.dataset.m, f.dataset.n, f.dataset.at); });
+    document.querySelectorAll('a.full').forEach(function (a) { a.href = url(a.dataset.m, a.dataset.n); });
+    ['r', 't'].forEach(function (k) { document.querySelectorAll('#' + k + ' button').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.v === S[k])); }); });
+    $('#lead').checked = S.lead;
+  }
+  function keep() { try { localStorage.setItem('mechanic-notes', JSON.stringify(S)); } catch (e) {} }
+  ['r', 't'].forEach(function (k) { $('#' + k).addEventListener('click', function (e) { var b = e.target.closest('button'); if (b) { S[k] = b.dataset.v; draw(); keep(); } }); });
+  $('#lead').addEventListener('change', function (e) { S.lead = e.target.checked; draw(); keep(); });
+
+  // Sized before the panel mounts: full-width frames would make a phone report a wide window.
+  size(); draw(); new ResizeObserver(size).observe($('.wrap'));
+
+  QuestionsPanel.mount({
+    key: 'mechanic-notes-r1',
+    title: 'Mechanic and Notes',
+    note: 'Copy Answers, then paste them to the commander. Add anything else by ID, such as "M2: make the ratio bigger".',
+    questions: [
+      { q: 'Which <b>Mechanic</b>?', options: ["M1 Keep today's callout", 'M2 One line, then the rest', 'M3 The ratio as a figure', 'M4 After the method', 'M5 Popout by the ingredients', 'Mechanic: none of these, another round'], rec: 1, target: '#mechanic' },
+      { q: 'In M2, where does the short line come from? Automatic needs about 8 first sentences rewritten. Marking it yourself means a blank line after it, on every recipe you want folded.', options: ['M2 line: first sentence, automatic', 'M2 line: I mark it with a blank line', 'M2 line: not using M2'], rec: 0, target: '#M2' },
+      { q: 'Which <b>Notes</b>?', options: ["N1 Keep today's sidebar", 'N2 After the method', 'N3 A peek, then all of it', 'N4 On the step', 'N5 Topics that open', 'Notes: none of these, another round'], rec: 1, target: '#notes' },
+      { q: 'Show a link such as "4 notes" near the top, down to the notes?', options: ['Notes link: yes', 'Notes link: no'], rec: 0, target: '#N2' },
+      { q: 'Open each note with a bold lead phrase, like the method steps?', options: ['Lead phrases: on new and edited notes', 'Lead phrases: also go back over the long ones', 'Lead phrases: no'], rec: 0, target: '#leads' },
+      { q: 'With Notes out of it, what should the phone\'s "Recipe notes" box be called? It still holds times, To serve and Variations.', options: ['Phone box: Recipe details', 'Phone box: keep Recipe notes', "Phone box: another name, I'll say"], rec: 0, target: '#C1' },
+      { q: 'Which <b>whole page</b> should be built?', options: ['C1 The point up top, notes at the end', 'C2 Cook first, read after', 'Build the M and N I picked above', 'Page: needs another round'], rec: 0, target: '#together' }
+    ]
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,103 @@
+/* The Mechanic and Notes options of ../mechanic-notes.html, on top of the
+   site's own built stylesheet (site.css, a snapshot). Classes are mn-*. */
+html { scrollbar-width: none; }
+html::-webkit-scrollbar { display: none; }
+.mn-cap { font: 600 .72rem/1.4 var(--font-sans); letter-spacing: .1em; text-transform: uppercase; color: var(--accent-strong); }
+.article-content .mn-plain p { margin: 0; }
+.article-content .mn-plain p + p, .article-content .mn-plain p + ul { margin-top: .7em; }
+
+/* A quiet text control: M2's reveal, the "4 notes" link, N3's button. */
+.mn-ctl { font: 600 .82rem/1.4 var(--font-sans); color: var(--accent-strong) !important; background: none; border: 0; cursor: pointer;
+  display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0; text-decoration: none !important; }
+.mn-ctl:hover { text-decoration: underline !important; text-underline-offset: 3px; }
+.mn-ctl:focus-visible, .mn-ctl summary:focus-visible, summary:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; border-radius: 3px; }
+.mn-chev { width: 14px; height: 14px; flex: none; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; transition: transform .15s; }
+details[open] > summary .mn-chev { transform: rotate(180deg); }
+details > summary { list-style: none; }
+details > summary::-webkit-details-marker { display: none; }
+
+/* The small ratio: the card strip's drawing, with its labels. */
+.mn-strip { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; margin: 10px 0 0; color: var(--ink); }
+.mn-strip .s { display: inline-flex; align-items: center; gap: 5px; }
+.mn-strip svg { width: 26px; height: 26px; }
+.mn-strip b { font: 600 .92rem var(--font-mono); color: var(--accent-strong); font-variant-numeric: tabular-nums; }
+.mn-strip i { font: 600 .8rem var(--font-sans); font-style: normal; }
+.mn-strip .o { font: 600 1rem var(--font-mono); color: var(--accent); margin: 0 4px; }
+
+/* M2: one line, then the rest */
+.mn-line { margin: 26px 0 30px; padding: 14px 0 0; border-top: 1px solid var(--border-strong); border-bottom: 1px solid var(--border-strong); position: relative; }
+.article-content .mn-line .mn-lead { font-size: 1.125rem; line-height: 1.5; margin: 2px 0 0; color: var(--ink); }
+.mn-line .mn-rest { padding: 0 0 16px; }
+.mn-line .mn-rest .formula { margin: 14px 0 0; }
+.mn-line:has(details[open]) .mn-strip { display: none; }
+.mn-foot { position: relative; }
+.mn-foot > .mn-jump { position: absolute; right: 0; top: 0; }
+.mn-line.bare { padding-bottom: 14px; }
+
+/* M3: the ratio as a figure */
+.mn-plate { margin: 26px 0 30px; padding: 18px 0 20px; border-top: 1px solid var(--border-strong); border-bottom: 1px solid var(--border-strong); container-type: inline-size; }
+.mn-plate .in { display: grid; gap: 18px 28px; align-items: center; margin-top: 6px; }
+.article-content .mn-plate p { font-size: .95rem; line-height: 1.55; margin: 0; }
+.mn-plate .formula { margin: 0; }
+.mn-plate .f-icons { height: auto !important; }
+.mn-plate .f-slot { gap: 4px; }
+.mn-plate .formula-row { gap: 0 14px; }
+.article-content .mn-plate .formula .f-op { width: 40px; margin: 0; line-height: 76px; }
+.mn-plate .f-icons svg { width: 76px !important; height: 76px !important; }
+.mn-plate .f-num { font-size: 2.1rem !important; }
+.mn-plate .f-label { font-size: .92rem !important; }
+@container (min-width: 520px) { .mn-plate .in.has-fig { grid-template-columns: 1.05fr 1fr; } }
+
+/* M4 and N2: pointers under the intro */
+.mn-row { display: flex; flex-wrap: wrap; gap: 0 24px; margin: 8px 0 18px; }
+
+/* M5: a popout by the ingredients */
+.mn-pop-btn { position: absolute; right: 40px; bottom: 0; font: 600 .78rem/1 var(--font-sans); letter-spacing: 0; color: var(--accent-strong); background: var(--surface);
+  border: 1px solid var(--border-strong); border-radius: 5px; height: 28px; padding: 0 10px; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; }
+.mn-pop-btn:hover { border-color: var(--accent); }
+.mn-pop { position: fixed; inset: auto; margin: 0; width: 400px; max-width: calc(100vw - 32px); max-height: 80vh; overflow: auto; color: var(--ink); background: var(--surface);
+  border: 1px solid var(--border-strong); border-radius: 8px; box-shadow: 0 10px 30px rgba(0,0,0,.16); padding: 14px 18px 18px; }
+.mn-pop p { font-size: .98rem; line-height: 1.55; }
+.mn-pop .hd { display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px; }
+.mn-pop .x { font: 400 1.3rem/1 var(--font-sans); color: var(--ink-muted); background: none; border: 0; width: 44px; height: 36px; margin-right: -14px; cursor: pointer; }
+.mn-pop .formula { margin: 14px 0 0; }
+@media (max-width: 680px) {
+  .mn-pop { inset: auto 0 0 0; width: 100%; max-width: none; border-radius: 14px 14px 0 0; border-width: 1px 0 0; padding-bottom: 28px; }
+  .mn-pop::backdrop { background: rgba(0,0,0,.35); }
+}
+
+/* Notes in the article: N2, N4's leftovers, N5 */
+.mn-notes ul { list-style: none; padding: 0; margin: 0 0 1em; }
+.mn-notes li { position: relative; padding-left: 1.5em; margin: 0 0 .65em; }
+.mn-notes li::before { content: '—'; position: absolute; left: 0; color: var(--ink-faint); }
+.mn-notes li::marker { content: none; }
+.mn-notes h3 { font: 700 1.05rem/1.4 var(--font-sans); margin: 1.5em 0 .4em; }
+.mn-notes h2 .c { font: 500 .85rem var(--font-mono); color: var(--ink-muted); margin-left: 10px; }
+
+/* N3: a peek, then all of it */
+.mn-peek .clip { position: relative; max-height: 210px; overflow: hidden; }
+.mn-peek .clip::after { content: ''; position: absolute; inset: auto 0 0; height: 70px; background: linear-gradient(transparent, var(--bg)); }
+.mn-peek.all .clip, .mn-peek.short .clip { max-height: none; }
+.mn-peek.all .clip::after, .mn-peek.short .clip::after { display: none; }
+.recipe-sidebar-section.mn-peek > .clip > *, .recipe-sidebar-section.mn-peek li { color: var(--ink) !important; font-size: .9rem !important; line-height: 1.5; }
+.mn-peek .clip p { margin: 0 0 .6em; }
+@media (max-width: 1023px) {
+  .recipe-sidebar-section.mn-peek > .clip > *, .recipe-sidebar-section.mn-peek li { font-size: 1rem !important; }
+  .mn-peek .clip { max-height: 260px; }
+}
+
+/* N4: on the step */
+.article-content .mn-step { margin: -.35em 0 1.1em; border-left: 2px solid var(--accent); padding-left: 14px; }
+.mn-step > summary { font: 600 .85rem/1.4 var(--font-sans); color: var(--accent-strong); cursor: pointer; display: inline-flex; align-items: center; gap: 7px; min-height: 32px; }
+.article-content .mn-step p { margin: 0 0 .5em; font-size: .97rem; line-height: 1.55; }
+
+/* N5: topics that open */
+.mn-topics details { border-bottom: 1px solid var(--border); }
+.mn-topics details:first-of-type { border-top: 1px solid var(--border); }
+.mn-topics summary { display: flex; align-items: center; justify-content: space-between; gap: 14px; min-height: 48px; cursor: pointer; font: 600 .98rem/1.4 var(--font-sans); }
+.mn-topics summary:hover { color: var(--accent-strong); }
+.mn-topics summary .mn-chev { color: var(--ink-faint); }
+.mn-topics .b { padding: 0 0 12px; }
+.mn-topics .b p { margin: 0 0 .7em; }
+
+@media print { .mn-ctl, .mn-pop-btn, .mn-row, .mn-strip { display: none !important; } }

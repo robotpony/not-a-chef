@@ -333,6 +333,17 @@ at `/mockups/`.
   sidebar runs 265px past the article as built, 33px with B, and 422px
   with C. The questions are in `docs/REVIEW.md`.
 
+- **`mechanic-notes.html`**: proposal, round 1 (2026-12-23), for a clearer
+  Mechanic and harder-to-miss Notes. Not decided. Five versions of each
+  (M1 and N1 are today), then two whole pages (C1, C2), on four real
+  recipes at phone and desktop widths, light and dark. Recommended: C1,
+  which is M2 (the Mechanic's first sentence and a small ratio, with "Why
+  it works" opening the rest) and N2 (Notes after the method at full size,
+  linked from the top). The frames are snapshots of built pages in
+  `mechanic-notes/`, so it opens from disk without `serve.py`. The
+  questions are in its side panel (`questions-panel.js`, copied unchanged
+  from the commander plugin and shared by any mock here that needs one).
+
 - **`food-log-sidebar.html`**: proposal (2026-11-07) for PLAN.md Design v2
   "Food Log sidebar": the Months list on real Food Log pages, rebuilt three
   ways. A is as built (39 rows, 20 reading "undated"), B groups the months
