@@ -14,7 +14,9 @@ French dressing is a classic early restaurant memory for us. The [[Emulsify|emul
 
 ## Mechanic
 
-Equal parts oil and lemon juice makes this sharper than a modern vinaigrette: the usual ratio is 3:1. The dry mustard emulsifies it. Garlic goes in split rather than crushed so it infuses gently over days rather than overwhelming the dressing immediately.
+Equal parts oil and lemon juice makes this sharper than a modern vinaigrette: the usual ratio is 3:1.
+
+The dry mustard emulsifies the dressing. Garlic goes in split rather than crushed so it infuses gently over days rather than overwhelming the dressing immediately.
 
 ```formula
 oil     | Oil   | 1
@@ -45,7 +47,7 @@ Any tossed salad.
 
 ## Notes
 
-- The 1:1 oil-to-lemon ratio is noticeably tart. For a mellower dressing, increase oil to 90 ml (6 tablespoons).
-- Remove the garlic after a week if the flavour gets too strong.
-- Keeps 2–3 weeks refrigerated.
-- Recipe from Don's mother, via the family archive.
+- **Less tart.** The 1:1 oil-to-lemon ratio is noticeably tart. For a mellower dressing, increase oil to 90 ml (6 tablespoons).
+- **Strong garlic.** Remove the garlic after a week if the flavour gets too strong.
+- **Storage.** Keeps 2–3 weeks refrigerated.
+- **Source.** Recipe from Don's mother, via the family archive.

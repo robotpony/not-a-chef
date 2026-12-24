@@ -69,12 +69,16 @@ In toasted buns with burger sauce and pickles (toast the cut sides in a dry non-
 
 ## Variations
 
-**Potato instead of rice.** Use 1 cup cold mashed potato in place of the rice. Softer and creamier inside; [[Dredge|dredge]] the patties in breadcrumbs before frying for a firmer crust.
+### Potato instead of rice
 
-**Chewy and vegan.** [[Vegan burger]] is a heavier take on this pattern: two kinds of beans, mushrooms and nuts as the vegetables, and vital wheat gluten and oats as the binder. Denser and meatier; it holds together without egg.
+Use 1 cup cold mashed potato in place of the rice. Softer and creamier inside; [[Dredge|dredge]] the patties in breadcrumbs before frying for a firmer crust.
+
+### Chewy and vegan
+
+[[Vegan burger]] is a heavier take on this pattern: two kinds of beans, mushrooms and nuts as the vegetables, and vital wheat gluten and oats as the binder. Denser and meatier; it holds together without egg.
 
 ## Notes
 
-- Water is what breaks a veg patty, so dry or cook every wet ingredient first: pat the beans dry, sauté the vegetables, and smash anything round so it can't roll loose. 
-- If the beans still feel wet after patting, spread them on a tray and bake at 160°C (325°F) for 15 minutes, until the skins split.
-- Shaped patties freeze well between sheets of parchment. Cook from frozen over medium-low, about 7 minutes per side.
+- **Dry everything.** Water is what breaks a veg patty, so dry or cook every wet ingredient first: pat the beans dry, sauté the vegetables, and smash anything round so it can't roll loose. 
+- **Wet beans.** If the beans still feel wet after patting, spread them on a tray and bake at 160°C (325°F) for 15 minutes, until the skins split.
+- **Freezing.** Shaped patties freeze well between sheets of parchment. Cook from frozen over medium-low, about 7 minutes per side.

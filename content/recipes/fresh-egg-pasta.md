@@ -15,7 +15,9 @@ Making pasta by hand is easier than it looks. It takes about 20 minutes, plus a 
 
 ## Mechanic
 
-**250g flour to 2 whole eggs plus 4 yolks** is the ratio. Extra yolks rather than whole eggs make the pasta richer, more golden, and silkier in texture. The 30-minute rest after kneading relaxes the gluten so the dough sheets smoothly without springing back.
+**250g flour to 2 whole eggs plus 4 yolks** is the ratio.
+
+Extra yolks rather than whole eggs make the pasta richer, more golden, and silkier in texture. The 30-minute rest after kneading relaxes the gluten so the dough sheets smoothly without springing back.
 
 ```formula
 flour | Flour | 250 g
@@ -44,5 +46,5 @@ Cook in well-salted boiling water 2–3 minutes.
 
 ## Notes
 
-- A bowl works as well as the counter method.
-- Shaped pasta (dumplings, ravioli, tortellini) freezes well: freeze on a tray first, then bag.
+- **Using a bowl.** A bowl works as well as the counter method.
+- **Freezing.** Shaped pasta (dumplings, ravioli, tortellini) freezes well: freeze on a tray first, then bag.

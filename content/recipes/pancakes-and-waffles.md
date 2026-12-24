@@ -14,7 +14,9 @@ Our kids loved this recipe, and it makes an appearance most Christmas days still
 
 ## Mechanic
 
-The baking powder goes in last, just before cooking. Most baking powder is double-acting and saves most of its lift for the heat, so batter mixed early loses only some of its rise, but adding it at the last moment still gives a slightly lighter, fluffier result. Don't overmix once it's in.
+The baking powder goes in last, just before cooking.
+
+Most baking powder is double-acting and saves most of its lift for the heat, so batter mixed early loses only some of its rise, but adding it at the last moment still gives a slightly lighter, fluffier result. Don't overmix once it's in.
 
 ## Ingredients
 
@@ -44,5 +46,5 @@ Maple syrup. Butter. Berries if you have them.
 
 ## Notes
 
-- The same batter works for waffles. Heat the iron fully and brush it with oil, then fill it about two-thirds so the batter spreads to the edges. Cook until the steam slows and the waffle releases easily.
-- From Ann's dad, Will Imanse. The Alderson family's only pancake recipe.
+- **Waffles.** The same batter works for waffles. Heat the iron fully and brush it with oil, then fill it about two-thirds so the batter spreads to the edges. Cook until the steam slows and the waffle releases easily.
+- **Source.** A family recipe, and the Alderson family's only pancake recipe.

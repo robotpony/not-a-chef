@@ -41,4 +41,4 @@ Bake at 175°C (350°F) until browned and hollow-sounding when tapped underneath
 
 ## Notes
 
-- A scant cup is a cup less 1–2 tbsp. A heaping cup is a cup plus 1–2 tbsp.
+- **Scant and heaping.** A scant cup is a cup less 1–2 tbsp. A heaping cup is a cup plus 1–2 tbsp.

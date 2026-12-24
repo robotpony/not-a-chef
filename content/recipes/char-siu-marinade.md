@@ -13,7 +13,9 @@ A sweet and warming marinade for chicken and pork.
 
 ## Mechanic
 
-A **ratio-based marinade** where "1" equals ¼ cup (60 ml). Doubling or tripling scales cleanly. The marinade finishes as a reduction glaze: boil the remainder down until thick and sticky while the meat roasts.
+A **ratio-based marinade** where "1" equals ¼ cup (60 ml).
+
+Doubling or tripling scales cleanly. The marinade finishes as a reduction glaze: boil the remainder down until thick and sticky while the meat roasts.
 
 ## Ingredients
 
@@ -48,5 +50,5 @@ Over jasmine rice with stir-fried greens. Also good sliced over noodles.
 
 ## Notes
 
-- Tested on small boneless chicken thighs. Good result.
-- Without food colouring, the meat is brown rather than the classic red; no flavour difference.
+- **Test result.** Tested on small boneless chicken thighs. Good result.
+- **No colouring.** Without food colouring, the meat is brown rather than the classic red; no flavour difference.

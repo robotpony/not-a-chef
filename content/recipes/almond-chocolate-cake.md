@@ -15,7 +15,9 @@ This is a lovely, light, chocolate cake.
 
 ## Mechanic
 
-The beaten eggs and sugar are the only leavening: no flour, no baking powder. Beat until the mixture has tripled in volume and gone very pale; this is what lifts the cake. Ground almonds give it structure and a dense, fudgy crumb. **Don't overbake**: the skewer test fails here. You want the crust firm and the interior still moist.
+The beaten eggs and sugar are the only leavening: no flour, no baking powder.
+
+Beat until the mixture has tripled in volume and gone very pale; this is what lifts the cake. Ground almonds give it structure and a dense, fudgy crumb. **Don't overbake**: the skewer test fails here. You want the crust firm and the interior still moist.
 
 ## Ingredients
 
@@ -52,4 +54,4 @@ With whipped cream sweetened with a little icing sugar, and a dusting of cocoa s
 
 ## Notes
 
-Improves on the second day. Stores well in a tin for 2–3 days.
+**Storage.** Improves on the second day. Stores well in a tin for 2–3 days.

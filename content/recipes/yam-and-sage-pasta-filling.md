@@ -32,4 +32,4 @@ Chill before using. For easy portioning, roll the cooled filling into a log and 
 
 ## Notes
 
-- The lemon juice was missing from the first batch; adjust it to taste.
+- **Lemon juice.** This was missing from the first batch; adjust it to taste.

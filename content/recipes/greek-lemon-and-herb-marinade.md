@@ -39,8 +39,8 @@ Taste and adjust the pepper, salt, and sugar. It should taste balanced: tart, sa
 
 ## Notes
 
-- The salt is sized for a large cut, or that cut sliced into chops. For less protein, scale it at 2–2½ tsp per kg.
-- Amounts are estimates. I use what I have on hand and balance the tart, sweet, and salt at the end. Some lemons need more sugar to balance, and some garlic is stronger than others.
-- Works as a marinade on most proteins, but the herbs need gentle, slow cooking. Don't over-marinate; the acid changes the texture of the protein.
-- Also great for roast potatoes, rice, and Greek fried rice.
-- For a quicker, lemon-forward version, see [[Greek marinade]].
+- **Salt amount.** Sized for a large cut, or that cut sliced into chops. For less protein, scale it at 2–2½ tsp per kg.
+- **Balance to taste.** Amounts are estimates. I use what I have on hand and balance the tart, sweet, and salt at the end. Some lemons need more sugar to balance, and some garlic is stronger than others.
+- **Marinating.** Works as a marinade on most proteins, but the herbs need gentle, slow cooking. Don't over-marinate; the acid changes the texture of the protein.
+- **Other uses.** Also great for roast potatoes, rice, and Greek fried rice.
+- **See also.** For a quicker, lemon-forward version, see [[Greek marinade]].

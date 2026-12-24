@@ -15,7 +15,9 @@ This is the chocolate cake of my childhood, but using a more nuanced technique.
 
 ## Mechanic
 
-**About 1:3.6 cocoa to flour by weight** (75 g to 270 g). The fat combination (butter for flavour, oil for lasting moisture) outperforms either alone. One-bowl method: wet into dry. The batter is intentionally thin. Bake to touch, not skewer.
+**About 1:3.6 cocoa to flour by weight** (75 g to 270 g).
+
+The fat combination (butter for flavour, oil for lasting moisture) outperforms either alone. One-bowl method: wet into dry. The batter is intentionally thin. Bake to touch, not skewer.
 
 ## Ingredients
 
@@ -63,7 +65,7 @@ Pour all the batter into a single 23 × 33 cm (9 × 13 in) pan. Bake 34–38 min
 
 ## Notes
 
-- Coffee in the wet mix deepens the cocoa without adding coffee flavour at this proportion. Water works but coffee is better.
-- Dutch-process cocoa is strongly preferred. Natural cocoa gives a lighter result and needs the baking soda increased by ¼ teaspoon.
-- Keeps 2 days at room temperature, tightly wrapped. Improves slightly on day 2.
-- Synthesized from [King Arthur Baking](https://www.kingarthurbaking.com/recipes/chocolate-cake-recipe), [Smitten Kitchen](https://smittenkitchen.com/2010/08/everyday-chocolate-cake/), and [Mel's Kitchen Cafe](https://www.melskitchencafe.com/the-best-chocolate-cake/).
+- **Coffee.** In the wet mix, it deepens the cocoa without adding coffee flavour at this proportion. Water works but coffee is better.
+- **Cocoa type.** Dutch-process cocoa is strongly preferred. Natural cocoa gives a lighter result and needs the baking soda increased by ¼ teaspoon.
+- **Storage.** Keeps 2 days at room temperature, tightly wrapped. Improves slightly on day 2.
+- **Sources.** Synthesized from [King Arthur Baking](https://www.kingarthurbaking.com/recipes/chocolate-cake-recipe), [Smitten Kitchen](https://smittenkitchen.com/2010/08/everyday-chocolate-cake/), and [Mel's Kitchen Cafe](https://www.melskitchencafe.com/the-best-chocolate-cake/).

@@ -36,4 +36,4 @@ Bake until the centre is just set with a slight wobble, 50–55 minutes. Cool on
 
 ## Notes
 
-- Keep refrigerated once cooled.
+- **Storage.** Keep refrigerated once cooled.

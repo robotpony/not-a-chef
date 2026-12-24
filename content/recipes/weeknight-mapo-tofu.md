@@ -15,7 +15,9 @@ I make this for lunch more than dinner, and it's a tasty and quick meal.
 
 ## Mechanic
 
-**Toast the whole Sichuan peppercorns first**, then grind with the chilies and paprika. Adding soy along the edge of a hot wok caramelizes it before it hits the meat. Add tofu last and stir minimally; it breaks up easily.
+**Toast the whole Sichuan peppercorns first**, then grind with the chilies and paprika.
+
+Adding soy along the edge of a hot wok caramelizes it before it hits the meat. Add tofu last and stir minimally; it breaks up easily.
 
 ## Ingredients
 
@@ -61,6 +63,6 @@ Over steamed rice, topped with green onion greens and chili oil.
 
 ## Notes
 
-- For a properly numbing version, use up to 2–3 tablespoons of peppercorns.
-- Adapted toward Sichuan flavour from Kenji López-Alt's "The Wok."
-- Pre-cooked frozen mince works well: add directly from frozen and break up as it heats.
+- **More numbing.** For a properly numbing version, use up to 2–3 tablespoons of peppercorns.
+- **Source.** Adapted toward Sichuan flavour from Kenji López-Alt's "The Wok."
+- **Frozen mince.** Pre-cooked frozen mince works well: add directly from frozen and break up as it heats.

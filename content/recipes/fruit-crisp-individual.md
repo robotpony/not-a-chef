@@ -49,6 +49,6 @@ Warm, with ice cream or whipped cream.
 
 ## Notes
 
-- Tested with strawberry-rhubarb and vanilla. Good result.
-- Can be made in one cake pan instead; increase the baking time to 30–35 minutes.
-- For a full-pan topping, see [[Crisp topping]]. It uses cold butter cut into the dry ingredients, which gives a sandier, crisper result than this melted-butter version.
+- **Test result.** Tested with strawberry-rhubarb and vanilla. Good result.
+- **One cake pan.** Can be made in one cake pan instead; increase the baking time to 30–35 minutes.
+- **See also.** For a full-pan topping, see [[Crisp topping]]. It uses cold butter cut into the dry ingredients, which gives a sandier, crisper result than this melted-butter version.

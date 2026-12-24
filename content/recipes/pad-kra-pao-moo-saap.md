@@ -46,6 +46,6 @@ Serve the pork over rice, topped with a fried egg.
 
 ## Notes
 
-- Holy basil (bai kra pao) is not optional for the real flavour: peppery, almost clove-like. Thai sweet basil (horapa) is a common substitute but tastes anise-like and changes the dish.
-- High heat matters more than any single ingredient ratio. If your stove runs cool, cook in two batches rather than [[Crowding the pan|crowding]] the wok.
-- Traditional side: prik nam pla (fish sauce with sliced chili and lime).
+- **Holy basil.** Bai kra pao is not optional for the real flavour: peppery, almost clove-like. Thai sweet basil (horapa) is a common substitute but tastes anise-like and changes the dish.
+- **High heat.** Matters more than any single ingredient ratio. If your stove runs cool, cook in two batches rather than [[Crowding the pan|crowding]] the wok.
+- **Traditional side.** Prik nam pla (fish sauce with sliced chili and lime).

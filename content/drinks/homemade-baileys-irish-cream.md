@@ -18,7 +18,9 @@ We call this camping cream, but it's equally comforting around Christmas when th
 
 ## Mechanic
 
-Sweetened condensed milk carries both the sweetness and the body; regular milk is too thin, and evaporated milk won't thicken the same way. Blend everything **on low speed**. A high-speed blender whips air into the cream and can curdle it as the whiskey's alcohol hits the dairy.
+Sweetened condensed milk carries both the sweetness and the body; regular milk is too thin, and evaporated milk won't thicken the same way.
+
+Blend everything **on low speed**. A high-speed blender whips air into the cream and can curdle it as the whiskey's alcohol hits the dairy.
 
 ## Ingredients
 
@@ -58,6 +60,6 @@ Swap the vanilla for orange extract and add extra chocolate syrup.
 
 ## Notes
 
-- If it curdles, strain it through a fine sieve and skim any separation off the top.
-- Keeps in the fridge up to 2 months. Good for gifting in small swing-top bottles.
-- Serve it small, about 37 ml (1¼ oz) per glass, like the original Baileys.
+- **Curdling.** If it curdles, strain it through a fine sieve and skim any separation off the top.
+- **Storage and gifting.** Keeps in the fridge up to 2 months. Good for gifting in small swing-top bottles.
+- **Serving size.** Serve it small, about 37 ml (1¼ oz) per glass, like the original Baileys.

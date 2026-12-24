@@ -60,6 +60,6 @@ Spoon rice into bowls. Add cucumber, dressed lightly with some of the bowl dress
 
 ## Notes
 
-- Keep the centre red to pink; well-done tuna dries out fast.
-- The bowl dressing is the base layer; the tuna sauce punches up the fish specifically.
-- Crispy rice variation: fry cold leftover rice in oil until a crust forms before building the bowl.
+- **Doneness.** Keep the centre red to pink; well-done tuna dries out fast.
+- **Two sauces.** The bowl dressing is the base layer; the tuna sauce punches up the fish specifically.
+- **Crispy rice variation.** Fry cold leftover rice in oil until a crust forms before building the bowl.

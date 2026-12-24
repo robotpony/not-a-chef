@@ -12,7 +12,9 @@ This is a simplified version of the classic French-cut, slowly caramelized onion
 
 ## Mechanic
 
-The flavour comes from the fond: onions cooked low and slow for an hour or more until deeply browned, with the brown layer scraped off the bottom of the pot again and again before it burns. Traditionally the soup uses a homemade veal or beef stock, but it also works well with a [[Rich veg/mushroom stock]].
+The flavour comes from the fond: onions cooked low and slow for an hour or more until deeply browned.
+
+Scrape the brown layer off the bottom of the pot again and again before it burns. Traditionally the soup uses a homemade veal or beef stock, but it also works well with a [[Rich veg/mushroom stock]].
 
 ## Soup
 
@@ -52,5 +54,5 @@ Ladle the soup into individual oven-safe bowls or a larger casserole dish. Set t
 
 ## Notes
 
-- A pressure cooker can handle the first phase: cook the sliced onions with the fat at high pressure for 20–25 minutes, with a soft release, then cook uncovered, stirring, until the liquid is gone and the onions brown. The stovetop method is best.
-- Unless you have access to a great commercial stock (there aren't many good ones), make your own. It really makes the dish shine.
+- **Pressure cooker.** This can handle the first phase: cook the sliced onions with the fat at high pressure for 20–25 minutes, with a soft release, then cook uncovered, stirring, until the liquid is gone and the onions brown. The stovetop method is best.
+- **Homemade stock.** Unless you have access to a great commercial stock (there aren't many good ones), make your own. It really makes the dish shine.

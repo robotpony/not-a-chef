@@ -14,7 +14,9 @@ We tried this drink on a cruise this year, but over ice. It was a refreshing and
 
 ## Mechanic
 
-The drink is **4 : 2 : 1 : 8** Baileys, whiskey, Frangelico, and coffee, in 15 ml (½ oz) parts, with the cream floated on top. The cream floats only if it's whipped just enough to hold soft trails: liquid cream sinks and mixes into the coffee, and stiff cream sits on top in a lump. Pour it over the back of a spoon so it lands gently.
+The drink is **4 : 2 : 1 : 8** Baileys, whiskey, Frangelico, and coffee, in 15 ml (½ oz) parts, with the cream floated on top.
+
+The cream floats only if it's whipped just enough to hold soft trails: liquid cream sinks and mixes into the coffee, and stiff cream sits on top in a lump. Pour it over the back of a spoon so it lands gently.
 
 ```formula
 bottle | Baileys    | 4
@@ -42,8 +44,10 @@ Whisk the cream in a small jar or bowl until it thickens and just holds soft tra
 
 ## Variations
 
-**Over ice.** Use 120 ml (½ cup) cold brew or chilled coffee. Fill a rocks glass with ice, add the Baileys, whiskey, Frangelico, and coffee, and stir until the glass is cold. Float the cream the same way, or pour it in unwhipped and let it swirl through. Grate nutmeg over the top.
+### Over ice
+
+Use 120 ml (½ cup) cold brew or chilled coffee. Fill a rocks glass with ice, add the Baileys, whiskey, Frangelico, and coffee, and stir until the glass is cold. Float the cream the same way, or pour it in unwhipped and let it swirl through. Grate nutmeg over the top.
 
 ## Notes
 
-- A shot here is 30 ml (1 oz).
+- **Shot size.** 30 ml (1 oz).

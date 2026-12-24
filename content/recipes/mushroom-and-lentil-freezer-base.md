@@ -15,7 +15,9 @@ A savoury and tasty vegetarian base for stews, chilies, and soups.
 
 ## Mechanic
 
-This is a vegetarian analogue to [[Beef base]]. The **mushrooms must go through three stages** (dry → wet → dry + browned) before adding anything else: rushing this step produces a flat, steamed flavour instead of a deep savoury one.
+The **mushrooms must go through three stages** (dry → wet → dry + browned) before adding anything else.
+
+This is a vegetarian analogue to [[Beef base]]. Rushing the mushroom stages produces a flat, steamed flavour instead of a deep savoury one.
 
 ## Ingredients
 
@@ -52,5 +54,5 @@ Freeze in 300–500 g portions. Use as a base for pasta sauces, soups, taco fill
 
 ## Notes
 
-- Good enough to eat as a snack straight out of the pot.
-- When using it in a sauce, add a thickener (a cornstarch slurry works) to hold it together.
+- **Snacking.** Good enough to eat as a snack straight out of the pot.
+- **Thickening.** When using it in a sauce, add a thickener (a cornstarch slurry works) to hold it together.

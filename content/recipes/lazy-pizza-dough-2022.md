@@ -12,7 +12,9 @@ Some days I just want an easy pizza dough. I don’t want it 3 days from now, I 
 
 ## Mechanic
 
-Every ingredient here is scaled as a **baker's percentage** against the flour weight, so the recipe holds up if you scale it up or down. At 70% [[Hydration|hydration]] it's a medium-hydration dough, and the [[Flour protein content comparison|vital wheat gluten]] nudges standard Canadian AP flour (13.5% protein) toward bread-flour territory for more chew.
+Every ingredient here is scaled as a **baker's percentage** against the flour weight, so the recipe holds up if you scale it up or down.
+
+At 70% [[Hydration|hydration]] it's a medium-hydration dough, and the [[Flour protein content comparison|vital wheat gluten]] nudges standard Canadian AP flour (13.5% protein) toward bread-flour territory for more chew.
 
 ```formula
 flour   | Flour | 100
@@ -81,16 +83,16 @@ Cool the pizza on a wire rack. I don’t recommend cutting into molten hot pizza
 
 ## Notes
 
-Pizza in a home oven can be a bit frustrating, but the finish-it-in-a-pan-on-the-hob hack has saved me more than a few times. You can also par-bake the crust for ~10 minutes (until you see a tiny bit of colour), but I’ve always found this much less satisfying for my ego.
+**Home ovens.** Pizza in a home oven can be a bit frustrating, but the finish-it-in-a-pan-on-the-hob hack has saved me more than a few times. You can also par-bake the crust for ~10 minutes (until you see a tiny bit of colour), but I’ve always found this much less satisfying for my ego.
 
-The challenge is getting everything cooked to the right [[Doneness|doneness]] without a lot of practice, and there are several ways to do it:
+**Ways to bake.** The challenge is getting everything cooked to the right [[Doneness|doneness]] without a lot of practice, and there are several ways to do it:
 
-- **The easy bake:** 175°C (350°F) for 25–30 minutes, like a Roman pie or focaccia. It may bubble and lose its shape because the crust forms slowly, so docking the stretched dough helps. You won’t see scorch marks. Finding the right rack takes practice.
-- **The par-bake:** 220°C (425°F). Bake the crust until about half done, then dress it and finish baking until browned (at a lower temperature if you load it up like we do).
-- **The steel or stone:** 275°C (525°F), or as hot as the oven goes. Slide the pizza onto the stone and pray. Scorching will happen, so timing is key.
-- **The preheated sheet pan pile:** 250°C (475°F). Slide onto the stacked sheet pans (an oven-safe griddle works too, but watch for smoke). You get nice browning, and both sides will be done if you’ve picked the right rack.
+- **The easy bake.** 175°C (350°F) for 25–30 minutes, like a Roman pie or focaccia. It may bubble and lose its shape because the crust forms slowly, so docking the stretched dough helps. You won’t see scorch marks. Finding the right rack takes practice.
+- **The par-bake.** 220°C (425°F). Bake the crust until about half done, then dress it and finish baking until browned (at a lower temperature if you load it up like we do).
+- **The steel or stone.** 275°C (525°F), or as hot as the oven goes. Slide the pizza onto the stone and pray. Scorching will happen, so timing is key.
+- **The preheated sheet pan pile.** 250°C (475°F). Slide onto the stacked sheet pans (an oven-safe griddle works too, but watch for smoke). You get nice browning, and both sides will be done if you’ve picked the right rack.
 
 Keep practising and track your results. A mediocre home pizza is usually better than most quick delivery pizzas (assuming good ingredients and assembly).
 
-- For more flavour, start with a [[Poolish|poolish]]: mix 200 g of the flour, 200 g of the water, and a pinch of the yeast, and leave it covered at room temperature overnight, until it just starts to sink. Then mix the dough with everything that's left.
-- See also [[The Aldersons’ epic 12 days of pizza]], our family's 12-pizza Christmas marathon.
+- **Poolish for flavour.** For more flavour, start with a [[Poolish|poolish]]: mix 200 g of the flour, 200 g of the water, and a pinch of the yeast, and leave it covered at room temperature overnight, until it just starts to sink. Then mix the dough with everything that's left.
+- **See also.** [[The Aldersons’ epic 12 days of pizza]], our family's 12-pizza Christmas marathon.

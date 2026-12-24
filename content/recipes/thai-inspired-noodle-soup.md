@@ -59,5 +59,7 @@ In large bowls.
 
 ## Variations
 
-**Tofu.** Treat it exactly like the pork, and leave out the fish sauce.
+### Tofu
+
+Treat it exactly like the pork, and leave out the fish sauce.
 

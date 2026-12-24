@@ -55,4 +55,4 @@ Toss with the dressing. Store leftover salad and dressing separately if you can.
 
 ## Notes
 
-- For crunch, add a few handfuls of chopped nuts like cashews or pecans.
+- **Added crunch.** For crunch, add a few handfuls of chopped nuts like cashews or pecans.

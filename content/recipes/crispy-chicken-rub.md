@@ -14,7 +14,9 @@ When we crave shake-and-bake, this is what we make. It hits the same notes with 
 
 ## Mechanic
 
-**Baking powder in a dry rub** raises the surface pH of the skin, which helps it brown and crisp faster. Use it sparingly; too much leaves a chalky flavour. Mushroom powder, if you have it, adds quiet [[Umami|umami]] that amplifies any pan sauce or gravy.
+**Baking powder in a dry rub** raises the surface pH of the skin, which helps it brown and crisp faster.
+
+Use the baking powder sparingly; too much leaves a chalky flavour. Mushroom powder, if you have it, adds quiet [[Umami|umami]] that amplifies any pan sauce or gravy.
 
 ## Ingredients
 
@@ -35,5 +37,5 @@ Roast at 205–230°C (400–450°F) until the breasts reach 65°C and the dark 
 
 ## Notes
 
-- 230°C (450°F) gives maximum browning; use it only if your oven runs accurately at that temperature.
-- For a whole bird, see [[Roast poultry]] for the two-temperature timing method.
+- **Oven temperature.** 230°C (450°F) gives maximum browning; use it only if your oven runs accurately at that temperature.
+- **See also.** For a whole bird, see [[Roast poultry]] for the two-temperature timing method.

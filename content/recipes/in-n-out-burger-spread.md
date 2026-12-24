@@ -39,5 +39,5 @@ Spread on burger buns, use as a sandwich spread, or serve as a dip for fries.
 
 ## Notes
 
-- 0.05% MSG by weight is small enough that a kitchen scale is the only reliable way to measure it; volume spoons this small (smidgen, drop) are approximate.
-- Keeps refrigerated about 1 week in a sealed container.
+- **Measuring MSG.** 0.05% MSG by weight is small enough that a kitchen scale is the only reliable way to measure it; volume spoons this small (smidgen, drop) are approximate.
+- **Storage.** Keeps refrigerated about 1 week in a sealed container.

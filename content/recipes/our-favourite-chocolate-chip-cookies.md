@@ -51,4 +51,4 @@ Pudding and chip combinations we like:
 
 ## Notes
 
-- Store in an airtight container: a few days in the cupboard, a week in the fridge, or longer in the freezer.
+- **Storage.** Store in an airtight container: a few days in the cupboard, a week in the fridge, or longer in the freezer.

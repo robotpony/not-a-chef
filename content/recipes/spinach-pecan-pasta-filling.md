@@ -33,4 +33,4 @@ Mix the cooled spinach mixture thoroughly with the ricotta and Parmesan. Chill b
 
 ## Notes
 
-- Roll the cooled filling into a log and freeze it. You can then slice it into 5–10 g pieces, depending on the size of pasta you plan to fill.
+- **Freezing.** Roll the cooled filling into a log and freeze it. You can then slice it into 5–10 g pieces, depending on the size of pasta you plan to fill.

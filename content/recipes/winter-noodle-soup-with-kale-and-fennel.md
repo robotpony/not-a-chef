@@ -65,5 +65,5 @@ Cook the noodles separately for each meal, and ladle the soup over them in small
 
 ## Notes
 
-- Cooking the noodles separately keeps them from getting gummy. Most noodles work. Toasting them before cooking adds a nutty flavour.
-- Keeps in sealed containers in the fridge for 3–5 days. Reheat on the stove over low heat.
+- **Noodles.** Cooking the noodles separately keeps them from getting gummy. Most noodles work. Toasting them before cooking adds a nutty flavour.
+- **Storage.** Keeps in sealed containers in the fridge for 3–5 days. Reheat on the stove over low heat.

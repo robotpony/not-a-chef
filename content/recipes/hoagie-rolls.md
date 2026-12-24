@@ -14,7 +14,9 @@ Soft, chewy hoagie rolls built for serious sandwiches. A hoagie roll is a sort o
 
 ## Mechanic
 
-**Diastatic malt powder** is the key ingredient: its enzymes turn starch into sugar, which feeds the yeast and promotes browning. Steam in the first minutes of the bake gives the rolls a proper crust.
+**Diastatic malt powder** is the key ingredient: its enzymes turn starch into sugar, which feeds the yeast and promotes browning.
+
+Steam in the first minutes of the bake gives the rolls a proper crust.
 
 ## Dough
 
@@ -53,8 +55,8 @@ Cool completely on a wire rack.
 
 ## Notes
 
-- Diastatic malt powder is sold at baking specialty shops and online. It's not the same as malted milk powder.
-- Texture improves overnight. For that chewy hoagie texture, bag the cooled rolls and refrigerate them for 24 hours before making sandwiches.
-- For a lighter dough, cut the milk 50:50 with water. For a denser, softer crumb, use cream.
-- A 50:50 mix of whole wheat and white flour, or all-purpose flour, also works.
-- A food-safe spray bottle helps: mist the rolls before they go in and again halfway through.
+- **Finding malt powder.** Diastatic malt powder is sold at baking specialty shops and online. It's not the same as malted milk powder.
+- **Chewier overnight.** Texture improves overnight. For that chewy hoagie texture, bag the cooled rolls and refrigerate them for 24 hours before making sandwiches.
+- **Lighter or softer.** For a lighter dough, cut the milk 50:50 with water. For a denser, softer crumb, use cream.
+- **Flour swaps.** A 50:50 mix of whole wheat and white flour, or all-purpose flour, also works.
+- **Misting.** A food-safe spray bottle helps: mist the rolls before they go in and again halfway through.

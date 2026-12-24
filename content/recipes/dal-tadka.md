@@ -15,7 +15,9 @@ This is a warming, filling, vegetarian delight.
 
 ## Mechanic
 
-Red lentils cook fast and dissolve into a creamy base. The ratio matters: **1 cup lentils to 4–5 cups water**. Less water (1:4) gives a thicker dal you can heap on rice; more (1:5) gives something looser.
+Red lentils cook fast and dissolve into a creamy base, and the ratio matters: **1 cup lentils to 4–5 cups water**.
+
+Less water (1:4) gives a thicker dal you can heap on rice; more (1:5) gives something looser.
 
 ```formula
 lentils | Lentils | 1
@@ -75,7 +77,7 @@ For smokiness, try the dhungar technique: nestle a small metal bowl in the pot, 
 
 ## Notes
 
-- Masoor (red lentils) need no soaking. Toor dal benefits from 30 minutes in water first.
-- Hing smells aggressive in the jar; it mellows completely in hot fat and adds a savoury depth.
-- After pouring the tadka, spoon a bit of dal into the pan, stir to pick up the remaining spiced fat, and return it to the pot.
-- Leftovers thicken considerably. Loosen with water when reheating.
+- **Soaking.** Masoor (red lentils) need no soaking. Toor dal benefits from 30 minutes in water first.
+- **Hing.** Smells aggressive in the jar; it mellows completely in hot fat and adds a savoury depth.
+- **Rinse the pan.** After pouring the tadka, spoon a bit of dal into the pan, stir to pick up the remaining spiced fat, and return it to the pot.
+- **Leftovers.** These thicken considerably. Loosen with water when reheating.

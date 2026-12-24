@@ -15,7 +15,9 @@ This is a tasty topping for fruit, crisp casseroles, and other desserts.
 
 ## Mechanic
 
-The topping works as a top crust, a bottom crust, or both. Cold fat is what creates the crumbly, sandy texture; cut it in until the mixture clumps when pressed but stays loose otherwise. This v2 uses **60 g butter + 20 g neutral oil** instead of all butter, which slightly reduces richness and keeps the oats crisping evenly. Sugar is high (130 g, more than the oats and flour combined), which is what caramelizes and crisps the top; use less when the fruit is already sweet.
+Cold fat is what creates the crumbly, sandy texture; cut it in until the mixture clumps when pressed but stays loose otherwise.
+
+The topping works as a top crust, a bottom crust, or both. This v2 uses **60 g butter + 20 g neutral oil** instead of all butter, which slightly reduces richness and keeps the oats crisping evenly. Sugar is high (130 g, more than the oats and flour combined), which is what caramelizes and crisps the top; use less when the fruit is already sweet.
 
 ## Ingredients
 
@@ -40,8 +42,8 @@ With vanilla ice cream or whipped cream. Best warm.
 
 ## Notes
 
-- Fruit layer is not defined here. Add it based on what's in season. Stone fruit and berries need minimal sugar; apples and pears benefit from a bit more and some cinnamon.
-- The oil substitution is intentional; all butter is richer but the oats don't crisp as evenly.
-- One batch gives a thin layer over a 23×33 cm (9×13 in) pan. Make 1½ batches for a thick top, or when using it as both the bottom and top crust.
-- For single-serve ramekins, see [[Fruit crisp (individual)]], which uses a softer melted-butter topping.
-- Maple syrup in place of brown sugar adds flavour but loosens the mixture; reduce oil slightly to compensate.
+- **Fruit layer.** Not defined here. Add it based on what's in season. Stone fruit and berries need minimal sugar; apples and pears benefit from a bit more and some cinnamon.
+- **Butter and oil.** The oil substitution is intentional; all butter is richer but the oats don't crisp as evenly.
+- **Batch size.** One batch gives a thin layer over a 23×33 cm (9×13 in) pan. Make 1½ batches for a thick top, or when using it as both the bottom and top crust.
+- **See also.** For single-serve ramekins, see [[Fruit crisp (individual)]], which uses a softer melted-butter topping.
+- **Maple syrup.** In place of brown sugar, it adds flavour but loosens the mixture; reduce oil slightly to compensate.

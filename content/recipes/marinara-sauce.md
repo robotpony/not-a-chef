@@ -36,4 +36,4 @@ Add the rest of the herbs. Taste and adjust the seasoning. Stir in the butter of
 
 ## Notes
 
-- Good quality tomatoes shouldn't turn bitter over the long simmer.
+- **Bitterness.** Good quality tomatoes shouldn't turn bitter over the long simmer.

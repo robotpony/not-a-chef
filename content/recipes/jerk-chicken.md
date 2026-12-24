@@ -15,7 +15,9 @@ This recipe is based on something I found in a magazine in the 90s, recently upd
 
 ## Mechanic
 
-**Scotch bonnets** give jerk its heat and fruitiness; habaneros are the closest substitute. Allspice and cinnamon are the warm backbone, so don't reduce them. Blending everything wet makes a paste that clings to the chicken and penetrates it overnight.
+**Scotch bonnets** give jerk its heat and fruitiness; habaneros are the closest substitute.
+
+Allspice and cinnamon are the warm backbone, so don't reduce them. Blending everything wet makes a paste that clings to the chicken and penetrates it overnight.
 
 ## Ingredients
 
@@ -57,7 +59,7 @@ For smoke, grill the chicken over indirect heat with about ¼ cup whole allspice
 
 ## Notes
 
-- Great grilled or smoked.
-- Also works with pork sirloin tip or shoulder, cut into manageable pieces.
-- For skin-on pieces, score the skin deeply before marinating so the paste reaches the meat.
-- The marinade keeps in the fridge for up to a week.
+- **Cooking.** Great grilled or smoked.
+- **Pork.** Also works with pork sirloin tip or shoulder, cut into manageable pieces.
+- **Skin-on pieces.** Score the skin deeply before marinating so the paste reaches the meat.
+- **Storage.** The marinade keeps in the fridge for up to a week.

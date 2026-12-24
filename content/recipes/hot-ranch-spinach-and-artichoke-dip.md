@@ -35,4 +35,4 @@ With chips, vegetables, or crackers.
 
 ## Notes
 
-- Squeeze the spinach hard; wet spinach makes a watery dip.
+- **Watery dip.** Squeeze the spinach hard; wet spinach makes a watery dip.

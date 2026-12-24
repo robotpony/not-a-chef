@@ -15,7 +15,9 @@ Savoury and sweet, a subtle glaze for a clean and simple meal.
 
 ## Mechanic
 
-The miso paste acts as both marinade and glaze. White miso is sweeter and milder; red miso is deeper and saltier. **The marinade will start to firm up the fish** as the salt draws out moisture. This is not a problem and actually helps the glaze adhere. Pull at 50–53°C for medium.
+The miso paste acts as both marinade and glaze.
+
+White miso is sweeter and milder; red miso is deeper and saltier. **The marinade will start to firm up the fish** as the salt draws out moisture. This is not a problem and actually helps the glaze adhere. Pull at 50–53°C for medium.
 
 ## Ingredients
 
@@ -40,5 +42,5 @@ Over steamed rice or alongside simple roasted veg. Garnish with thinly sliced gr
 
 ## Notes
 
-- The sake can be reduced to 2 tablespoons if you prefer a stronger miso flavour.
-- Works equally well on black cod or halibut.
+- **Stronger miso.** The sake can be reduced to 2 tablespoons if you prefer a stronger miso flavour.
+- **Other fish.** Works equally well on black cod or halibut.

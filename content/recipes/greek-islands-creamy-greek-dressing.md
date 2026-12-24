@@ -38,8 +38,8 @@ A blender works too: blend everything except the oil, then drizzle the oil in wi
 
 ## Notes
 
-- Nearly any tasty vinegar works.
-- The lemon juice can be replaced by the same volume of vinegar.
-- The onion powder and basil are optional if you're out.
-- The mustard powder and Dijon help it stay emulsified. Without them it separates in the fridge more quickly.
-- Keeps a week in the fridge. The creamy version has raw yolk: use it within a few days, and use pasteurized yolks for anyone pregnant, elderly, very young, or immunocompromised.
+- **Vinegar.** Nearly any tasty vinegar works.
+- **Lemon swap.** Replace the juice with the same volume of vinegar.
+- **Optional seasonings.** The onion powder and basil are optional if you're out.
+- **Staying emulsified.** The mustard powder and Dijon help it stay emulsified. Without them it separates in the fridge more quickly.
+- **Storage.** Keeps a week in the fridge. The creamy version has raw yolk: use it within a few days, and use pasteurized yolks for anyone pregnant, elderly, very young, or immunocompromised.

@@ -30,4 +30,4 @@ Blend until completely smooth, adding water a little at a time until it's a thic
 
 ## Notes
 
-- Keeps a week in the fridge, or freeze in portions.
+- **Storage.** Keeps a week in the fridge, or freeze in portions.

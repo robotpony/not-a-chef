@@ -11,6 +11,8 @@ Pizza with less effort, what's not to like? A long rise time results in a deeper
 
 ## Mechanic
 
+No kneading here: a long rise time gives the dough a deeper flavour.
+
 Adapted from my traditional and very knead-y pizza dough, which we discovered by accident that one time when we somehow left it in a cupboard for a few days. It turns out [we weren’t the first ones to discover this](https://www.seriouseats.com/recipes/2012/03/jim-laheys-no-knead-pizza-dough-recipe.html), and it’s a fantastic way of making doughs in general.
 
 Many recipes use weights for ingredients ... this one does not. It is a lazy dough that can take as little as 10 minutes if you work at it. It also produces one of the nicest pizza and focaccia doughs I’ve ever made.
@@ -36,5 +38,5 @@ Divide the dough into 4–6 balls, depending on the size of your pizzas. Cover a
 
 ## Notes
 
-- For more flavour, start with a [[Poolish|poolish]]: mix 1 cup of the flour, 125 ml (½ cup) of the water, and a pinch of the yeast, and leave it covered at room temperature overnight, until it just starts to sink. Then mix the dough with everything that's left.
-- See also [[The Aldersons’ epic 12 days of pizza]], our family's 12-pizza Christmas marathon.
+- **Poolish for flavour.** For more flavour, start with a [[Poolish|poolish]]: mix 1 cup of the flour, 125 ml (½ cup) of the water, and a pinch of the yeast, and leave it covered at room temperature overnight, until it just starts to sink. Then mix the dough with everything that's left.
+- **See also.** [[The Aldersons’ epic 12 days of pizza]], our family's 12-pizza Christmas marathon.

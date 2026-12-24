@@ -15,7 +15,9 @@ A quick pizza sauce that requires only tomato paste. One batch makes enough for 
 
 ## Mechanic
 
-Built on double-strength tomato paste rather than crushed tomatoes. The paste is already concentrated so the sauce is **ready in under 15 minutes** and has a deep tomato flavour without a long simmer. The splash of wine deglazes and adds acidity.
+Built on double-strength tomato paste rather than crushed tomatoes.
+
+The paste is already concentrated so the sauce is **ready in under 15 minutes** and has a deep tomato flavour without a long simmer. The splash of wine deglazes and adds acidity.
 
 ## Ingredients
 
@@ -40,7 +42,7 @@ Spread on pizza dough, flatbread, or as a dipping sauce. Can be made ahead and r
 
 ## Notes
 
-- For a bigger batch built on strained tomatoes, see [[Pizzeria pizza sauce]].
-- Add more water for a looser sauce.
-- The double-paste concentrate is important; regular paste needs more reduction time.
-- See also [[The Aldersons’ epic 12 days of pizza]], our family's 12-pizza Christmas marathon.
+- **See also.** For a bigger batch built on strained tomatoes, see [[Pizzeria pizza sauce]].
+- **Looser sauce.** Add more water for a looser sauce.
+- **Double-strength paste.** The double-paste concentrate is important; regular paste needs more reduction time.
+- **See also.** [[The Aldersons’ epic 12 days of pizza]], our family's 12-pizza Christmas marathon.

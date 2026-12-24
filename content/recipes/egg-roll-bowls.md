@@ -41,7 +41,7 @@ Divide among bowls. Top with the green onion and sesame seeds.
 
 ## Notes
 
-- A bag of coleslaw mix is a great shortcut in place of the cabbage and carrot.
-- If the pork releases a lot of fat, drain before adding the sesame oil. You'll get a proper stir-fry instead of a [[Braise|braise]].
-- Good base for additions: a splash of rice vinegar, fish sauce, or oyster sauce deepens the flavour.
-- Serve as-is for low-carb, or over rice or cauliflower rice.
+- **Coleslaw shortcut.** A bag of coleslaw mix is a great shortcut in place of the cabbage and carrot.
+- **Extra fat.** If the pork releases a lot of fat, drain before adding the sesame oil. You'll get a proper stir-fry instead of a [[Braise|braise]].
+- **Additions.** A splash of rice vinegar, fish sauce, or oyster sauce deepens the flavour.
+- **Serving.** Serve as-is for low-carb, or over rice or cauliflower rice.

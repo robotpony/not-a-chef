@@ -15,7 +15,9 @@ A hearty, frugal filling for tacos. Delicious, too.
 
 ## Mechanic
 
-Lightly roasting the nuts before adding them preserves texture inside the filling. **Cook lentils to just al dente**: they will continue softening in the sauce and mushy lentils lose all structure.
+Lightly roasting the nuts before adding them preserves texture inside the filling.
+
+**Cook lentils to just al dente**: they will continue softening in the sauce and mushy lentils lose all structure.
 
 ## Ingredients
 

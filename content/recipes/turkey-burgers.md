@@ -49,5 +49,5 @@ Buns, cut sides toasted in a dry non-stick pan over medium heat until golden, wi
 
 ## Notes
 
-- Patties keep 3–4 days in the fridge or 3–4 weeks in the freezer, stacked with their parchment in a container or zip-top bag. Most parchment can be composted.
-- The 70°C target counts the last minutes in the pan toward the safety hold. See [[Food safety: time and temperature]]. Cook to 74°C (165°F) for anyone pregnant, elderly, very young, or immunocompromised.
+- **Storage.** Patties keep 3–4 days in the fridge or 3–4 weeks in the freezer, stacked with their parchment in a container or zip-top bag. Most parchment can be composted.
+- **Safe temperature.** The 70°C target counts the last minutes in the pan toward the safety hold. See [[Food safety: time and temperature]]. Cook to 74°C (165°F) for anyone pregnant, elderly, very young, or immunocompromised.

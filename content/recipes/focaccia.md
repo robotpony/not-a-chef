@@ -16,7 +16,9 @@ I started making focaccia when I needed to find a use for some leftover pizza do
 
 ## Mechanic
 
-Focaccia is pizza dough enriched with olive oil, baked in an oiled pan rather than on a stone. The heavy oil in the pan fries the bottom crust as it bakes, giving it crunch, and more oil drizzled over as you dimple soaks into the top. Deep dimples aren't decorative; they anchor toppings and prevent the dough from puffing unevenly. Rest the dough between spreading attempts; it will relax and spread to the corners without tearing.
+Focaccia is pizza dough enriched with olive oil, baked in an oiled pan rather than on a stone.
+
+The heavy oil in the pan fries the bottom crust as it bakes, giving it crunch, and more oil drizzled over as you dimple soaks into the top. Deep dimples aren't decorative; they anchor toppings and prevent the dough from puffing unevenly. Rest the dough between spreading attempts; it will relax and spread to the corners without tearing.
 
 ## Ingredients
 
@@ -51,6 +53,6 @@ Take it out of the pan right away and cool on a rack for at least 20 minutes bef
 
 ## Notes
 
-- For a lighter, more flavourful crumb, make the dough with a [[Poolish|poolish]] (see the notes in [[Pizza dough]]).
-- The brine is traditional but tends to wash the herbs off. Worth trying, but optional.
-- Leftovers keep well at room temperature for 1 day. Reheat in a hot oven for 5 minutes to refresh the crust.
+- **Poolish.** For a lighter, more flavourful crumb, make the dough with a [[Poolish|poolish]] (see the notes in [[Pizza dough]]).
+- **Brine.** Traditional, but tends to wash the herbs off. Worth trying, but optional.
+- **Leftovers.** These keep well at room temperature for 1 day. Reheat in a hot oven for 5 minutes to refresh the crust.

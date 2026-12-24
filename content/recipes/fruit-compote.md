@@ -14,7 +14,9 @@ This is a generic fruit compote, which I typically make with frozen or canned fr
 
 ## Mechanic
 
-Compote is fruit reduced in its own juice with sugar. Start at **10 parts fruit to 1 part sugar by weight**, then sweeten to taste at the end; tart fruit can take more. Juicy or frozen fruit releases enough liquid on its own. Add water only for firm fruit like apples or pears. The flavouring should suit the fruit: citrus zest brightens berries, cinnamon and nutmeg suit apples and pears, and balsamic deepens red fruit.
+Compote is fruit reduced in its own juice with sugar.
+
+Start at **10 parts fruit to 1 part sugar by weight**, then sweeten to taste at the end; tart fruit can take more. Juicy or frozen fruit releases enough liquid on its own. Add water only for firm fruit like apples or pears. The flavouring should suit the fruit: citrus zest brightens berries, cinnamon and nutmeg suit apples and pears, and balsamic deepens red fruit.
 
 ```formula
 fruit   | Fruit | 10
@@ -59,4 +61,4 @@ See [[Strawberry-rhubarb compote]]. The rhubarb supplies enough liquid that no w
 
 ## Notes
 
-Keeps refrigerated for up to a week.
+**Storage.** Keeps refrigerated for up to a week.

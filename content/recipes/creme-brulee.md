@@ -55,4 +55,4 @@ Add 2 tbsp Amaretto and ¼ tsp almond extract to the cream and warm them togethe
 
 ## Notes
 
-- Cut the sugar in the custard a little for a less sweet version.
+- **Less sweet.** Cut the sugar in the custard a little for a less sweet version.

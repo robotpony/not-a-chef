@@ -55,5 +55,5 @@ Spread a little frosting over each cooled bun and top with sprinkles.
 
 ## Notes
 
-- Store unfrosted buns in an airtight container at room temperature for up to 3 days; the fridge dries them out.
-- Frost only the buns you'll eat that day. Frosted buns go in the fridge, since cream cheese frosting shouldn't sit out more than a few hours.
+- **Storage.** Store unfrosted buns in an airtight container at room temperature for up to 3 days; the fridge dries them out.
+- **Frosted buns.** Frost only the buns you'll eat that day. Frosted buns go in the fridge, since cream cheese frosting shouldn't sit out more than a few hours.

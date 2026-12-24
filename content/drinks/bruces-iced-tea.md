@@ -22,7 +22,9 @@ My working-day tea, and my favourite spring and summer drink: sweet, tart, and c
 
 ## Mechanic
 
-Brew the tea **at least double strength**, because shaking it with ice melts a good share of the ice into the glass. Normal-strength tea comes out thin and watery.
+Brew the tea **at least double strength**, because shaking it with ice melts a good share of the ice into the glass.
+
+Normal-strength tea comes out thin and watery.
 
 ## Ingredients
 
@@ -76,4 +78,4 @@ bar: yes
 
 ## Notes
 
-- In the summer, swap one black tea bag for a peach or raspberry tea; peach from the farmers' market when I can find it.
+- **Fruit tea.** In the summer, swap one black tea bag for a peach or raspberry tea; peach from the farmers' market when I can find it.

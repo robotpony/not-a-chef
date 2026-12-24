@@ -20,7 +20,9 @@ garnish: fruit
 
 ## Mechanic
 
-The spices steep in sugar water first, so they can simmer hard without cooking off the wine. The wine then goes in and **never boils**: keep it steaming, around 70°C (160°F). Boiling drives off the alcohol and pulls bitterness from the cloves and orange peel.
+The spices steep in sugar water first, so they can simmer hard without cooking off the wine.
+
+The wine then goes in and **never boils**: keep it steaming, around 70°C (160°F). Boiling drives off the alcohol and pulls bitterness from the cloves and orange peel.
 
 ## Ingredients
 
@@ -57,6 +59,6 @@ In mugs, each with an orange slice and a cinnamon stick.
 
 ## Notes
 
-- Maple syrup or honey can replace the sugar; add it with the wine, to taste.
-- ½ tsp vanilla extract can replace the bean; add it with the brandy.
-- Keeps warm on the lowest setting of a slow cooker for a party, lid on.
+- **Other sweeteners.** Maple syrup or honey can replace the sugar; add it with the wine, to taste.
+- **Vanilla extract.** ½ tsp vanilla extract can replace the bean; add it with the brandy.
+- **For a party.** Keeps warm on the lowest setting of a slow cooker for a party, lid on.

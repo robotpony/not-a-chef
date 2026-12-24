@@ -15,7 +15,9 @@ This is a quick version of ginger beef, great in rice bowls.
 
 ## Mechanic
 
-**Drizzle soy around the edge of the hot wok**, not into the centre. It caramelizes briefly as it hits the metal before reaching the meat, adding depth without extra ingredients.
+**Drizzle soy around the edge of the hot wok**, not into the centre.
+
+The soy caramelizes briefly as it hits the metal before reaching the meat, adding depth without extra ingredients.
 
 ## Ingredients
 
@@ -54,5 +56,5 @@ Over rice or in bowls. Top with sliced cilantro, toasted sesame seeds, and chili
 
 ## Notes
 
-- Adapted loosely from Carla Lalli Music's "That Sounds So Good."
-- Pre-cooked frozen mince works well: add from frozen, break up as it heats.
+- **Source.** Adapted loosely from Carla Lalli Music's "That Sounds So Good."
+- **Frozen mince.** Pre-cooked frozen mince works well: add from frozen, break up as it heats.

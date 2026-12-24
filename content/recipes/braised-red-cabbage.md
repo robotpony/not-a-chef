@@ -34,7 +34,7 @@ Taste once the liquid is gone. Adjust with more salt and pepper, sugar for sweet
 
 ## Notes
 
-- Everything here is to taste, not precisely measured; the amounts above are a starting point.
-- For a more complex version, sauté diced or sliced onion in the butter before adding the cabbage. Bacon or pancetta also works, cooked first to render fat.
-- Raisins, currants, shallots, leeks, apples, and pears are all common additions.
-- Good base for a one-dish meal with smoked sausage or leftover pork ribs stirred in.
+- **To taste.** Everything here is to taste, not precisely measured; the amounts above are a starting point.
+- **Onion and bacon.** For a more complex version, sauté diced or sliced onion in the butter before adding the cabbage. Bacon or pancetta also works, cooked first to render fat.
+- **Common additions.** Raisins, currants, shallots, leeks, apples, and pears are all common additions.
+- **One-dish meal.** Good base for a one-dish meal with smoked sausage or leftover pork ribs stirred in.

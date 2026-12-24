@@ -32,4 +32,4 @@ To freeze instead, cover with a lid or wrap and freeze before baking. Bake from 
 
 ## Notes
 
-- Leftovers have already been cooked, cooled, and stored once, and a casserole's centre heats slowly and unevenly, so reheat all the way to 74°C rather than relying on a lower temperature with a hold.
+- **Reheating leftovers.** Leftovers have already been cooked, cooled, and stored once, and a casserole's centre heats slowly and unevenly, so reheat all the way to 74°C rather than relying on a lower temperature with a hold.

@@ -12,7 +12,9 @@ This is a pretty-much-any bun recipe based on [Joshua Weissman's famous multipur
 
 ## Mechanic
 
-A **tangzhong**, a paste of flour cooked with water and cream, pre-gelatinizes the starch before it ever meets the yeast. That lets the dough hold more liquid than a straight-kneaded one without turning slack, which is what keeps these buns soft for days instead of just on the day they're baked.
+A **tangzhong**, a paste of flour cooked with water and cream, pre-gelatinizes the starch before it ever meets the yeast.
+
+Pre-gelatinizing lets the dough hold more liquid than a straight-kneaded one without turning slack, which is what keeps these buns soft for days instead of just on the day they're baked.
 
 ## Tangzhong
 
@@ -64,5 +66,5 @@ Cool in the pan briefly, then transfer to a wire rack.
 
 ## Notes
 
-- Best fresh, or refrigerated for up to a week.
-- Scoring instead of topping with sesame seeds works well for a plainer dinner roll.
+- **Storage.** Best fresh, or refrigerated for up to a week.
+- **Plainer rolls.** Scoring instead of topping with sesame seeds works well for a plainer dinner roll.

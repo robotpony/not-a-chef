@@ -62,4 +62,4 @@ Put the cake in a clean pan and keep it in the fridge.
 
 ## Notes
 
-- It freezes well and is very good for company.
+- **Freezing.** It freezes well and is very good for company.

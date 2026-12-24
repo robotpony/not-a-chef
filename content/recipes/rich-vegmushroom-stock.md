@@ -13,7 +13,9 @@ It takes about 3 hours (or about half that with a pressure cooker).
 
 ## Mechanic
 
-The rich, sweet flavour and colour come mostly from **deeply browned vegetables**, sliced very thin so they roast dark. It works best at **2:3 veg to water**.
+The rich, sweet flavour and colour come mostly from **deeply browned vegetables**, sliced very thin so they roast dark.
+
+The stock works best at **2:3 veg to water**.
 
 ```formula
 carrot onion | Veg   | 2
@@ -64,5 +66,5 @@ Taste a little stock in a small bowl with a pinch of salt or soy to judge its st
 
 ## Notes
 
-- At 2:3 the stock should be dark and rich, ready to use 1:1 in most preparations. It varies a bit with roasting time and the ratio of veg to water.
-- Reduce the stock by half for freezing, or use within 5 days refrigerated.
+- **Strength.** At 2:3 the stock should be dark and rich, ready to use 1:1 in most preparations. It varies a bit with roasting time and the ratio of veg to water.
+- **Storage.** Reduce the stock by half for freezing, or use within 5 days refrigerated.

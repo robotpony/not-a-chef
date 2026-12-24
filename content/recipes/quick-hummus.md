@@ -40,5 +40,5 @@ Taste one last time. It should be balanced between creamy, nutty, and lemony, wi
 
 ## Notes
 
-- Flat taste: check for salt, then acid, adding more in small amounts.
-- Too thick: blend in a little of the reserved cooking liquid, or more olive oil if the lemon balance is already good.
+- **Flat taste.** Check for salt, then acid, adding more in small amounts.
+- **Too thick.** Blend in a little of the reserved cooking liquid, or more olive oil if the lemon balance is already good.

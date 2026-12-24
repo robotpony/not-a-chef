@@ -14,7 +14,9 @@ Vindaloo is my favourite curry, so I developed this paste.
 
 ## Mechanic
 
-In this version, the fenugreek and dried chilies set the paste apart from a generic curry paste. **Toast all whole spices first**: the heat activates their oils and deepens every flavour in the final dish.
+In this version, the fenugreek and dried chilies set the paste apart from a generic curry paste.
+
+**Toast all whole spices first**: the heat activates their oils and deepens every flavour in the final dish.
 
 ## Ingredients
 
@@ -44,6 +46,6 @@ Rub onto pork, lamb, or chicken. Marinate at least 2 hours, overnight preferred.
 
 ## Notes
 
-- Vinegar is traditional (vindaloo comes from the Portuguese *vinha d'alhos*, meat in wine vinegar and garlic); lemon is my swap. [[Tamarind]] also works.
-- Don't skip the fenugreek; its bitterness defines this paste.
-- Keeps refrigerated for a week or frozen for a month.
+- **Lemon or vinegar.** Vinegar is traditional (vindaloo comes from the Portuguese *vinha d'alhos*, meat in wine vinegar and garlic); lemon is my swap. [[Tamarind]] also works.
+- **Fenugreek.** Don't skip the fenugreek; its bitterness defines this paste.
+- **Storage.** Keeps refrigerated for a week or frozen for a month.

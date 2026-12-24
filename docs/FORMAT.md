@@ -73,7 +73,9 @@ Avoid em-dashes.
 
 Instructional voice, not storytelling; the full style guide is the `recipe-writing` skill (`.claude/skills/recipe-writing/SKILL.md`), including the bold lead phrase on each method step.
 
-- **Mechanic**: one paragraph, when a ratio or a non-obvious technique drives the result. Bold the key ratio. It opens the recipe as a callout above Ingredients (`recipeSidebar` leaves it out).
+- **Mechanic**: when a ratio or a non-obvious technique drives the result. A short line that stands by itself, a blank line, then the reason. The page always shows the short line, above Ingredients, and folds the rest behind "Why it works". With no blank line, it all shows. (Bruce, 2026-12-23)
+- **Notes** follow the method at full size, on their own sheet, so they can be as long as they need to be. Each opens with a bold lead phrase naming its subject. (Bruce, 2026-12-23)
+- **Variations** stay in the sidebar, each under a `### Name`. One over 35 words folds to its first sentence. (Bruce, 2026-12-23)
 - **Method** is prose, not an ordered list.
 - **Substitutions**: one swap per line, `- <ingredient> → <alternative(s)>[, <note>]`. The arrow (`→`) is a required delimiter, so a swap can be handled by code; the left side should match an ingredient line.
 - **Equipment** is a flat list (no nesting). `## Special equipment` and the legacy `## Hardware` are the same section.

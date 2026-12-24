@@ -11,7 +11,9 @@ This is a quick shredded chicken for tacos, salads, or rice bowls.
 
 ## Mechanic
 
-Aim for a good crust and an internal temperature of **75–90°C (170–195°F)**. Dark meat with connective tissue softens above 75°C and shreds best closer to 90°C; lean cuts like breast shouldn't go far past 70°C.
+Aim for a good crust and an internal temperature of **75–90°C (170–195°F)**.
+
+Dark meat with connective tissue softens above 75°C and shreds best closer to 90°C; lean cuts like breast shouldn't go far past 70°C.
 
 ## Ingredients
 
@@ -44,4 +46,4 @@ In tacos, salads, or rice bowls, with the rest of the sauce on the side or as a 
 
 ## Notes
 
-- The sauce keeps 2–3 days in the fridge.
+- **Sauce storage.** Keeps 2–3 days in the fridge.

@@ -37,5 +37,5 @@ When you're ready to combine, squeeze the excess water from the cucumbers. Fold 
 
 ## Notes
 
-- If possible, prepare the cucumbers and dressing 24 hours ahead, but keep them separate and combine them an hour before serving.
-- For 2 people, use one cucumber and halve everything else. A small batch is best served shortly after mixing (still chill it for at least an hour).
+- **Make ahead.** If possible, prepare the cucumbers and dressing 24 hours ahead, but keep them separate and combine them an hour before serving.
+- **For two.** For 2 people, use one cucumber and halve everything else. A small batch is best served shortly after mixing (still chill it for at least an hour).

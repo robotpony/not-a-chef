@@ -38,5 +38,5 @@ Gyro meat is also great in soups, on salads, and in other styles of sandwiches.
 
 ## Notes
 
-- Freezes well once cooked, and reheats quickly.
-- I ended up bumping the heat up a bit to crisp some edges. I think the higher temperature works better overall and will try that for the entire bake time on my next pass.
+- **Freezing.** Freezes well once cooked, and reheats quickly.
+- **Oven heat.** I ended up bumping the heat up a bit to crisp some edges. I think the higher temperature works better overall and will try that for the entire bake time on my next pass.

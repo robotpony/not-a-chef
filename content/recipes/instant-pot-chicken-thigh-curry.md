@@ -39,5 +39,5 @@ Over rice, with lime wedges, cilantro, and sliced red chili.
 
 ## Notes
 
-- The original recipe uses 900 g beef chuck roast at 35 minutes high pressure with a 10-minute natural release; chicken thighs need far less time and are prone to overcooking at that duration.
-- One reviewer of the original found it came out greasy with beef chuck fat. Chicken thighs should sidestep that, but trim visible fat before cutting.
+- **Thighs, not beef.** The original recipe uses 900 g beef chuck roast at 35 minutes high pressure with a 10-minute natural release; chicken thighs need far less time and are prone to overcooking at that duration.
+- **Greasiness.** One reviewer of the original found it came out greasy with beef chuck fat. Chicken thighs should sidestep that, but trim visible fat before cutting.

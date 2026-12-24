@@ -39,6 +39,6 @@ Stir in the coconut cream and season to taste. The finished soup should coat the
 
 ## Notes
 
-- If the soup tastes flat, add wine, lemon or lime juice, and salt, a little at a time, tasting as you go.
-- If the garlic isn't punching through, cheat by adding some granulated garlic.
-- This works well with Thai (red curry), Indian (masala), or French (herbal) seasonings, and may also work with Creole or southwestern spices.
+- **Flat flavour.** If the soup tastes flat, add wine, lemon or lime juice, and salt, a little at a time, tasting as you go.
+- **More garlic.** If the garlic isn't punching through, cheat by adding some granulated garlic.
+- **Other seasonings.** This works well with Thai (red curry), Indian (masala), or French (herbal) seasonings, and may also work with Creole or southwestern spices.

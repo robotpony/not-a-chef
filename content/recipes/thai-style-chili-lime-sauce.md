@@ -46,5 +46,5 @@ Garnish with the green onions.
 
 ## Notes
 
-- As a marinade, keep it to 30 minutes for shrimp and a few hours at most for chicken and pork. The acid denatures the proteins and can make them chalky.
-- Look for real ingredients on the chili paste label (Aroy-D is a good brand in our area).
+- **Marinating time.** As a marinade, keep it to 30 minutes for shrimp and a few hours at most for chicken and pork. The acid denatures the proteins and can make them chalky.
+- **Chili paste.** Look for real ingredients on the chili paste label (Aroy-D is a good brand in our area).

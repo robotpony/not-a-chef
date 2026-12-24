@@ -22,7 +22,9 @@ Spaghetti, cherry tomatoes, and garlic cooked together in a little oily water, s
 
 ## Mechanic
 
-**Everything goes in the pan at once: a reverse sauce.** Under a lid, the water steams the tomatoes until they burst, while the garlic poaches gently and can't brown. With the lid off, the water boils down, turns starchy, and leaves the pasta, tomatoes, and garlic frying in the oil, and the starch pulls the oil and tomato juice into a loose, glossy sauce.
+**Everything goes in the pan at once: a reverse sauce.**
+
+Under a lid, the water steams the tomatoes until they burst, while the garlic poaches gently and can't brown. With the lid off, the water boils down, turns starchy, and leaves the pasta, tomatoes, and garlic frying in the oil, and the starch pulls the oil and tomato juice into a loose, glossy sauce.
 
 ## Ingredients
 
@@ -65,5 +67,5 @@ Uses up the last of the salad tomatoes and whatever else needs eating (see [[Win
 
 ## Notes
 
-- The garlic can't brown while there's water in the pan. Once the water is gone it can, so take the pan off the heat as soon as the sauce turns glossy.
-- The sauce should look a little too loose in the pan; it tightens on the plate.
+- **Browning garlic.** The garlic can't brown while there's water in the pan. Once the water is gone it can, so take the pan off the heat as soon as the sauce turns glossy.
+- **Loose sauce.** The sauce should look a little too loose in the pan; it tightens on the plate.

@@ -20,7 +20,9 @@ This is my favourite tea towards the end of fall. It's warming and mellow.
 
 ## Mechanic
 
-This breaks English tea rules on purpose. Boiling the tea with spices for 5 minutes and then **"boiling over" the milk three times** produces a different flavour than standard steep-and-strain: more caramelized, less grassy, with the spices fully integrated. The goal colour is caramel sauce.
+Boiling the tea with spices for 5 minutes, then **"boiling over" the milk three times**, gives a more caramelized, less grassy flavour than steep-and-strain.
+
+The method breaks English tea rules on purpose, and the spices come out fully integrated. The goal colour is caramel sauce and bolder flavours.
 
 ## Ingredients
 
@@ -53,7 +55,7 @@ In small cups. Add more sugar at the table.
 Keep the cardamom, and swap the cloves and ginger for 3 allspice berries and 1 cm of Ceylon cinnamon stick, broken up. Warmer and rounder, with less bite. Nutmeg or 2–3 black peppercorns also work here; pick 2-3 spices, not all of them.
 
 ### Lazy daily cup
-Put the spices, lightly crushed, into a tea ball or filter with the tea. Pour over water at a full boil and steep 6–8 minutes, longer than English tea. Add milk and sugar in the cup. No boil-over, so it's lighter and less caramelized, but it takes one pot and no watching.
+No boil-over, so it's lighter and less caramelized, but it takes one pot and no watching. Put the spices, lightly crushed, into a tea ball or filter with the tea. Pour over water at a full boil and steep 6–8 minutes, longer than English tea. Add milk and sugar in the cup.
 
 ### Iced
 Froths without the stove-side boil-overs. Make the spiced tea as above but stop before the milk: simmer the spices, simmer the tea, then strain and chill. For each glass, shake 250 ml of the cold spiced tea with 30 ml cream, 1 tsp sugar, and ice until it foams, then pour over fresh ice.
@@ -64,6 +66,6 @@ For a week of chai on hand, brew the spiced tea strong and pour it over ice to m
 
 ## Notes
 
-- Scottish breakfast tea is the go-to; strong enough to stand up to the spice and milk.
-- Cinnamon stick is a common addition; not essential with clove and cardamom already present.
-- Chai masala blends can be used in place of whole spices.
+- **Choice of tea.** Scottish breakfast tea is the go-to; strong enough to stand up to the spice and milk.
+- **Cinnamon.** Cinnamon stick is a common addition; not essential with clove and cardamom already present.
+- **Ready-made blends.** Chai masala blends can be used in place of whole spices.

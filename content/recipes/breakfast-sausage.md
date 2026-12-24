@@ -14,7 +14,9 @@ These make great patties, sausages, or crumble, with no casings needed unless yo
 
 ## Mechanic
 
-A **percentage-based spice formula**: salt runs **1.5–2% of the meat's weight**, and every other ingredient scales against the meat, so it's trivially scalable and easy to dial in. Milk powder improves binding and moisture and adds a subtle dairy richness. Cold water keeps the mix from [[Emulsify|emulsifying]] too far. <!-- Private worksheet (to import): https://docs.google.com/spreadsheets/d/1D9Ls2SRHtvSBeVAVhLJZC5CSqrhxuTvu3vb2kW5LvrU/edit?gid=2146379760#gid=2146379760 -->
+A **percentage-based spice formula**: salt runs **1.5–2% of the meat's weight**, and every other ingredient scales against the meat.
+
+That makes it trivially scalable and easy to dial in. Milk powder improves binding and moisture and adds a subtle dairy richness. Cold water keeps the mix from [[Emulsify|emulsifying]] too far. <!-- Private worksheet (to import): https://docs.google.com/spreadsheets/d/1D9Ls2SRHtvSBeVAVhLJZC5CSqrhxuTvu3vb2kW5LvrU/edit?gid=2146379760#gid=2146379760 -->
 
 ```formula
 patty  | Meat | 100
@@ -64,5 +66,5 @@ A punchier, less sweet mix. Per 1 kg pork: 20 g salt (2%), 6 g dried sage, 4 g b
 
 ## Notes
 
-- Many restaurants make casing-less breakfast sausage to reduce costs and reuse cuts of meat. These don't have the snap of a cased sausage, but are still quite delicious.
-- Aim for a softer grind (if grinding yourself) and less fennel than a typical Italian sausage.
+- **Casing-less sausage.** Many restaurants make casing-less breakfast sausage to reduce costs and reuse cuts of meat. These don't have the snap of a cased sausage, but are still quite delicious.
+- **Grind and fennel.** Aim for a softer grind (if grinding yourself) and less fennel than a typical Italian sausage.

@@ -16,7 +16,9 @@ A very cravable burger. This is the closest I've gotten to perfecting it, along 
 
 ## Mechanic
 
-The McDouble is built on two thin patties, a single slice of cheese between them, and a sharp dressing ratio. **Double-grinding** the beef (or triple-grinding, for softer still) is what gives the patty its soft, almost pillowy texture rather than a coarse, chewy one. The seasoning is a **4:2:1 ratio of salt, MSG, and black pepper** by weight, plus 0.25 parts onion powder if you like.
+The McDouble is built on two thin patties, a single slice of cheese between them, and a sharp dressing ratio.
+
+**Double-grinding** the beef (or triple-grinding, for softer still) is what gives the patty its soft, almost pillowy texture rather than a coarse, chewy one. The seasoning is a **4:2:1 ratio of salt, MSG, and black pepper** by weight, plus 0.25 parts onion powder if you like.
 
 ```formula
 salt     | Salt   | 4
@@ -56,19 +58,19 @@ Immediately. These hold badly.
 ## Variations
 
 ### Single hamburger
-The little drive-thru slider. Use one 45 g patty on a small bun (Dempster, 7.5 cm / 3 inch). Build it bottom up: bottom bun, a few drops of mustard, 2 tsp ketchup, pickles, onion, half a cheese slice (optional), patty, top bun. Steam it in its wrapper.
+The little drive-thru slider, with one 45 g patty on a small bun (Dempster, 7.5 cm / 3 inch). Build it bottom up: bottom bun, a few drops of mustard, 2 tsp ketchup, pickles, onion, half a cheese slice (optional), patty, top bun. Steam it in its wrapper.
 
 ### Bacon McDouble
 Cook 1 slice of bacon until crisp and cut it in half. Lay the two halves on the cheese before stacking the second patty.
 
 ## Notes
 
-- The 5:1 ketchup:mustard ratio gives that distinctive fast-food sweet-savoury balance.
-- Double-ground beef: put the ground beef through the grinder twice, or blitz briefly in a food processor.
-- A bun pressed to about 11 cm (4⅓ inch) matches the patty diameter after smashing.
-- The restaurant uses 45 g patties for both, but they're a pain to work with at that size at home.
-- Kraft Deluxe cheese is thicker than what the golden king uses, so use half a slice.
-- No extra-sour pickles? Regular non-kosher dills with a little [[Citric acid|citric acid]] or vinegar added work.
+- **Sauce balance.** The 5:1 ketchup:mustard ratio gives that distinctive fast-food sweet-savoury balance.
+- **Double-ground beef.** Put the ground beef through the grinder twice, or blitz briefly in a food processor.
+- **Bun size.** Pressed to about 11 cm (4⅓ inch), it matches the patty diameter after smashing.
+- **Patty size.** The restaurant uses 45 g patties for both, but they're a pain to work with at that size at home.
+- **Thicker cheese.** Kraft Deluxe cheese is thicker than what the golden king uses, so use half a slice.
+- **Sour pickles.** No extra-sour pickles? Regular non-kosher dills with a little [[Citric acid|citric acid]] or vinegar added work.
 
 ## Research
 

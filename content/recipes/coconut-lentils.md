@@ -15,7 +15,9 @@ A comforting, lovely lentil stew. Or is it curry?
 
 ## Mechanic
 
-**1 part lentils to 3 parts liquid** (coconut milk + broth combined) produces a thick, spoonable consistency. Red lentils break down fully; green or brown lentils hold their shape for a chunkier result, but need 35–45 minutes and a splash more broth. Freezes well and reheats without losing texture.
+**1 part lentils to 3 parts liquid** (coconut milk + broth combined) produces a thick, spoonable consistency.
+
+Red lentils break down fully; green or brown lentils hold their shape for a chunkier result, but need 35–45 minutes and a splash more broth. Freezes well and reheats without losing texture.
 
 ```formula
 lentils     | Lentils | 1
@@ -63,6 +65,6 @@ Over rice or with naan. Topped with cilantro and fresh chili.
 
 ## Notes
 
-- On monthly rotation. Scales easily for freezing.
-- For a thinner consistency, add more broth.
-- A spoonful of tomato paste added with the spices adds depth.
+- **Batch cooking.** On monthly rotation. Scales easily for freezing.
+- **Thinner.** Add more broth.
+- **Tomato paste.** A spoonful added with the spices adds depth.

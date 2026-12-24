@@ -16,7 +16,9 @@ A comforting and simple meal, based on the classic 1950s Americanized version. E
 
 ## Mechanic
 
-Built from a batch of pre-cooked frozen beef mince, so the cooking time is mostly about thickening the filling and building the potato topping. A **1:1 spice ratio** (equal parts salt, pepper, coriander, and rosemary) gives the beef a clear identity. Better than Bouillon and browning sauce add depth without a long [[Braise|braise]].
+Built from a batch of pre-cooked frozen beef mince, so the cooking time is mostly about thickening the filling and building the potato topping.
+
+A **1:1 spice ratio** (equal parts salt, pepper, coriander, and rosemary) gives the beef a clear identity. Better than Bouillon and browning sauce add depth without a long [[Braise|braise]].
 
 ```formula
 salt     | Salt      | 1
@@ -61,5 +63,5 @@ With a simple green salad. Better the next day.
 
 ## Notes
 
-- Steaming the potatoes (rather than boiling) keeps them from getting waterlogged, for a drier, better-textured mash.
-- Freezes well. Thaw overnight in the fridge and reheat at 175°C (350°F), or bake from frozen at 160°C (325°F) for about twice as long.
+- **Steam the potatoes.** Steaming the potatoes (rather than boiling) keeps them from getting waterlogged, for a drier, better-textured mash.
+- **Freezing.** Freezes well. Thaw overnight in the fridge and reheat at 175°C (350°F), or bake from frozen at 160°C (325°F) for about twice as long.

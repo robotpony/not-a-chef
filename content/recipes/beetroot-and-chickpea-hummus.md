@@ -41,6 +41,6 @@ In a shallow bowl with a well of olive oil on top, with pita or raw vegetables.
 
 ## Notes
 
-- You can blend the beets and chickpeas hot. Hold the lid down with a towel: the steam can push the lid up and spray hot hummus.
-- The ice cubes keep the blend cool and make it lighter and fluffier.
-- For a quicker version without tahini, see [[Beetroot dip]].
+- **Blending hot.** You can blend the beets and chickpeas hot. Hold the lid down with a towel: the steam can push the lid up and spray hot hummus.
+- **Ice cubes.** These keep the blend cool and make it lighter and fluffier.
+- **See also.** For a quicker version without tahini, see [[Beetroot dip]].

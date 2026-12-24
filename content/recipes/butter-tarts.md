@@ -15,7 +15,9 @@ This is a sweet and tasty treat, a cherished family recipe from the 1950s.
 
 ## Mechanic
 
-Most butter tarts use corn syrup, which keeps the filling runny. This one uses **a little maple syrup instead, less than the usual corn syrup**, so the filling sets firmer while staying soft.
+This filling uses **a little maple syrup, less than the usual corn syrup**, so it sets firmer while staying soft.
+
+Most butter tarts use corn syrup, which keeps the filling runny.
 
 ## Pastry
 

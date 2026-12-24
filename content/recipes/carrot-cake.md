@@ -15,7 +15,9 @@ This is my favourite cake. Cover it in a light cream cheese icing with a hint of
 
 ## Mechanic
 
-The high oil content, 480 ml to 360g of flour, makes this exceptionally moist and keeps it that way for days. Refrigerating the layers overnight before icing firms the crumb so they don't slide and the icing goes on cleanly.
+The high oil content, 480 ml to 360g of flour, makes this exceptionally moist and keeps it that way for days.
+
+Refrigerating the layers overnight before icing firms the crumb so they don't slide and the icing goes on cleanly.
 
 ## Cake
 
@@ -53,5 +55,5 @@ Spread icing between each layer and over the top and sides of the assembled cake
 
 ## Notes
 
-- Bruce's birthday cake, originally from Afterthoughts Dessert Restaurant.
-- Keeps refrigerated up to a week, since the icing is cream cheese. Bring it to room temperature before serving.
+- **Origin.** Bruce's birthday cake, originally from Afterthoughts Dessert Restaurant.
+- **Storage.** Keeps refrigerated up to a week, since the icing is cream cheese. Bring it to room temperature before serving.

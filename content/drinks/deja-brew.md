@@ -14,7 +14,9 @@ A tequila espresso cocktail with amaretto, coffee liqueur, and Irish cream, dust
 
 ## Mechanic
 
-Shake it hard with **fresh, hot espresso**. The crema and the Irish cream whip into a foam cap as it chills, and that foam is what holds the cocoa on top. Day-old or cold coffee shakes up flat.
+Shake it hard with **fresh, hot espresso**.
+
+The crema and the Irish cream whip into a foam cap as it chills, and that foam is what holds the cocoa on top. Day-old or cold coffee shakes up flat.
 
 ## Ingredients
 

@@ -15,7 +15,9 @@ Also called a wang wang. This is how it's served on Holland America Line ships.
 
 ## Mechanic
 
-The drink is **eight spirits in equal ¼ oz (7.5 ml) parts**, 60 ml (2 oz) of liquor in all, so it's as strong as a double. Pineapple and orange juice hide almost all of it, so it drinks far lighter than it is.
+The drink is **eight spirits in equal ¼ oz (7.5 ml) parts**, 60 ml (2 oz) of liquor in all, so it's as strong as a double.
+
+Pineapple and orange juice hide almost all of the liquor, so it drinks far lighter than it is.
 
 ## Ingredients
 

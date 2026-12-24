@@ -15,7 +15,9 @@ This is a classic, comforting soup, perfect for late summer or fall.
 
 ## Mechanic
 
-The vegetarian base replaces pancetta with deeply browned mushrooms, toasted bread, and smoked paprika. The bread is the surprising part: it toasts in the oil, adding a savoury nuttiness that disappears into the soup. Don't skip it.
+The vegetarian base replaces pancetta with deeply browned mushrooms, toasted bread, and smoked paprika.
+
+The bread is the surprising part: it toasts in the oil, adding a savoury nuttiness that disappears into the soup. Don't skip it.
 
 ## Ingredients
 
@@ -61,6 +63,6 @@ Finish with a drizzle of good olive oil, Parmesan, and parsley.
 
 ## Notes
 
-- For extra savoury depth, add 1 tablespoon tomato paste once the mushrooms start to colour.
-- If freezing, cook pasta separately and add when reheating.
-- The bread in the base can be a stale heel. It disappears completely.
+- **More savoury.** For extra savoury depth, add 1 tablespoon tomato paste once the mushrooms start to colour.
+- **Freezing.** Cook pasta separately and add when reheating.
+- **Stale bread.** The bread in the base can be a stale heel. It disappears completely.

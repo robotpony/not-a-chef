@@ -14,7 +14,9 @@ This is a sort of copy-cat recipe of the BK classic chicken sandwich, which is a
 
 ## Mechanic
 
-**Baking soda** raises the pH of the ground chicken, keeping it tender and juicy through a hot fry, the same trick as [[Velveting|velveting]] in Chinese cooking. The double dip through a flour dredge and a loose cornstarch batter before the breadcrumbs is what builds the layered, extra-crunchy shell the BK original is known for.
+**Baking soda** raises the pH of the ground chicken, keeping it tender and juicy through a hot fry, the same trick as [[Velveting|velveting]] in Chinese cooking.
+
+The double dip through a flour dredge and a loose cornstarch batter before the breadcrumbs is what builds the layered, extra-crunchy shell the BK original is known for.
 
 ## Patties
 
@@ -64,14 +66,26 @@ Toast the cut sides of the buns in a dry non-stick pan over medium heat until go
 
 ## Variations
 
-Panko: skip the batter and bread the patties the standard way, dredged in flour, dipped in beaten egg, and rolled in panko.
+### Panko
 
-Classic: mayo with lettuce. Chicken in the middle.
+Skip the batter and bread the patties the standard way, dredged in flour, dipped in beaten egg, and rolled in panko.
 
-The Bruce: mayo with lettuce and tomato (top), extra pickles and onions, chicken, and a good amount of mustard.
+### Classic
 
-Swiss: mayo, lettuce and tomato (top), Swiss cheese, ham, chicken, mustard, and pickle.
+Mayo with lettuce. Chicken in the middle.
 
-Italian parm: mayo, lettuce and tomato (top), mozzarella, Parmesan, chicken, and marinara.
+### The Bruce
 
-Rancher-style: mayo, lettuce and tomato (top), cheddar, onions, chicken, BBQ sauce.
+Mayo with lettuce and tomato (top), extra pickles and onions, chicken, and a good amount of mustard.
+
+### Swiss
+
+Mayo, lettuce and tomato (top), Swiss cheese, ham, chicken, mustard, and pickle.
+
+### Italian parm
+
+Mayo, lettuce and tomato (top), mozzarella, Parmesan, chicken, and marinara.
+
+### Rancher-style
+
+Mayo, lettuce and tomato (top), cheddar, onions, chicken, BBQ sauce.

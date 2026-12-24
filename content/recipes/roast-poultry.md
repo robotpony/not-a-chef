@@ -14,7 +14,9 @@ A roasted chicken or turkey is a comforting base for a family meal, or for food 
 
 ## Mechanic
 
-Dark and light meat have different target temperatures. Splitting them into separate pans and **starting dark meat 30–45 minutes earlier** solves this without tenting or shielding. No water in the pan: the char marks are deliberate and deglaze into stock. Two temperatures: low to build internal temp evenly, high to finish and brown. Salt goes on a day ahead and the herbs a few hours before (see [[Dry brine, then season]]).
+Dark and light meat have different target temperatures.
+
+Splitting dark and light meat into separate pans and **starting dark meat 30–45 minutes earlier** gets each to its target without tenting or shielding. No water in the pan: the char marks are deliberate and deglaze into stock. Two temperatures: low to build internal temp evenly, high to finish and brown. Salt goes on a day ahead and the herbs a few hours before (see [[Dry brine, then season]]).
 
 ## Method
 
@@ -37,6 +39,6 @@ Dark and light meat have different target temperatures. Splitting them into sepa
 
 ## Notes
 
-- Char marks on the pan bottom are fine; deglaze them rather than avoiding them.
-- 2 whole chickens take roughly the same oven space as a large turkey but yield about ⅓ the meat.
-- Pull breasts at 74°C (165°F) for vulnerable guests.
+- **Char marks.** Fine on the pan bottom; deglaze them rather than avoiding them.
+- **Chickens for turkey.** 2 whole chickens take roughly the same oven space as a large turkey but yield about ⅓ the meat.
+- **Vulnerable guests.** Pull breasts at 74°C (165°F) for vulnerable guests.

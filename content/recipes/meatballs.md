@@ -16,7 +16,9 @@ A scalable, by-weight meatball for spaghetti, [[Braise|braises]], and the freeze
 
 ## Mechanic
 
-A meatball is a protein base, binders, moisteners (panade), and flavourings. The panade, breadcrumbs soaked in liquid, keeps the meatball from drying out. Grated onion (not diced) disappears into the mix and adds moisture. The percentages below are by weight, relative to 1 kg of ground meat, so the recipe scales to any quantity.
+A meatball is a protein base, binders, moisteners (panade), and flavourings.
+
+The panade, breadcrumbs soaked in liquid, keeps the meatball from drying out. Grated onion (not diced) disappears into the mix and adds moisture. The percentages below are by weight, relative to 1 kg of ground meat, so the recipe scales to any quantity.
 
 ## Ingredients
 
@@ -60,5 +62,5 @@ Glaze: 60 ml hoisin, 30 ml ketchup, 15 ml honey or maple syrup, 30 ml rice vineg
 
 ## Notes
 
-- Freezes well after baking. Cool completely, freeze on a tray, then bag.
-- Can be added to any braise or sauce directly from frozen. Add 10 minutes to simmer time.
+- **Freezing.** Freezes well after baking. Cool completely, freeze on a tray, then bag.
+- **From frozen.** Can be added to any braise or sauce directly from frozen. Add 10 minutes to simmer time.

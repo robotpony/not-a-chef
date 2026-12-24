@@ -16,7 +16,9 @@ The best sangria my partner ever had was made by her aunt, while she was travell
 
 ## Mechanic
 
-The drink is **9 : 6 : 1** still red wine, Prosecco, and brandy, in ½-cup (125 ml) parts: a bottle and a half of red, a bottle of Prosecco, and ½ cup brandy. Only the red and brandy go into the pitcher with the fruit; the Prosecco is poured into each glass, so it stays fizzy.
+The drink is **9 : 6 : 1** still red wine, Prosecco, and brandy, in ½-cup (125 ml) parts.
+
+That's a bottle and a half of red, a bottle of Prosecco, and ½ cup brandy. Only the red and brandy go into the pitcher with the fruit; the Prosecco is poured into each glass, so it stays fizzy.
 
 ```formula
 wine   | Red      | 9

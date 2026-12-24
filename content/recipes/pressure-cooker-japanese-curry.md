@@ -15,7 +15,9 @@ This is a simple, warm curry, based on widely available Japanese curry cubes. Th
 
 ## Mechanic
 
-The curry [[Roux|roux]] goes in **on top of the other ingredients, unmixed**, right before sealing the lid. Stirring it in first lets it sink and scorch on the bottom under pressure; left on top, it melts gradually into the stock as the pot comes up to pressure and stays clear of the heating element.
+The curry [[Roux|roux]] goes in **on top of the other ingredients, unmixed**, right before sealing the lid.
+
+Stirring the roux in first lets it sink and scorch on the bottom under pressure; left on top, it melts gradually into the stock as the pot comes up to pressure and stays clear of the heating element.
 
 ## Ingredients
 
@@ -53,7 +55,7 @@ Rice on individual plates, curry spooned over top, fukujinzuke on the side.
 
 ## Notes
 
-- Do not use russet potatoes; they break down too easily under pressure. Yukon Gold holds its shape.
-- Leftover sauce thickens into a paste as it cools and scorches easily on reheat. Loosen with 120 ml water or more, then reheat gently; simmer uncovered to re-thicken if needed.
-- Keeps refrigerated up to 3 days, or frozen up to a month (pull the potatoes out before freezing, since their texture suffers).
-- Original recipe uses a stovetop or Instant Pot pressure cooker interchangeably; stovetop needs medium-low heat to hold high pressure for the same 15 minutes.
+- **Potatoes.** Do not use russet potatoes; they break down too easily under pressure. Yukon Gold holds its shape.
+- **Reheating.** Leftover sauce thickens into a paste as it cools and scorches easily on reheat. Loosen with 120 ml water or more, then reheat gently; simmer uncovered to re-thicken if needed.
+- **Storage.** Keeps refrigerated up to 3 days, or frozen up to a month (pull the potatoes out before freezing, since their texture suffers).
+- **Cooker type.** Original recipe uses a stovetop or Instant Pot pressure cooker interchangeably; stovetop needs medium-low heat to hold high pressure for the same 15 minutes.

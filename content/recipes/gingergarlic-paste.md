@@ -30,5 +30,5 @@ Cook the paste in a wide pan over medium heat, stirring, until the sizzle dies a
 
 ## Notes
 
-- Tastes better after a few days in the fridge.
-- Lasts weeks refrigerated.
+- **Better later.** Tastes better after a few days in the fridge.
+- **Storage.** Lasts weeks refrigerated.

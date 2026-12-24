@@ -15,7 +15,9 @@ This was our kids' first and favourite lasagna, and we used it as a vessel to hi
 
 ## Mechanic
 
-Eggs in the cheese filling bind the layers together so the lasagna cuts cleanly as a casserole. Draining the ricotta and cottage cheese if they're watery prevents the lasagna from going soupy. The 20-minute rest after baking is non-negotiable: the layers need time to set before cutting.
+Eggs in the cheese filling bind the layers together so the lasagna cuts cleanly as a casserole.
+
+Draining the ricotta and cottage cheese if they're watery prevents the lasagna from going soupy. The 20-minute rest after baking is non-negotiable: the layers need time to set before cutting.
 
 ## Marinara
 
@@ -66,5 +68,5 @@ Rest 20 minutes before cutting.
 
 ## Notes
 
-- Make the components a day ahead: the lasagna is better assembled and baked the next day.
-- Leftovers keep refrigerated 4–5 days and freeze well.
+- **Make ahead.** Do the components a day early: the lasagna is better assembled and baked the next day.
+- **Storage.** Leftovers keep refrigerated 4–5 days and freeze well.

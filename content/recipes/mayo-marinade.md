@@ -13,7 +13,9 @@ This is a quick and effective way to marinate chicken and pork. The mayo ensures
 
 ## Mechanic
 
-**Mayonnaise** coats the meat evenly and holds the seasonings in contact throughout marinating, producing more consistent browning and a tender surface. The big win is surface adhesion: the fat carries the spices and shields them, so they're less prone to burning.
+**Mayonnaise** coats the meat evenly and holds the seasonings in contact throughout marinating, producing more consistent browning and a tender surface.
+
+The big win is surface adhesion: the fat carries the spices and shields them, so they're less prone to burning.
 
 ## Ingredients
 
@@ -45,8 +47,8 @@ Serve chicken or pork with rice, a salad, or on a bun.
 
 ## Notes
 
-- I was skeptical about this technique until Kenji explained that mayo is oil [[Emulsify|emulsified]] with egg and acid, already seasoned with salt.
-- Tested as a pure marinade (not salted separately first). Worked well; slightly salty, very tasty.
-- Reduce salt if using a thinner cut that will marinate longer.
-- Kewpie is a thick, savoury, enriched Japanese mayonnaise (packaged in a classic squeeze bottle).
-- Cook chicken to 74°C (165°F) for vulnerable guests.
+- **Why it works.** I was skeptical about this technique until Kenji explained that mayo is oil [[Emulsify|emulsified]] with egg and acid, already seasoned with salt.
+- **Test result.** Tested as a pure marinade (not salted separately first). Worked well; slightly salty, very tasty.
+- **Thinner cuts.** Reduce salt if using a thinner cut that will marinate longer.
+- **Kewpie.** A thick, savoury, enriched Japanese mayonnaise (packaged in a classic squeeze bottle).
+- **Vulnerable guests.** Cook chicken to 74°C (165°F) for vulnerable guests.

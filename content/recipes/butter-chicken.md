@@ -15,7 +15,9 @@ Butter chicken was a gateway curry for our kids. This recipe is our best attempt
 
 ## Mechanic
 
-This is a BIR-style (British Indian Restaurant) butter chicken, built on a pre-made base curry gravy rather than starting from scratch. The gravy does the heavy lifting; this recipe adds the butter, cream, and finishing flavours that make it distinctly butter chicken.
+This is a BIR-style (British Indian Restaurant) butter chicken, built on a pre-made base curry gravy rather than starting from scratch.
+
+The gravy does the heavy lifting; this recipe adds the butter, cream, and finishing flavours that make it distinctly butter chicken.
 
 ## Ingredients
 

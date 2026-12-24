@@ -15,7 +15,9 @@ This is my original pizza dough recipe, based on my memory of doughs I made in r
 
 ## Mechanic
 
-The **vital wheat gluten** supplements bread flour to push gluten content higher, producing a chewier crumb and stronger structure than all-purpose flour alone. A cold ferment of 24–48 hours develops flavour. The autolyse (30-minute rest before adding salt) speeds gluten development.
+The **vital wheat gluten** supplements bread flour to push gluten content higher, producing a chewier crumb and stronger structure than all-purpose flour alone.
+
+A cold ferment of 24–48 hours develops flavour. The autolyse (30-minute rest before adding salt) speeds gluten development.
 
 ## Ingredients
 
@@ -42,8 +44,8 @@ The **vital wheat gluten** supplements bread flour to push gluten content higher
 
 ## Notes
 
-- The yeast, ball size, and bake time come from testing for a birthday pizza in 2023: 1.5% yeast with a long ferment, 200 g balls, 14 minutes at 233°C with the fan, on carbon steel with parchment. The earlier version used 0.1% yeast and 175 g balls.
-- Reducing gluten slightly (toward 12.5% total protein) gives a less chewy crumb.
-- Autolyse can run 5 minutes shorter without significant difference.
-- For more flavour, start with a [[Poolish|poolish]]: mix 200 g of the flour, 200 g of the water, and a pinch of the yeast, and leave it covered at room temperature overnight, until it just starts to sink. Then mix the dough with everything that's left.
-- See also [[The Aldersons’ epic 12 days of pizza]], our family's 12-pizza Christmas marathon.
+- **Tested amounts.** The yeast, ball size, and bake time come from testing for a birthday pizza in 2023: 1.5% yeast with a long ferment, 200 g balls, 14 minutes at 233°C with the fan, on carbon steel with parchment. The earlier version used 0.1% yeast and 175 g balls.
+- **Less chewy.** Reducing gluten slightly (toward 12.5% total protein) gives a less chewy crumb.
+- **Shorter autolyse.** Autolyse can run 5 minutes shorter without significant difference.
+- **Poolish for flavour.** For more flavour, start with a [[Poolish|poolish]]: mix 200 g of the flour, 200 g of the water, and a pinch of the yeast, and leave it covered at room temperature overnight, until it just starts to sink. Then mix the dough with everything that's left.
+- **See also.** [[The Aldersons’ epic 12 days of pizza]], our family's 12-pizza Christmas marathon.

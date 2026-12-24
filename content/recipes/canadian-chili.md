@@ -13,7 +13,9 @@ The chili I grew up with is not the chili of the American South. It's a beany, t
 
 ## Mechanic
 
-**Layers of browned mushrooms** stand in for most of the beef. Cook them until they give up their water, then keep going until they brown and start to stick; that [[Fond|fond]], deglazed with stock, is the savoury base. Add ground meat or TVP to the same stage if you want it meatier.
+**Layers of browned mushrooms** stand in for most of the beef.
+
+Cook the mushrooms until they give up their water, then keep going until they brown and start to stick; that [[Fond|fond]], deglazed with stock, is the savoury base. Add ground meat or TVP to the same stage if you want it meatier.
 
 ## Ingredients
 
@@ -60,6 +62,6 @@ For better depth than dried spices, blend these together and use in place of the
 
 ## Notes
 
-- This is vegetarian as written, with extra layers of mushrooms for savouriness. For a meaty version, add some ground beast (any ground meat) at the mushroom stage.
-- Shortcut: use a batch of [[Beef base]] in place of the mushroom and meat stage. It cuts the cook to about 25 minutes.
-- Swap in any beans you like. You can also cook the beans from dry; follow the package directions.
+- **Meaty version.** This is vegetarian as written, with extra layers of mushrooms for savouriness. For a meaty version, add some ground beast (any ground meat) at the mushroom stage.
+- **Shortcut.** Use a batch of [[Beef base]] in place of the mushroom and meat stage. It cuts the cook to about 25 minutes.
+- **Beans.** Swap in any beans you like. You can also cook the beans from dry; follow the package directions.

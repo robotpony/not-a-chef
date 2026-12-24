@@ -36,5 +36,5 @@ Rest in the fridge for at least 30 minutes before serving.
 
 ## Notes
 
-- The original recipe had 1 cup of vinegar, but that seems like a lot.
-- Keeps 5–7 days in the fridge.
+- **Less vinegar.** The original recipe had 1 cup of vinegar, but that seems like a lot.
+- **Storage.** Keeps 5–7 days in the fridge.

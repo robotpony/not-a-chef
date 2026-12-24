@@ -47,4 +47,4 @@ Taste and add more spices and sugar. The original base mix is pretty bland; I ro
 
 ## Notes
 
-- Browning the peppers under the broiler first adds a bunch of flavour.
+- **Broiled peppers.** Browning the peppers under the broiler first adds a bunch of flavour.

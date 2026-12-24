@@ -41,6 +41,6 @@ On green salads, grain bowls, or slaws. Use immediately or refrigerate up to 2 d
 
 ## Notes
 
-- 50 g citrus juice is the working amount; 75 g was too sharp.
-- Chicken stock adds quiet savoury depth; water works if you want this vegetarian.
-- Blend briefly; overblending turns olive oil and herbs bitter.
+- **Citrus amount.** 50 g citrus juice is the working amount; 75 g was too sharp.
+- **Stock or water.** Chicken stock adds quiet savoury depth; water works if you want this vegetarian.
+- **Bitterness.** Blend briefly; overblending turns olive oil and herbs bitter.

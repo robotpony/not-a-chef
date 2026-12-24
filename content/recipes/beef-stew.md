@@ -15,7 +15,9 @@ This is our classic-style beef stew. I tend to make it as a base now, skipping t
 
 ## Mechanic
 
-Brown the beef in batches without crowding; you want a sear, not a steam. The [[Fond|fond]] that builds on the bottom of the pot is the stew's backbone; the wine deglaze lifts all of it. Making this as a minimal stew, without vegetables in the [[Braise|braise]], means you can cook it longer without anything going mushy and serve it over whatever you have on hand.
+Brown the beef in batches without crowding; you want a sear, not a steam.
+
+The [[Fond|fond]] that builds on the bottom of the pot is the stew's backbone; the wine deglaze lifts all of it. Making this as a minimal stew, without vegetables in the [[Braise|braise]], means you can cook it longer without anything going mushy and serve it over whatever you have on hand.
 
 ## Ingredients
 
@@ -61,5 +63,5 @@ Over roasted potatoes, egg noodles, or roasted veg. Frozen peas stirred in at th
 
 ## Notes
 
-- Improves overnight. Make it a day ahead.
-- Freezes well up to 3 months.
+- **Make ahead.** Improves overnight. Make it a day ahead.
+- **Freezing.** Freezes well up to 3 months.

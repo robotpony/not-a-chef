@@ -14,7 +14,9 @@ This is a warm, filling soup that pairs nicely with garlic or cheese bread, or g
 
 ## Mechanic
 
-Roasting the squash and vegetables first concentrates their sugars and develops colour before anything goes in the pot. Straining the blended soup through a fine-mesh sieve at the end gives a silky texture you can't get any other way. Loosen with stock until it pours easily. It's not a pie filling.
+Roasting the squash and vegetables first concentrates their sugars and develops colour before anything goes in the pot.
+
+Straining the blended soup through a fine-mesh sieve at the end gives a silky texture you can't get any other way. Loosen with stock until it pours easily. It's not a pie filling.
 
 ## Soup
 
@@ -45,6 +47,6 @@ With a spoon of crème fraîche or yogurt and something green. Good with fresh b
 
 ## Notes
 
-- Keeps refrigerated 5 days. Freezes well.
-- Thyme or rosemary can replace the sage.
-- Vegan with neutral oil instead of butter; skip the crème fraîche or yogurt when serving.
+- **Storage.** Keeps refrigerated 5 days. Freezes well.
+- **Other herbs.** Thyme or rosemary can replace the sage.
+- **Vegan.** Use neutral oil instead of butter; skip the crème fraîche or yogurt when serving.

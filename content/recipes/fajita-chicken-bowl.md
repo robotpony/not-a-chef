@@ -15,7 +15,9 @@ Fajita rice bowls are a quick weeknight dinner.
 
 ## Mechanic
 
-The marinade leans on toasted cumin and a cinnamon-forward spice blend as much as the acid-fat ratio. **Pounding the chicken to even thickness** is the key to consistent browning on a broil or grill. Toast and grind the whole cumin; pre-ground is noticeably flatter.
+The marinade leans on toasted cumin and a cinnamon-forward spice blend as much as the acid-fat ratio.
+
+**Pounding the chicken to even thickness** is the key to consistent browning on a broil or grill. Toast and grind the whole cumin; pre-ground is noticeably flatter.
 
 ## Chicken
 
@@ -66,6 +68,6 @@ Start with a base of slaw. Add the corn, peppers and onion, chicken, guacamole, 
 
 ## Notes
 
-- Paprika gives colour if you skip the fresh chili.
-- Salsa and guacamole work as the dressing; a creamy cilantro-lime crema also works.
-- Cook the chicken to 74°C (165°F) for vulnerable guests.
+- **Paprika.** Gives colour if you skip the fresh chili.
+- **Dressing.** Salsa and guacamole work as the dressing; a creamy cilantro-lime crema also works.
+- **Safe temperature.** Cook the chicken to 74°C (165°F) for vulnerable guests.

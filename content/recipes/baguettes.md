@@ -14,7 +14,9 @@ Baguettes are a crusty, airy bread, perfect for snacking, sandwiches, and with s
 
 ## Mechanic
 
-**75% hydration, a narrow shape, and steam** make the baguette. The wet dough gives an open crumb; the thin shape and a steamy oven let the crust set crisp and brown before the inside dries out. This is more of a method than a specific recipe: the same dough makes several similar breads by varying the rise and oven time.
+**75% hydration, a narrow shape, and steam** make the baguette.
+
+The wet dough gives an open crumb; the thin shape and a steamy oven let the crust set crisp and brown before the inside dries out. This is more of a method than a specific recipe: the same dough makes several similar breads by varying the rise and oven time.
 
 ```formula
 flour   | Flour | 100
@@ -53,5 +55,5 @@ Bake until deep golden brown and hollow-sounding when tapped, about 20 minutes p
 
 ## Notes
 
-- For more flavour, start with a [[Poolish|poolish]]: mix 150 g of the flour, 150 g of the water, and a pinch of the yeast, and leave it covered at room temperature overnight, until it just starts to sink. Then mix the dough with everything that's left.
-- Based on [Ethan Chlebowski's tutorial video](https://www.ethanchlebowski.com/cooking-techniques-recipes/sandwich-baguettes). Also see [Paul Hollywood's recipe](https://www.paulhollywood.com/post/baguettes).
+- **More flavour.** Start with a [[Poolish|poolish]]: mix 150 g of the flour, 150 g of the water, and a pinch of the yeast, and leave it covered at room temperature overnight, until it just starts to sink. Then mix the dough with everything that's left.
+- **Sources.** Based on [Ethan Chlebowski's tutorial video](https://www.ethanchlebowski.com/cooking-techniques-recipes/sandwich-baguettes). Also see [Paul Hollywood's recipe](https://www.paulhollywood.com/post/baguettes).

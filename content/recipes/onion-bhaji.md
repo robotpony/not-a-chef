@@ -15,7 +15,9 @@ These are delicious fritters, best served with coriander-mint and tangy [[Tamari
 
 ## Mechanic
 
-Bhajis are a spiced onion fritter bound with egg and gram flour. The potato adds body and absorbs some oil. **Keep the batter loose rather than thick**: tight batter produces stodgy centres. The salted onions release liquid that wets the batter; if the batter ends up too loose, add the extra flour before anything else. The frying oil does double duty: spent oil is fragrant and makes a good base for curries like [[Base curry gravy]].
+**Keep the batter loose rather than thick**: tight batter produces stodgy centres.
+
+Bhajis are a spiced onion fritter bound with egg and gram flour. The potato adds body and absorbs some oil. The salted onions release liquid that wets the batter; if the batter ends up too loose, add the extra flour before anything else. The frying oil does double duty: spent oil is fragrant and makes a good base for curries like [[Base curry gravy]].
 
 ## Ingredients
 
@@ -56,9 +58,9 @@ With green chutney or tamarind sauce while hot. Also good alongside a simple dal
 
 ### Two-stage fry
 
-The family method. It cooks the centres through without over-browning the outside. Heat the oil to 160°C (320°F). Fry for 4 minutes, lift the fritters out, and poke a hole in the centre of each with a chopstick. Return them to the oil for 2 more minutes, until deep golden, then drain.
+The family method cooks the centres through without over-browning the outside. Heat the oil to 160°C (320°F). Fry for 4 minutes, lift the fritters out, and poke a hole in the centre of each with a chopstick. Return them to the oil for 2 more minutes, until deep golden, then drain.
 
 ## Notes
 
-- If the batter is still loose after the extra flour, squeeze a little liquid from the onions before adding the eggs next time.
-- Fresh oil is important; old oil can foam aggressively.
+- **Loose batter.** If the batter is still loose after the extra flour, squeeze a little liquid from the onions before adding the eggs next time.
+- **Fresh oil.** Important; old oil can foam aggressively.

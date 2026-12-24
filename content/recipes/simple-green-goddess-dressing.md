@@ -30,4 +30,4 @@ Blend until smooth, if you like.
 
 ## Notes
 
-- So far I've made it with flat-leaf parsley as the herb and MSG as the savoury boost; both work well.
+- **Herb and boost.** So far I've made it with flat-leaf parsley as the herb and MSG as the savoury boost; both work well.

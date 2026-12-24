@@ -13,7 +13,9 @@ Al pastor is a tart and savoury marinade that begs for pork and fresh tortillas.
 
 ## Mechanic
 
-**Toasted chili powders bloomed in stock** stand in for rehydrated whole dried chilies. Toasting wakes up the powders, and simmering them in a good stock gives the paste the body and depth that soaking liquid from whole chilies would. Splitting the cook into two passes (slow bake, then crisp in a pan) lets you prep it ahead and eat it all week.
+**Toasted chili powders bloomed in stock** stand in for rehydrated whole dried chilies.
+
+Toasting wakes up the powders, and simmering them in a good stock gives the paste the body and depth that soaking liquid from whole chilies would. Splitting the cook into two passes (slow bake, then crisp in a pan) lets you prep it ahead and eat it all week.
 
 ## Ingredients
 
@@ -62,4 +64,4 @@ In tacos, on salads, on sandwiches, and in bean chili.
 
 ## Notes
 
-- Good-quality chili powders work well here, especially toasted and combined with a good stock.
+- **Chili powders.** Good-quality chili powders work well here, especially toasted and combined with a good stock.

@@ -39,4 +39,4 @@ Cool in the pan for 15 minutes. Run a knife around the edge and turn the loaf ou
 
 ## Notes
 
-- Keeps up to 4 days at room temperature, wrapped in foil, and a little longer in the fridge.
+- **Storage.** Keeps up to 4 days at room temperature, wrapped in foil, and a little longer in the fridge.

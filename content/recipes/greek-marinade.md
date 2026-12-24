@@ -14,7 +14,9 @@ I developed this when trying to replicate a local Greek restaurant's roast chick
 
 ## Mechanic
 
-Built on a roughly **1:1 olive oil to lemon juice base**, with red wine vinegar added for a sharper secondary acid. It needs more lemon than 1:1 suggests; start there and taste up.
+Built on a roughly **1:1 olive oil to lemon juice base**, with red wine vinegar added for a sharper secondary acid.
+
+The marinade needs more lemon than 1:1 suggests; start there and taste up.
 
 ```formula
 oil     | Oil   | 1
@@ -46,6 +48,6 @@ On lamb or pork chops, chicken thighs, or fish. Doubles as a dressing for a Gree
 
 ## Notes
 
-- An onion-forward variation replaces some lemon with grated or mashed onion (1:1:0.5 oil, onion, lemon).
-- Works well with marjoram added alongside the oregano.
-- For a herb-heavy version that also works on rice and salads, see [[Greek lemon and herb marinade]].
+- **Onion version.** An onion-forward variation replaces some lemon with grated or mashed onion (1:1:0.5 oil, onion, lemon).
+- **Marjoram.** Works well with marjoram added alongside the oregano.
+- **See also.** For a herb-heavy version that also works on rice and salads, see [[Greek lemon and herb marinade]].

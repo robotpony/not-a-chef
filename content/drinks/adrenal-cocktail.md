@@ -32,12 +32,18 @@ Fresh ginger, turmeric, and lime in coconut water and orange juice, with a pinch
 
 ## Variations
 
-**Sparkling.** Use half the coconut water and top the glass with sparkling water (San Pellegrino or Perrier).
+### Sparkling
 
-**Creamy.** Swap 60 ml (¼ cup) of the coconut water for coconut milk, and shake it all with ice so the coconut milk blends in.
+Use half the coconut water and top the glass with sparkling water (San Pellegrino or Perrier).
 
-**Cocktail.** Add 45 ml (1½ oz) blanco tequila or white rum.
+### Creamy
+
+Swap 60 ml (¼ cup) of the coconut water for coconut milk, and shake it all with ice so the coconut milk blends in.
+
+### Cocktail
+
+Add 45 ml (1½ oz) blanco tequila or white rum.
 
 ## Notes
 
-- Fresh turmeric stains hands, boards, and counters. Grate it over the glass.
+- **Turmeric stains.** Fresh turmeric marks hands, boards, and counters. Grate it over the glass.

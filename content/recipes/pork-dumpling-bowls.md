@@ -47,5 +47,5 @@ Divided among bowls, with black vinegar and chili oil.
 
 ## Notes
 
-- Regular (not low-sodium) soy sauce gives better flavour; reviewers who used low-sodium found it underseasoned.
-- Udon noodles work well as a substitute for Shanghai wheat noodles.
+- **Soy sauce.** Regular (not low-sodium) soy sauce gives better flavour; reviewers who used low-sodium found it underseasoned.
+- **Noodle swap.** Udon noodles work well as a substitute for Shanghai wheat noodles.

@@ -41,6 +41,6 @@ Spread the fruit and sauce in a medium baking dish and cover with the crumble. B
 
 ## Notes
 
-- Frozen fruit with fruit juice works in place of canned peaches.
-- Use unsalted butter in the crumble; the salt is measured for it.
-- For a leaner, sandier topping, see [[Crisp topping]].
+- **Fruit swap.** Frozen fruit with fruit juice works in place of canned peaches.
+- **Unsalted butter.** Use it in the crumble; the salt is measured for it.
+- **See also.** For a leaner, sandier topping, see [[Crisp topping]].

@@ -15,7 +15,9 @@ A Vietnamese home-style dish: fried tofu [[Braise|braised]] briefly in a quick t
 
 ## Mechanic
 
-The key is **frying the tofu separately** before it meets the sauce. A golden crust holds shape during the braise and absorbs flavour without turning to mush. Lard rather than oil deepens the sauce noticeably: worth seeking out.
+The key is **frying the tofu separately** before it meets the sauce.
+
+A golden crust holds shape during the braise and absorbs flavour without turning to mush. Lard rather than oil deepens the sauce noticeably: worth seeking out.
 
 ## Ingredients
 
@@ -52,4 +54,4 @@ With steamed rice and a bowl of boiled vegetable soup.
 
 ## Notes
 
-- Fish sauce or salt added with the tomatoes helps them break down faster.
+- **Softer tomatoes.** Fish sauce or salt added with the tomatoes helps them break down faster.

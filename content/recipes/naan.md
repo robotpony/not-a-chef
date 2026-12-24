@@ -16,7 +16,9 @@ Naan is a simple, delicious bread, best covered with garlic and [[Ghee|ghee]].
 
 ## Mechanic
 
-Yogurt is the key acid and tenderizer: it produces the slight tang and soft interior that sets naan apart from other flatbreads. **Portioning into 100 g balls and cold-[[Proofing|proofing]] overnight** gives the dough time to develop flavour and makes the bread easier to roll and cook.
+Yogurt is the key acid and tenderizer: it produces the slight tang and soft interior that sets naan apart from other flatbreads.
+
+**Portioning into 100 g balls and cold-[[Proofing|proofing]] overnight** gives the dough time to develop flavour and makes the bread easier to roll and cook.
 
 ## Ingredients
 
@@ -53,5 +55,5 @@ Warm, alongside curries or dips. Stack in a towel to keep soft.
 
 ## Notes
 
-- Cold proof is important; room-temp-only proofed dough works but is harder to handle and less flavourful.
-- Whole milk can substitute for yogurt; the result is slightly less tangy.
+- **Cold proofing.** Important; room-temp-only proofed dough works but is harder to handle and less flavourful.
+- **Milk for yogurt.** Whole milk can substitute for yogurt; the result is slightly less tangy.

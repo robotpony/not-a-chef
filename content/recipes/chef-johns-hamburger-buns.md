@@ -53,6 +53,6 @@ Bake until lightly browned, 15–18 minutes. Cool completely, then slice with a 
 
 ## Notes
 
-- Half milk
-- Add soft butter at end
-- Replace half or all with [[Diastatic malt powder|Diastatic Malt Powder]] (malted barley)
+- **Milk.** You can add half the water as milk (to enrich the dough slightly)
+- **Butter.** Add soft butter over top after pulling
+- **Malt powder.** add [[Diastatic malt powder|Diastatic Malt Powder]] (malted barley) 0.1%–0.25% for better browning

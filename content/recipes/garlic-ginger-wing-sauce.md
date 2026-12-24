@@ -14,7 +14,9 @@ Garlic and wings are a great combination. These lean sweet and savoury.
 
 ## Mechanic
 
-**Equal parts soy, honey, and hoisin** form the base; sake or rice vinegar cuts the sweetness. Fresh-grated [[Aromatics|aromatics]] (not jarred paste) give this its character: the shallot in particular rounds out the garlic and ginger.
+**Equal parts soy, honey, and hoisin** form the base; sake or rice vinegar cuts the sweetness.
+
+Fresh-grated [[Aromatics|aromatics]] (not jarred paste) give this its character: the shallot in particular rounds out the garlic and ginger.
 
 ```formula
 soy     | Soy    | 1
@@ -53,5 +55,5 @@ Garnish with sesame seeds, green onion, and cilantro. Good alongside rice or as 
 
 ## Notes
 
-- Works equally well on chicken thighs or drumsticks.
-- The vinegar version is sharper; sake is rounder. Both work.
+- **Which cuts.** Works equally well on chicken thighs or drumsticks.
+- **Vinegar or sake.** The vinegar version is sharper; sake is rounder. Both work.

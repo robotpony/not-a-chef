@@ -18,7 +18,9 @@ Who doesn't like cola? This is a great mixer or addition to a glaze.
 
 ## Mechanic
 
-A concentrated syrup of citrus oils, warm spices, and caramel notes that forms the flavour base of a homemade cola. **Gum arabic** is the traditional emulsifier that gives cola its characteristic mouthfeel; it's optional but worth including. The browning sauce adds the dark colour without bitterness.
+A concentrated syrup of citrus oils, warm spices, and caramel notes that forms the flavour base of a homemade cola.
+
+**Gum arabic** is the traditional emulsifier that gives cola its characteristic mouthfeel; it's optional but worth including. The browning sauce adds the dark colour without bitterness.
 
 ## Ingredients
 
@@ -52,6 +54,6 @@ Mix 30–45 ml syrup per 300 ml of cold carbonated water. Adjust the ratio to ta
 
 ## Notes
 
-- Bitter orange peel is available dried at specialty and Middle Eastern grocers.
-- Gum arabic dissolves best in warm liquid; add it while the syrup is still hot.
-- The alcohol helps preserve the syrup. Vanilla extract already contains some, so you can skip it.
+- **Bitter orange peel.** Available dried at specialty and Middle Eastern grocers.
+- **Dissolving gum arabic.** Gum arabic dissolves best in warm liquid; add it while the syrup is still hot.
+- **Vanilla for alcohol.** The alcohol helps preserve the syrup. Vanilla extract already contains some, so you can skip it.

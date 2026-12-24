@@ -15,7 +15,9 @@ This recipe was inspired by a Chef John video. It inspired me to make the gyro m
 
 ## Mechanic
 
-This is sausage-making technique applied to a gyro spice blend; see the [[Gyro base]] Mechanic for how the cold water and [[Panade|panade]] [[Emulsify|emulsify]] the meat. That emulsion is what gives the dogs their snap and lets them hold a hot-dog shape on the grill instead of falling apart like a loose burger. Skipping the chill or under-mixing gives a crumbly result.
+This is sausage-making technique applied to a gyro spice blend: cold water and [[Panade|panade]] [[Emulsify|emulsify]] the meat.
+
+That emulsion is what gives the dogs their snap and lets them hold a hot-dog shape on the grill instead of falling apart like a loose burger. Skipping the chill or under-mixing gives a crumbly result. See the [[Gyro base]] Mechanic for how the emulsion works.
 
 ## Dogs
 
@@ -58,5 +60,5 @@ Spread garlic sauce inside the buns and add the dogs, then the tomatoes, more ga
 
 ## Notes
 
-- Cayenne shows up twice, once in the meat mix and again in the glaze. That's intentional: it builds heat in two layers rather than front-loading it.
-- The panade (bread crumbs plus cold water) is what lets this work in a normal kitchen without a meat grinder or casings.
+- **Two layers of heat.** Cayenne shows up twice, once in the meat mix and again in the glaze. That's intentional: it builds heat in two layers rather than front-loading it.
+- **No grinder needed.** The panade (bread crumbs plus cold water) is what lets this work in a normal kitchen without a meat grinder or casings.

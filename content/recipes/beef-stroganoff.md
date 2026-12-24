@@ -15,7 +15,9 @@ A warm and comforting stew. This is a 3-part stroganoff that covers a few styles
 
 ## Mechanic
 
-This recipe exists in three versions; choose the protein and build accordingly. The method is the same in all three: brown the beef, brown the mushrooms, deglaze, simmer, finish with sour cream. The sour cream must be tempered (hot liquid added gradually) or it will break.
+All three versions share one method: brown the beef, brown the mushrooms, deglaze, simmer, finish with sour cream.
+
+This recipe exists in three versions; choose the protein and build accordingly. The sour cream must be tempered (hot liquid added gradually) or it will break.
 
 ## Ingredients
 
@@ -82,4 +84,4 @@ Over egg noodles, with extra sour cream alongside.
 
 ## Notes
 
-- Pressure cooker: 10 minutes at high pressure for ground beef, 20 minutes for chuck.
+- **Pressure cooker.** 10 minutes at high pressure for ground beef, 20 minutes for chuck.

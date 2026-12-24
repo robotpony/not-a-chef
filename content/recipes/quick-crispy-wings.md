@@ -43,5 +43,5 @@ Stir the hot sauce, butter, and a little rub together. Toss the hot wings in the
 
 ## Notes
 
-- Frozen wings from younger birds may ooze a bit of red. This is harmless and comes from the bones; it doesn't mean the wings are underdone.
-- Fresh wings are better, and air-chilled ones come out much crispier.
+- **Red ooze.** Frozen wings from younger birds may ooze a bit of red. This is harmless and comes from the bones; it doesn't mean the wings are underdone.
+- **Crispier wings.** Fresh wings are better, and air-chilled ones come out much crispier.

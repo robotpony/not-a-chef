@@ -14,7 +14,9 @@ This is a great glaze for pork or chicken, perfect for rice bowls.
 
 ## Mechanic
 
-A **1:1.5 ratio** of soy sauce to brown sugar by volume. Heat is what makes this a glaze rather than just a sweetened soy: the sugar dissolves and begins to thicken as it reduces.
+A **1:1.5 ratio** of soy sauce to brown sugar by volume.
+
+Heat is what makes the sauce a glaze rather than just a sweetened soy: the sugar dissolves and begins to thicken as it reduces.
 
 ```formula
 soy     | Soy   | 1
@@ -38,5 +40,5 @@ As a glaze for grilled or roasted pork, chicken, or tofu. Brush on in the last f
 
 ## Notes
 
-- Authentic [[Kecap manis|kecap manis]] uses palm sugar and is thicker; this is a fast approximation.
-- A star anise or a sliver of galangal in the warm sauce adds depth.
+- **Palm sugar.** Authentic [[Kecap manis|kecap manis]] uses palm sugar and is thicker; this is a fast approximation.
+- **Deeper flavour.** A star anise or a sliver of galangal in the warm sauce adds depth.

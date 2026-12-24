@@ -14,7 +14,9 @@ This is a restaurant-style base for takeout curries.
 
 ## Mechanic
 
-This is a BIR (British Indian Restaurant) base gravy: a neutral, lightly spiced vegetable purée that acts as the liquid foundation for takeaway-style curries. Most BIR curries start by blooming [[Aromatics|aromatics]] and spices in oil, then adding this gravy to build the sauce. The gravy itself is deliberately mild; the individual dish recipes add heat and character on top.
+This is a BIR (British Indian Restaurant) base gravy: a neutral, lightly spiced vegetable purée that acts as the liquid foundation for takeaway-style curries.
+
+Most BIR curries start by blooming [[Aromatics|aromatics]] and spices in oil, then adding this gravy to build the sauce. The gravy itself is deliberately mild; the individual dish recipes add heat and character on top.
 
 ## Ingredients
 
@@ -55,7 +57,7 @@ Use as the liquid base in [[Butter chicken]] and other BIR-style curries.
 
 ## Notes
 
-- Garam masala water: steep a tablespoon of whole garam masala spices (cardamom, cloves, cinnamon, black pepper) in 250 ml of just-boiled water for 10 minutes, then strain.
-- Add cream after the tomato acidity has mellowed (toward the end of cooking) to prevent curdling.
-- Use coconut cream for a vegan, dairy-free gravy.
-- Keeps refrigerated 5 days. Freezes well in 500 ml portions.
+- **Garam masala water.** Steep a tablespoon of whole garam masala spices (cardamom, cloves, cinnamon, black pepper) in 250 ml of just-boiled water for 10 minutes, then strain.
+- **Adding cream.** Add cream after the tomato acidity has mellowed (toward the end of cooking) to prevent curdling.
+- **Vegan.** Use coconut cream for a vegan, dairy-free gravy.
+- **Storage.** Keeps refrigerated 5 days. Freezes well in 500 ml portions.

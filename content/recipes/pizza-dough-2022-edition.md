@@ -15,7 +15,9 @@ This is another iteration of my pizza dough recipe, based on some experimentatio
 
 ## Mechanic
 
-This dough runs at **~75% hydration**, with [[Flour protein content comparison|vital wheat gluten]] added to push the flour blend toward ~13–14% protein, closer to bread flour, for more structure and chew. Skipping the autolyse in favour of a long cold ferment (24 hours minimum, up to 5–6 days) develops flavour instead, while keeping the mixing itself to one pass.
+This dough runs at **~75% hydration**, with [[Flour protein content comparison|vital wheat gluten]] added for more structure and chew.
+
+The gluten pushes the flour blend toward ~13–14% protein, closer to bread flour. Skipping the autolyse in favour of a long cold ferment (24 hours minimum, up to 5–6 days) develops flavour instead, while keeping the mixing itself to one pass.
 
 ```formula
 flour   | Flour | 100
@@ -55,7 +57,7 @@ Bake on the middle rack until the crust is golden and crisp underneath, 10–15 
 
 ## Notes
 
-For more flavour, start with a [[Poolish|poolish]]: mix 200 g of the flour, 200 g of the water, and a pinch of the yeast, and leave it covered at room temperature overnight, until it just starts to sink. Then mix the dough with everything that's left.
+**Poolish for flavour.** For more flavour, start with a [[Poolish|poolish]]: mix 200 g of the flour, 200 g of the water, and a pinch of the yeast, and leave it covered at room temperature overnight, until it just starts to sink. Then mix the dough with everything that's left.
 
 ### Making other breads
 
@@ -79,4 +81,4 @@ Loaf: With loose dough pull the corners over itself 5–10 times, rotating betwe
 - If the dough isn’t crispy or cooked on the bottom, add it to a medium-hot non-stick pan and finish the crust.
 - For future pizzas, try different pans, steels, stones, and positions in the oven. Try to use the hottest temperature possible, to get the best structure and chew.
 - Electric ovens recover poorly from being opened, so making more than 2–3 will often require a bunch of recharge time to get that temp back up again.
-- See also [[The Aldersons’ epic 12 days of pizza]], our family's 12-pizza Christmas marathon.
+- **See also.** [[The Aldersons’ epic 12 days of pizza]], our family's 12-pizza Christmas marathon.

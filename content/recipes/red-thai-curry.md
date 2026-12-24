@@ -15,7 +15,9 @@ This is our classic Thai curry, based on a restaurant that closed many years ago
 
 ## Mechanic
 
-The key step is **heating the coconut cream alone until it splits** (the fat separates from the liquid). Frying the curry paste in this split cream is what develops deep flavour; adding all the coconut milk at once and simmering is a shortcut that produces a flatter result.
+The key step is **heating the coconut cream alone until it splits** (the fat separates from the liquid).
+
+Frying the curry paste in the split cream is what develops deep flavour; adding all the coconut milk at once and simmering is a shortcut that produces a flatter result.
 
 ## Ingredients
 
@@ -53,5 +55,5 @@ Over jasmine rice, topped with sliced chilies, fresh basil or cilantro, and a dr
 
 ## Notes
 
-- Shrimp cooked separately with salt, pepper, and lime, then added, works very well.
-- The split coconut cream step is the technique. Don't rush it or skip it.
+- **Shrimp.** Cooked separately with salt, pepper, and lime, then added, works very well.
+- **Don't rush.** The split coconut cream step is the technique. Don't rush it or skip it.

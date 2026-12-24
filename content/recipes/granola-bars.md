@@ -15,7 +15,9 @@ I was looking for the perfect granola bar recipe, minimizing refined carbs (flou
 
 ## Mechanic
 
-The binding ratio is **dates : oats : nuts at 1:2.5:1** by weight, held together with nut butter and maple syrup. Mashed banana adds adhesion. The mixture sets in the fridge without baking; a short bake firms the bars further if you prefer less chew.
+The binding ratio is **dates : oats : nuts at 1:2.5:1** by weight, held together with nut butter and maple syrup.
+
+Mashed banana adds adhesion. The mixture sets in the fridge without baking; a short bake firms the bars further if you prefer less chew.
 
 ## Ingredients
 
@@ -43,6 +45,6 @@ Cut into bars. Keep refrigerated; they soften at room temperature.
 
 ## Notes
 
-- More banana may improve binding.
-- More dates makes chewier bars; more syrup makes them softer.
-- Toasting the oats is essential for flavour; don't skip it.
+- **Binding.** More banana may improve binding.
+- **Chewy or soft.** More dates makes chewier bars; more syrup makes them softer.
+- **Toast the oats.** Toasting the oats is essential for flavour; don't skip it.

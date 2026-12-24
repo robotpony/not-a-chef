@@ -53,4 +53,4 @@ Bake until the centre no longer jiggles and the meringue is toasted, about 35–
 
 ## Notes
 
-- The original recipe didn't list amounts for the pecans or salt, or say to melt the butter and chocolate; these are best guesses.
+- **Estimated amounts.** The original recipe didn't list amounts for the pecans or salt, or say to melt the butter and chocolate; these are best guesses.

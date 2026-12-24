@@ -11,7 +11,9 @@ Rice bowls are a simple combination of rice, veg, protein, and sauces. You can p
 
 ## Mechanic
 
-A bowl is a formula, not a fixed recipe: **rice, 2–3 vegetables, 1–2 proteins (100–250 g), 2 sauces, 1–2 pickles, and garnish.** Use one richer sauce for the proteins and one brighter sauce for the pickles or veg. I like one plant-based protein, like tofu, alongside one of baked fish or chicken.
+A bowl is a formula, not a fixed recipe: **rice, 2–3 vegetables, 1–2 proteins (100–250 g), 2 sauces, 1–2 pickles, and garnish.**
+
+Use one richer sauce for the proteins and one brighter sauce for the pickles or veg. I like one plant-based protein, like tofu, alongside one of baked fish or chicken.
 
 - Pickles: pickled ginger, or quick [[Simple, sweet pickled veg]] (cucumber, carrot, or onion, sliced fine)
 - Garnishes: finely chopped green onion, chili oil, [[Ponzu|ponzu]] sauce, sesame seeds
@@ -61,6 +63,6 @@ Cabbage, kale, and carrots make a good slaw for the top of a bowl with [[Asian s
 
 ## Notes
 
-- Add a piece of cinnamon (or five-spice, or any warming spice) to the rice as it cooks.
-- Freeze any cooked beef you won't use within 3–4 days.
-- Cook chicken to 74°C (165°F) for vulnerable guests.
+- **Spiced rice.** Add a piece of cinnamon (or five-spice, or any warming spice) to the rice as it cooks.
+- **Freezing beef.** Freeze any cooked beef you won't use within 3–4 days.
+- **Vulnerable guests.** Cook chicken to 74°C (165°F) for vulnerable guests.

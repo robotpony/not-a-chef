@@ -44,4 +44,4 @@ Reduce the stock at a low simmer until it's down by half, 2–3 hours. A rolling
 
 ## Notes
 
-- Draining over the cooktop is safer than straining in the sink, as you'll never accidentally pour your stock down the drain. NOT THAT I'VE EVER DONE THAT.
+- **Draining safely.** Over the cooktop is safer than straining in the sink, as you'll never accidentally pour your stock down the drain. NOT THAT I'VE EVER DONE THAT.

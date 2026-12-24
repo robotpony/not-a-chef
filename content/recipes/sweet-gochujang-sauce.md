@@ -32,4 +32,4 @@ Drizzled over fried tofu or roast veggies, or tossed with lightly seasoned oven-
 
 ## Notes
 
-- Keeps in the fridge for up to a few weeks.
+- **Storage.** Keeps in the fridge for up to a few weeks.

@@ -35,6 +35,6 @@ With pita, flatbread, raw vegetables, or as part of a mezze spread. A drizzle of
 
 ## Notes
 
-- Rinsing the chickpeas is optional; not rinsing gives a slightly beany flavour that works here.
-- Roasted beets are more intensely flavoured than boiled; canned beets are convenient and consistent.
-- For a richer version with [[Tahini|tahini]], see [[Beetroot and chickpea hummus]].
+- **Rinsing chickpeas.** Optional; not rinsing gives a slightly beany flavour that works here.
+- **Roasted or canned.** Roasted beets are more intensely flavoured than boiled; canned beets are convenient and consistent.
+- **See also.** For a richer version with [[Tahini|tahini]], see [[Beetroot and chickpea hummus]].

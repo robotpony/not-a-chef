@@ -17,7 +17,9 @@ These are some of the best mashed potatoes we've had in a while, and they're a b
 
 ## Mechanic
 
-Baking dries the potatoes out where boiling waterlogs them, so the flesh is fluffy and takes up more fat without going gluey. The garlic roasts in the same oven for the same hour, so it costs no extra time. Keep the skins: baked until brown and crisp, they give the mash a nutty flavour that stands out, so bake them until they're properly browned.
+Baking dries the potatoes out where boiling waterlogs them, so the flesh is fluffy and takes up more fat without going gluey.
+
+The garlic roasts in the same oven for the same hour, so it costs no extra time. Keep the skins: baked until brown and crisp, they give the mash a nutty flavour that stands out, so bake them until they're properly browned.
 
 ## Ingredients
 
@@ -50,7 +52,7 @@ Beside roast chicken, sausages, or anything with gravy.
 
 ## Notes
 
-- Mash the potatoes warm. They mash smoothly and take up the fat; cold baked potato goes gluey when worked.
-- All butter or all olive oil works too; with a good oil, the 1:1 mix keeps the oil's flavour in it.
-- A ricer leaves the skins behind, so use a masher to keep them.
-- With olive oil only and an unsweetened plant milk in place of the cream, it's vegan.
+- **Mash warm.** Warm potatoes mash smoothly and take up the fat; cold baked potato goes gluey when worked.
+- **One fat only.** All butter or all olive oil works too; with a good oil, the 1:1 mix keeps the oil's flavour in it.
+- **Use a masher.** A ricer leaves the skins behind, so use a masher to keep them.
+- **Vegan.** With olive oil only and an unsweetened plant milk in place of the cream, it's vegan.

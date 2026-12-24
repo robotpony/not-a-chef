@@ -15,7 +15,9 @@ I ate a handmade wide noodle dish with this tofu that had chew, and depth. This 
 
 ## Mechanic
 
-Freezing tofu (the Chinese *dong doufu* technique) expels water and restructures the interior into a sponge. **Freeze solid for at least 48 hours**, then thaw completely before slicing. The result is chewier and absorbs marinade far more readily than fresh tofu.
+Freezing tofu (the Chinese *dong doufu* technique) expels water and restructures the interior into a sponge.
+
+**Freeze solid for at least 48 hours**, then thaw completely before slicing. The result is chewier and absorbs marinade far more readily than fresh tofu.
 
 ## Ingredients
 
@@ -43,5 +45,5 @@ In rice bowls, stir-fries, or alongside pickled vegetables.
 
 ## Notes
 
-- Frozen tofu keeps for months, so this is an easy way to preserve it and prep for simple meals.
-- A light coat of neutral oil before baking promotes browning.
+- **Freezing.** Frozen tofu keeps for months, so this is an easy way to preserve it and prep for simple meals.
+- **Browning.** A light coat of neutral oil before baking promotes browning.

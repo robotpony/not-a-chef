@@ -15,7 +15,9 @@ This is my approximation of an Asian slaw dressing, based on pantry ingredients.
 
 ## Mechanic
 
-A **weight-based emulsified dressing** at 2:1 oil to acid. The Dijon acts as both flavour and emulsifier; the sesame oil is for aroma, not bulk.
+A **weight-based emulsified dressing** at 2:1 oil to acid.
+
+The Dijon acts as both flavour and emulsifier; the sesame oil is for aroma, not bulk.
 
 ```formula
 oil       | Oil  | 2
@@ -49,6 +51,6 @@ Add sliced fresh chilies for heat, or more ginger and some garlic for depth.
 
 ## Notes
 
-- Tested alongside bulgogi and stir-fry components; worked very well.
-- Seasoned rice vinegar already has sugar and salt, so go easier on the maple and soy.
-- Keeps in the fridge; whisk again before using.
+- **Test result.** Tested alongside bulgogi and stir-fry components; worked very well.
+- **Seasoned vinegar.** The rice kind already has sugar and salt, so go easier on the maple and soy.
+- **Storage.** Keeps in the fridge; whisk again before using.

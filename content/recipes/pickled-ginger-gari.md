@@ -19,7 +19,9 @@ draft: false
 
 ## Mechanic
 
-Thin slices and a hot pickle do the work. Shave the ginger **0.5 mm (1/64 in), never more than 1 mm**, so it turns tender instead of fibrous. A one-minute [[Blanch|blanch]] and the hot amazu poured over both soften the ginger's bite. Young ginger has pink tips that tint the whole jar pale pink in the vinegar; mature ginger stays yellow. The amazu is **equal parts konbu dashi and rice vinegar**, sweetened with 5 tbsp sugar per 240 ml (1 cup) of liquid.
+Thin slices and a hot pickle do the work.
+
+Shave the ginger **0.5 mm (1/64 in), never more than 1 mm**, so it turns tender instead of fibrous. A one-minute [[Blanch|blanch]] and the hot amazu poured over both soften the ginger's bite. Young ginger has pink tips that tint the whole jar pale pink in the vinegar; mature ginger stays yellow. The amazu is **equal parts konbu dashi and rice vinegar**, sweetened with 5 tbsp sugar per 240 ml (1 cup) of liquid.
 
 ```formula
 water     | Dashi   | 1
@@ -58,7 +60,7 @@ With sushi, or alongside rice bowls and grilled fish.
 
 ## Notes
 
-- Apple cider or white wine vinegar can stand in for rice vinegar.
-- With mature ginger, peel off the tougher skin and slice across the fibre instead of along it.
-- Konbu dashi is a Japanese stock made by soaking konbu (kelp) in water for at least 3 hours.
-- Adapted from a recipe told to me by a kind sushi chef
+- **Vinegar swap.** Apple cider or white wine vinegar can stand in for rice vinegar.
+- **Mature ginger.** Peel off the tougher skin and slice across the fibre instead of along it.
+- **Konbu dashi.** A Japanese stock made by soaking konbu (kelp) in water for at least 3 hours.
+- **Source.** Adapted from a recipe told to me by a kind sushi chef

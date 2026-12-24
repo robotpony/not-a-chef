@@ -41,6 +41,6 @@ Garnish right away with the blue cheese, if using, and the green onions. Serve w
 
 ## Notes
 
-- No ovenproof pan? Make it in a regular pan on the stove, then transfer it to a 1 L (1 qt) baking dish.
-- Rotisserie chicken works well.
-- Halve the hot sauce for a milder dip, or add more for a spicier one.
+- **Pan swap.** No ovenproof pan? Make it in a regular pan on the stove, then transfer it to a 1 L (1 qt) baking dish.
+- **Rotisserie chicken.** Works well.
+- **Heat level.** Halve the hot sauce for a milder dip, or add more for a spicier one.

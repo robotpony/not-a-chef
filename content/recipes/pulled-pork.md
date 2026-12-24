@@ -14,7 +14,9 @@ Pulled pork is a great base for dozens of dishes, including sliders, chilies, ta
 
 ## Mechanic
 
-The pork braises in stock and [[Aromatics|aromatics]] only; the barbecue sauce is a separate reduction of vinegar, ketchup, and liquid smoke, not the strained braising liquid. Keeping them apart means the sauce flavour doesn't depend on how much fat and pork juice ends up in the pot.
+The pork braises in stock and [[Aromatics|aromatics]] only; the barbecue sauce is a separate reduction of vinegar, ketchup, and liquid smoke, not the strained braising liquid.
+
+Keeping the two apart means the sauce flavour doesn't depend on how much fat and pork juice ends up in the pot.
 
 ## Ingredients
 
@@ -46,5 +48,5 @@ Some sauce stirred into the shredded pork, on buns, with the rest of the sauce o
 
 ## Notes
 
-- Plan on 150–250 g of pulled pork per person.
-- A 6 L pressure cooker holds 2 boneless shoulders (or 1 bone-in).
+- **Portions.** Plan on 150–250 g of pulled pork per person.
+- **Cooker capacity.** A 6 L pressure cooker holds 2 boneless shoulders (or 1 bone-in).

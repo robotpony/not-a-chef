@@ -41,5 +41,5 @@ With crusty bread or a grilled cheese. A drizzle of olive oil and cracked pepper
 
 ## Notes
 
-- Tinned fire-roasted tomatoes add smokiness.
-- For a vegan version, omit cream or use coconut cream.
+- **Smokier.** Tinned fire-roasted tomatoes add smokiness.
+- **Vegan version.** Omit cream or use coconut cream.

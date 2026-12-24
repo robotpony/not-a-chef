@@ -46,6 +46,6 @@ Cover, turn the heat to its lowest setting, and cook until the water is fully ab
 
 ## Notes
 
-- The tomato blend is the flavour base. Don't skip the blend step, even if it seems like extra work.
-- Toasting until genuinely golden (not just warm) is what keeps the rice from going mushy.
-- Knorr chicken bouillon is key to the flavour; regular chicken stock is a poor substitute here.
+- **Blend the tomatoes.** The tomato blend is the flavour base. Don't skip the blend step, even if it seems like extra work.
+- **Less mushy rice.** Toasting until genuinely golden (not just warm) is what keeps the rice from going mushy.
+- **Chicken bouillon.** Knorr chicken bouillon is key to the flavour; regular chicken stock is a poor substitute here.

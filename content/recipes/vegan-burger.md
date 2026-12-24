@@ -53,4 +53,4 @@ On toasted buns with the usual burger toppings. Toast the cut sides in a dry non
 
 ## Notes
 
-- Regular Worcestershire contains anchovy; use a vegan brand.
+- **Worcestershire.** Regular Worcestershire contains anchovy; use a vegan brand.

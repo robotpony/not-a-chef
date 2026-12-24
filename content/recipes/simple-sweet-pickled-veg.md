@@ -40,4 +40,4 @@ For cabbage, carrots, and other veg that don't need cooking, skip the steaming. 
 
 ## Notes
 
-- Keeps in the fridge for up to a few months.
+- **Storage.** Keeps in the fridge for up to a few months.

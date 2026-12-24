@@ -12,7 +12,9 @@ Beans and lentils are a great addition to soups and stews, or as a side dish.
 
 ## Mechanic
 
-The **water-to-legume ratio** and cook time depend on the legume: lentils and split peas use less water and cook fast, while beans need more water and much longer. Soaking is optional. It shortens the cooking time but does little for gassiness.
+The **water-to-legume ratio** and cook time depend on the legume: lentils and split peas use less water and cook fast, while beans need more water and much longer.
+
+Soaking is optional. It shortens the cooking time but does little for gassiness.
 
 ## Ingredients
 

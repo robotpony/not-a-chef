@@ -35,4 +35,4 @@ Pour the mixture into the prepared pan. Refrigerate until completely cool and fi
 
 ## Notes
 
-- To keep them over time, wrap each square in plastic wrap (or pack them in containers) and store in the fridge.
+- **Storage.** To keep them over time, wrap each square in plastic wrap (or pack them in containers) and store in the fridge.

@@ -13,7 +13,9 @@ This is an [[Emulsify|emulsified]] dressing that's commonly used in local Greek 
 
 ## Mechanic
 
-This is a blended emulsion: the egg white and Dijon suspend the olive oil. Drizzle the oil slowly with the blender running so it incorporates rather than pools. The 2 tablespoons of sugar is not a mistake. It's the family version, rounding out the anchovy and lemon without making the dressing noticeably sweet.
+This is a blended emulsion: the egg white and Dijon suspend the olive oil.
+
+Drizzle the oil slowly with the blender running so it incorporates rather than pools. The 2 tablespoons of sugar is not a mistake. It's the family version, rounding out the anchovy and lemon without making the dressing noticeably sweet.
 
 ## Ingredients
 
@@ -39,7 +41,7 @@ Romaine, croutons, shaved Parmesan.
 
 ## Notes
 
-- From Auntie Linda Stout.
-- Keeps refrigerated 3–4 days.
-- The egg white is raw. Use a pasteurized egg if serving anyone pregnant, elderly, very young, or immunocompromised.
-- Not vegetarian: both anchovy paste and Worcestershire sauce contain anchovy.
+- **Source.** From an aunt.
+- **Storage.** Keeps refrigerated 3–4 days.
+- **Raw egg.** The egg white isn't cooked. Use a pasteurized egg if serving anyone pregnant, elderly, very young, or immunocompromised.
+- **Not vegetarian.** Both anchovy paste and Worcestershire sauce contain anchovy.

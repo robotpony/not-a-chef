@@ -16,7 +16,9 @@ A one-pan work-from-home lunch built on a precooked protein base. Twenty minutes
 
 ## Mechanic
 
-The noodles cook in the sauce. Start them in **just enough water to cover** in a wide pan, and add the [[Aromatics|aromatics]] and base halfway through; the starch from the noodles thickens the reducing liquid into a sauce that coats them. Add water a spoonful at a time, not all at once. If it ends up as soup, use less water and more heat next time.
+The noodles cook in the sauce.
+
+Start the noodles in **just enough water to cover** in a wide pan, and add the [[Aromatics|aromatics]] and base halfway through; the starch from the noodles thickens the reducing liquid into a sauce that coats them. Add water a spoonful at a time, not all at once. If it ends up as soup, use less water and more heat next time.
 
 ## Ingredients
 
@@ -51,9 +53,9 @@ In the pan or a bowl, topped with sliced green onion, sesame seeds, and [[Togara
 
 ### Stock only
 
-No beef base on hand? boil and drain the noodles, reserving a splash of water. In the same pan, fry the ginger in a little oil until fragrant, 1 minute, then the pepper, chili flakes, and tomato paste. Add 125 ml beef stock and the cabbage and simmer until the sauce reduces slightly, 3–5 minutes. Toss in the noodles and season as above.
+With no beef base on hand, use beef stock. Boil and drain the noodles, reserving a splash of water. In the same pan, fry the ginger in a little oil until fragrant, 1 minute, then the pepper, chili flakes, and tomato paste. Add 125 ml beef stock and the cabbage and simmer until the sauce reduces slightly, 3–5 minutes. Toss in the noodles and season as above.
 
 ## Notes
 
-- Use [[Dashi|dashi]] in place of some of the stock in the stock-only version.
-- Edamame works in place of or alongside the tofu.
+- **Dashi.** Use [[Dashi|dashi]] in place of some of the stock in the stock-only version.
+- **Edamame.** Works in place of or alongside the tofu.

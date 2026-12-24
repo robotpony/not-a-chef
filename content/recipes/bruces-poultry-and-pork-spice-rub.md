@@ -14,11 +14,13 @@ I use this spice blend a few times a week. It's perfect for grilled chicken or p
 
 ## Mechanic
 
-The flavour comes from the **salt-to-sugar ratio of roughly 1:1.6 by weight** (270 g salt to 460 g combined sugar). Brown sugar adds depth and caramelization; white keeps it clean. MSG rounds out the savoury end without adding any single identifiable flavour. The lemon notes come from the coriander and poultry seasoning; the smoky notes come from the Tellicherry pepper (the brand I buy is smoky).
+The flavour comes from the **salt-to-sugar ratio of roughly 1:1.7 by weight** (270 g salt to 460 g combined sugar).
+
+Brown sugar adds depth and caramelization; white keeps it clean. MSG rounds out the savoury end without adding any single identifiable flavour. The lemon notes come from the coriander and poultry seasoning; the smoky notes come from the Tellicherry pepper (the brand I buy is smoky).
 
 ```formula
 salt    | Salt  | 1
-: sugar | Sugar | 1.6
+: sugar | Sugar | 1.7
 caption: By weight, brown and white sugar together
 bar: yes
 ```
@@ -44,9 +46,9 @@ Rub generously onto chicken or pork before grilling, smoking, or roasting. Works
 
 ## Notes
 
-- Spice weights (pepper, coriander, poultry seasoning) are estimates; volume measurements are fine here since small variations don't shift the flavour much.
-- The salt and sugar weights are precise and worth following by weight for batch consistency.
-- Scales linearly: the core ratio is salt (270 g) : brown sugar (360 g) : white sugar (100 g).
-- Store sealed at room temperature; keeps for several months.
+- **Spice amounts.** Spice weights (pepper, coriander, poultry seasoning) are estimates; volume measurements are fine here since small variations don't shift the flavour much.
+- **Weigh these.** The salt and sugar weights are precise and worth following by weight for batch consistency.
+- **Scaling.** Scales linearly: the core ratio is salt (270 g) : brown sugar (360 g) : white sugar (100 g).
+- **Storage.** Store sealed at room temperature; keeps for several months.
 
 <!-- Private worksheet (to import): https://docs.google.com/spreadsheets/d/1D9Ls2SRHtvSBeVAVhLJZC5CSqrhxuTvu3vb2kW5LvrU/edit?gid=1772331421#gid=1772331421 -->

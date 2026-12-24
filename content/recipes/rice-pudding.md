@@ -15,7 +15,9 @@ Sweet, soft, and comfort in a bowl. Great with fruit or ice cream.
 
 ## Mechanic
 
-Adding the **beaten egg early** lets it temper gradually as the mixture heats, producing a smooth, custardy texture rather than scrambled flecks. Target about 70°C; the egg starts to curdle above about 80°C.
+Adding the **beaten egg early** lets it temper gradually as the mixture heats, producing a smooth, custardy texture rather than scrambled flecks.
+
+Target about 70°C; the egg starts to curdle above about 80°C.
 
 ## Ingredients
 
@@ -41,5 +43,5 @@ As-is, or topped with jam, stewed fruit, or a pinch of cinnamon.
 
 ## Notes
 
-- Works with any leftover cooked rice; slightly firmer rice produces a better texture than very soft.
-- The oat milk + cream substitute works well and adds a faint nuttiness.
+- **Leftover rice.** Works with any leftover cooked rice; slightly firmer rice produces a better texture than very soft.
+- **Oat milk swap.** Oat milk + cream works well and adds a faint nuttiness.

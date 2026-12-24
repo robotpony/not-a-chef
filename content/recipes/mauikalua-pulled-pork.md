@@ -55,5 +55,5 @@ Skip the oven and cook the wrapped shoulder another way: 4–5 hours on high in 
 
 ## Notes
 
-- Sources: [Slappyodaddybbq](https://www.youtube.com/watch?v=GZy6yFzXANs) and [Hawaii's Pickle Lady](https://www.youtube.com/watch?v=7y5KVYXKjE8).
-- For a slow-cooker version finished with cabbage, see [[Kālua pig & cabbage]].
+- **Sources.** [Slappyodaddybbq](https://www.youtube.com/watch?v=GZy6yFzXANs) and [Hawaii's Pickle Lady](https://www.youtube.com/watch?v=7y5KVYXKjE8).
+- **See also.** For a slow-cooker version finished with cabbage, see [[Kālua pig & cabbage]].

@@ -15,13 +15,15 @@ These savoury and jammy eggs are a perfect topping for ramen.
 
 ## Mechanic
 
-The **1:1:½:½:½ marinade ratio** (water : sake : soy : mirin : sugar) produces a mildly sweet, balanced [[Brine|brine]]. The eggs are shocked in ice water and go into a cool marinade, so they don't cook further: the 7-minute boil sets the jammy yolk.
+The **1:1:½:½:½ marinade ratio** (water : sake : soy : mirin : sugar) produces a mildly sweet, balanced [[Brine|brine]].
+
+The eggs are shocked in ice water and go into a cool marinade, so they don't cook further: the 7-minute boil sets the jammy yolk.
 
 ```formula
 water     | Water | 1
-: vinegar | Sake  | 1
+: wine    | Sake  | 1
 : soy     | Soy   | ½
-: vinegar | Mirin | ½
+: wine    | Mirin | ½
 : sugar   | Sugar | ½
 ```
 
@@ -50,5 +52,5 @@ Halved over ramen, rice bowls, or sliced in salads.
 
 ## Notes
 
-- Eggs keep in marinade refrigerated for up to 5 days; flavour intensifies over time.
-- Save the marinade after use; it works 2–3 times before losing potency. Bring it to a boil and cool it before each reuse, since it has held peeled eggs for days.
+- **Storage.** Eggs keep in marinade refrigerated for up to 5 days; flavour intensifies over time.
+- **Reusing the marinade.** Save the marinade after use; it works 2–3 times before losing potency. Bring it to a boil and cool it before each reuse, since it has held peeled eggs for days.

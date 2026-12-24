@@ -36,5 +36,5 @@ Add the remaining lime juice. Taste and adjust. Depending on the size of your li
 
 ## Notes
 
-- I don't think Gina's roasts their peppers, but it adds some depth.
-- Keeps 5–7 days in the fridge. The raw onion, garlic, and cilantro are what limit it.
+- **Roasting peppers.** I don't think Gina's roasts their peppers, but it adds some depth.
+- **Storage.** Keeps 5–7 days in the fridge. The raw onion, garlic, and cilantro are what limit it.

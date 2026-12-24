@@ -68,4 +68,4 @@ Salad or fresh-cut fries.
 
 ## Notes
 
-- The mayo has a raw yolk. A pasteurized yolk is safest, since the batch is made ahead; with an ordinary yolk, use it the same day.
+- **Raw yolk.** There's one in the mayo. A pasteurized yolk is safest, since the batch is made ahead; with an ordinary yolk, use it the same day.

@@ -13,7 +13,9 @@ These are delicious little pickles, perfect for fresh roast beef sandwiches.
 
 ## Mechanic
 
-A fast fridge pickle built for **max contrast** over sweetness. No sugar, no turmeric, no brightening agents: just sharp acid and mustard seed. The ratio is roughly 1.2:1 water to vinegar, which is milder than a straight vinegar pickle.
+A fast fridge pickle built for **max contrast** over sweetness.
+
+No sugar, no turmeric, no brightening agents: just sharp acid and mustard seed. The ratio is roughly 1.2:1 water to vinegar, which is milder than a straight vinegar pickle.
 
 ```formula
 water     | Water   | 1.2
@@ -46,5 +48,5 @@ On burgers, sandwiches, or alongside charcuterie. Keeps refrigerated for 2–3 w
 
 ## Notes
 
-- 10g salt is the working amount; 15g for a sharper, brinier result.
-- No sweetener is intentional; adding even a small amount shifts the profile significantly.
+- **Salt.** 10g salt is the working amount; 15g for a sharper, brinier result.
+- **No sweetener.** Intentional; adding even a small amount shifts the profile significantly.

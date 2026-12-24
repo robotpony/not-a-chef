@@ -14,7 +14,9 @@ This technique is surprisingly effective for the effort, producing soft, savoury
 
 ## Mechanic
 
-Baking soda raises the pH of the meat surface, which inhibits protein cross-linking and keeps the exterior tender and silky even at high wok heat. **Massage for 3 full minutes** before resting: contact time matters. Cornstarch forms a light coating that seals in moisture.
+Baking soda raises the pH of the meat surface, which inhibits protein cross-linking and keeps the exterior tender and silky even at high wok heat.
+
+**Massage for 3 full minutes** before resting: contact time matters. Cornstarch forms a light coating that seals in moisture.
 
 ## Ingredients
 
@@ -46,7 +48,7 @@ In any stir-fry or wok dish.
 
 ## Notes
 
-- Applies equally to chicken or beef; the method is identical.
-- Baking soda is the critical ingredient; cornstarch and flavourings are supporting.
-- [[Velveting|Velveted]] pork keeps well refrigerated for a day before cooking.
-- [[Stir fry two ways]] and [[Thai-inspired noodle soup]] use a quicker version: the baking soda and cornstarch go straight into the marinade, with no rinse.
+- **Other meats.** Applies equally to chicken or beef; the method is identical.
+- **Key ingredient.** Baking soda is the critical ingredient; cornstarch and flavourings are supporting.
+- **Make ahead.** [[Velveting|Velveted]] pork keeps well refrigerated for a day before cooking.
+- **Quicker version.** [[Stir fry two ways]] and [[Thai-inspired noodle soup]] use a quicker version: the baking soda and cornstarch go straight into the marinade, with no rinse.

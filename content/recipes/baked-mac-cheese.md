@@ -13,7 +13,9 @@ This is a classic baked mac and cheese. You can sub in pretty much any combo of 
 
 ## Mechanic
 
-A **mornay** is a béchamel (roux plus milk) with cheese melted into it. A roux is flour and fat, 1:1. The sauce breaks and turns gritty if it overheats, so the cheese goes in off the heat and the bake stops at bubbling.
+A **mornay** is a béchamel (roux plus milk) with cheese melted into it.
+
+A roux is flour and fat, 1:1. The sauce breaks and turns gritty if it overheats, so the cheese goes in off the heat and the bake stops at bubbling.
 
 ```formula
 butter flour | Roux   | 1:1

@@ -24,7 +24,9 @@ This is a nice winter drink that can be served warm or cold. I don't love eggnog
 
 ## Mechanic
 
-The concentrate is brewed hot and strong, then poured straight over ice. The ice chills it in seconds and melts down to the right strength, so there's no waiting for a pot to cool and no stewed taste from tea sitting warm. It stays plain (no sugar, no milk), so one jug covers both this drink and a cup of chai made to order.
+The concentrate is brewed hot and strong, then poured straight over ice.
+
+The ice chills the concentrate in seconds and melts down to the right strength, so there's no waiting for a pot to cool and no stewed taste from tea sitting warm. It stays plain (no sugar, no milk), so one jug covers both this drink and a cup of chai made to order.
 
 ## Ingredients
 
@@ -60,6 +62,6 @@ The concentrate is the batch method for [[Chai]]. For a hot cup, use it in place
 
 ## Notes
 
-- A shot here is 30 ml (1 oz): 1 shot rum, ½ shot syrup, 3 shots concentrate.
-- I make these skinny, without the simple syrup.
-- The concentrate keeps in the fridge for a week.
+- **Shot size.** 30 ml (1 oz): 1 shot rum, ½ shot syrup, 3 shots concentrate.
+- **Skinny version.** I make these skinny, without the simple syrup.
+- **Storage.** The concentrate keeps in the fridge for a week.

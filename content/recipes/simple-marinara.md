@@ -16,7 +16,9 @@ A perfect sauce for flatbreads, pizza, and as a quick pasta sauce.
 
 ## Mechanic
 
-A short, hot cook: the tomato paste goes in first and caramelizes briefly in the fat, the wine lifts it off the pan, and the tin of tomatoes finishes it in 15 minutes. Cooking it in meat drippings instead of oil (see Variations) makes it much more savoury.
+A short, hot cook: caramelized tomato paste, a splash of wine, and a tin of tomatoes, done in 15 minutes.
+
+The tomato paste goes in first and caramelizes briefly in the fat, the wine lifts it off the pan, and the tin of tomatoes finishes it. Cooking the sauce in meat drippings instead of oil (see Variations) makes it much more savoury.
 
 ## Ingredients
 
@@ -47,4 +49,4 @@ Use 1–2 tbsp of meat drippings in place of the olive oil: saved drippings from
 
 ## Notes
 
-- A clove of garlic added with the tomato paste is a natural extension.
+- **Garlic.** A clove added with the tomato paste is a natural extension.

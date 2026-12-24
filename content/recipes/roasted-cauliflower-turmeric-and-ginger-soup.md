@@ -20,7 +20,9 @@ A fall and winter soup, and a good use for the head of cauliflower you meant to 
 
 ## Mechanic
 
-Roast the cauliflower hard, then hold back a cup of the best florets for the top. The roasted edges give the soup its depth, and the spices toast on the pan instead of tasting raw in the pot. Salt pork renders the fat the onion cooks in, and its crisp bits go on top. Ginger goes in after the onion softens and cooks only a minute, so it stays bright rather than turning bitter; weigh it, **15–30 g**, because grated ginger packs unevenly in a spoon.
+Roast the cauliflower hard, then hold back a cup of the best florets for the top.
+
+The roasted edges give the soup its depth, and the spices toast on the pan instead of tasting raw in the pot. Salt pork renders the fat the onion cooks in, and its crisp bits go on top. Ginger goes in after the onion softens and cooks only a minute, so it stays bright rather than turning bitter; weigh it, **15–30 g**, because grated ginger packs unevenly in a spoon.
 
 ## Ingredients
 
@@ -60,7 +62,7 @@ Topped with the reserved florets, the crisp salt pork, the cilantro, and a drizz
 
 ## Notes
 
-- Vegetarian: skip the salt pork, cook the onion and 500 ml (2 cups) sliced mushrooms with salt in 15 ml (1 tbsp) olive oil, and expect to add more salt at the end.
-- Stock: vegetable, mushroom, and chicken all work.
-- Too thick after blending: loosen with stock, a splash at a time.
-- Keeps refrigerated 4 days. Freezes well before the coconut milk goes in; stir it in after reheating.
+- **Vegetarian.** Skip the salt pork, cook the onion and 500 ml (2 cups) sliced mushrooms with salt in 15 ml (1 tbsp) olive oil, and expect to add more salt at the end.
+- **Stock.** Vegetable, mushroom, and chicken all work.
+- **Too thick after blending.** Loosen with stock, a splash at a time.
+- **Storage.** Keeps refrigerated 4 days. Freezes well before the coconut milk goes in; stir it in after reheating.

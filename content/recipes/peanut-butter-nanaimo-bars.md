@@ -49,4 +49,4 @@ Let sit out of the freezer for 5 minutes. Lift out of the pan by the foil flaps 
 
 ## Notes
 
-- Finished bars keep frozen for up to a month, wrapped in the pan in plastic wrap and then foil.
+- **Freezing.** Finished bars keep frozen for up to a month, wrapped in the pan in plastic wrap and then foil.

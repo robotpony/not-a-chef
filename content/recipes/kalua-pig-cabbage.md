@@ -39,6 +39,6 @@ Ladle the pork, cabbage, and some juices over white rice.
 
 ## Notes
 
-- Liquid smoke (a few drops rubbed into the pork with the salt) gets you closer to the traditional imu smoke flavour.
-- The drippings are key. Don't drain them before adding the cabbage.
-- For an oven or pressure-cooker version with a sauce, see [[Maui/Kalua pulled pork]].
+- **Smoke flavour.** Liquid smoke (a few drops rubbed into the pork with the salt) gets you closer to the traditional imu smoke flavour.
+- **Keep the drippings.** The drippings are key. Don't drain them before adding the cabbage.
+- **See also.** For an oven or pressure-cooker version with a sauce, see [[Maui/Kalua pulled pork]].

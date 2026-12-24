@@ -43,5 +43,5 @@ Serve over rice, sprinkled with cashews and cilantro.
 
 ## Notes
 
-- Original recipe notes 3 tablespoons of curry paste plus a whole jalapeño runs hot; halve the jalapeño or omit it for a milder version.
-- A can of chickpeas stirred in adds protein and heft if serving as a main.
+- **Heat level.** Original recipe notes 3 tablespoons of curry paste plus a whole jalapeño runs hot; halve the jalapeño or omit it for a milder version.
+- **Chickpeas.** A can of chickpeas stirred in adds protein and heft if serving as a main.

@@ -33,5 +33,5 @@ Season with salt and pepper. Balance with balsamic (or more wine) if it needs ac
 
 ## Notes
 
-- Freezes well; I often make a double to quadruple batch.
-- Works in any pasta dish that needs a meat sauce, on pizza, or wherever.
+- **Freezing.** Freezes well; I often make a double to quadruple batch.
+- **Uses.** Works in any pasta dish that needs a meat sauce, on pizza, or wherever.

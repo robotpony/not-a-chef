@@ -15,7 +15,9 @@ A great bowl of soup, and our replacement for classic canned mushroom soup.
 
 ## Mechanic
 
-Two methods for different results. **Velouté**: a roux-thickened cream soup, rich and smooth. **Potage**: a blended potato-thickened version finished with cashew cream, dairy-free and lighter but equally silky. The mushroom base is the same for both.
+Two methods for different results, from the same mushroom base.
+
+**Velouté**: a roux-thickened cream soup, rich and smooth. **Potage**: a blended potato-thickened version finished with cashew cream, dairy-free and lighter but equally silky.
 
 ## Mushroom base
 
@@ -58,5 +60,5 @@ Topped with a drizzle of cream or cashew cream, sautéed mushrooms, fresh thyme,
 
 ## Notes
 
-- Dried porcini (soaked in hot water, liquid strained and added to the broth) deepens the mushroom flavour significantly.
-- The velouté version reheats better; potage can thin out slightly on reheating.
+- **Deeper flavour.** Dried porcini (soaked in hot water, liquid strained and added to the broth) deepens the mushroom flavour significantly.
+- **Reheating.** The velouté version reheats better; potage can thin out slightly on reheating.

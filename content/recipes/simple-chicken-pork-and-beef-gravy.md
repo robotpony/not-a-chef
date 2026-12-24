@@ -11,7 +11,9 @@ Gravy is a simple sauce of meat drippings thickened with a [[Roux|roux]].
 
 ## Mechanic
 
-A roux is equal parts fat and flour by weight. Use about **1:5 roux to liquid** (for example, 50 g roux to 250 ml liquid). A darker roux tastes nuttier but thickens slightly less.
+A roux is equal parts fat and flour by weight.
+
+Use about **1:5 roux to liquid** (for example, 50 g roux to 250 ml liquid). A darker roux tastes nuttier but thickens slightly less.
 
 ```formula
 butter flour | Roux   | 1
@@ -37,8 +39,8 @@ Scale up at the same ratio for a bigger batch.
 
 ## Notes
 
-- Taste the pan drippings before salting. Some dry [[Brine|brines]] make the drippings salty, and you don't want to over-season early.
-- Any stock works. I usually make chicken stock with extra bones from our weekly dinners; see the [[Chicken or turkey stock|poultry stock]] and [[Beef stock|beef stock]] recipes. Boxed or frozen stock also works, as do bouillon cubes and jars (check the salt on those).
-- Any starch or gluten-free flour substitute can replace the flour, though some hold up less well in leftovers.
-- Balance a flat stock with some [[MSG]] and salt. White pepper adds depth, and a very small amount of acid can brighten it.
-- Gravy keeps 3–4 days in the fridge and freezes well, in casseroles or on its own.
+- **Salty drippings.** Taste the pan drippings before salting. Some dry [[Brine|brines]] make the drippings salty, and you don't want to over-season early.
+- **Stock options.** Any stock works. I usually make chicken stock with extra bones from our weekly dinners; see the [[Chicken or turkey stock|poultry stock]] and [[Beef stock|beef stock]] recipes. Boxed or frozen stock also works, as do bouillon cubes and jars (check the salt on those).
+- **Flour swaps.** Any starch or gluten-free flour substitute can replace the flour, though some hold up less well in leftovers.
+- **Flat flavour.** Balance a flat stock with some [[MSG]] and salt. White pepper adds depth, and a very small amount of acid can brighten it.
+- **Storage.** Gravy keeps 3–4 days in the fridge and freezes well, in casseroles or on its own.

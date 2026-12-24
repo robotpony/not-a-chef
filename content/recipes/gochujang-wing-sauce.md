@@ -14,7 +14,9 @@ Sweet, savoury, and warm. Perfect for wings.
 
 ## Mechanic
 
-This is the standard KFC (Korean Fried Chicken) red sauce ratio. The gochujang provides the base heat and fermented depth; sesame oil and sugar round it out. Everything combines cold: no cooking required, though it can be warmed.
+This is the standard K.F.C. (Korean fried chicken) red sauce ratio.
+
+The gochujang provides the base heat and fermented depth; sesame oil and sugar round it out. Everything combines cold: no cooking required, though it can be warmed.
 
 ## Ingredients
 
@@ -38,6 +40,6 @@ On baked or fried wings. Also good on chicken thighs or as a dipping sauce.
 
 ## Notes
 
-- This is the go-to wing sauce; tested repeatedly. Straightforward and reliable.
-- Maple syrup makes a noticeably different (rounder, less sharp) sauce than brown sugar.
-- For a cooked, glossier glaze with ketchup and five-spice, see [[Sweet gochujang sauce]].
+- **Go-to sauce.** This is the go-to wing sauce; tested repeatedly. Straightforward and reliable.
+- **Maple syrup.** Maple syrup makes a noticeably different (rounder, less sharp) sauce than brown sugar.
+- **See also.** For a cooked, glossier glaze with ketchup and five-spice, see [[Sweet gochujang sauce]].

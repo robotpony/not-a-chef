@@ -29,4 +29,4 @@ Blend the vegetables and cilantro to the texture you like, adding the oil, salt,
 
 ## Notes
 
-- Keeps 5–7 days in the fridge. The raw onion, garlic, and cilantro are what limit it.
+- **Storage.** Keeps 5–7 days in the fridge. The raw onion, garlic, and cilantro are what limit it.

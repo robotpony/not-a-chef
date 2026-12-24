@@ -37,4 +37,4 @@ Let the cookies cool on the pan, then move them to a rack to cool completely.
 
 ## Notes
 
-- Store in an airtight container in the fridge. Serve straight from the fridge, or pull some out a few hours ahead.
+- **Storage.** Store in an airtight container in the fridge. Serve straight from the fridge, or pull some out a few hours ahead.

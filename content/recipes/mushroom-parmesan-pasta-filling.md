@@ -35,4 +35,4 @@ Remove from the heat and let cool partway. Stir in the Parmesan thoroughly. Cool
 
 ## Notes
 
-- Roll the cooled filling into a log and freeze it. You can then slice it into 5–10 g pieces, depending on the size of pasta you plan to fill.
+- **Freezing.** Roll the cooled filling into a log and freeze it. You can then slice it into 5–10 g pieces, depending on the size of pasta you plan to fill.

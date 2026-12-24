@@ -14,7 +14,9 @@ Scale the ingredients by weight (using the percentages below) if you need more o
 
 ## Mechanic
 
-**Sodium carbonate** (baked baking soda) makes the dough alkaline, which is what gives ramen noodles their characteristic chew, yellow tint, and springiness, as opposed to a soft Italian-style pasta. At **about 36% [[Hydration|hydration]]** this is a stiff, shaggy dough that only comes together with rest and lamination, not extra water.
+**Sodium carbonate** (baked baking soda) makes the dough alkaline, which gives ramen noodles their chew, yellow tint, and springiness.
+
+That's what sets them apart from a soft Italian-style pasta. At **about 36% [[Hydration|hydration]]** this is a stiff, shaggy dough that only comes together with rest and lamination, not extra water.
 
 ```formula
 flour   | Flour | 100
@@ -47,6 +49,6 @@ Toss the noodles in flour (or starch) and store in sealed deli containers or sim
 
 ## Notes
 
-- Sodium carbonate can cause burns, so keep it out of your eyes and wash up after working with it.
-- These noodles cook quickly, even from frozen: no more than a few minutes.
-- To try next: replace some of the water with egg white.
+- **Handling safely.** Sodium carbonate can cause burns, so keep it out of your eyes and wash up after working with it.
+- **Cooking time.** These noodles cook quickly, even from frozen: no more than a few minutes.
+- **To try next.** Replace some of the water with egg white.

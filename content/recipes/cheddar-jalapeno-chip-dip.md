@@ -19,7 +19,9 @@ A copycat of [Heluva Good! jalapeño cheddar dip](https://heluvagood.com/product
 
 ## Mechanic
 
-The dip is **4 : 1 sour cream to Cheez Whiz** by weight. The original is mostly seasoned sour cream, with cheddar under 2% on the label, so more Whiz only turns it orange. The cheesy taste comes from salt, MSG, and nutritional yeast (the label's yeast extract), and the turmeric and paprika are only for a pale colour. The store-bought version stays thick with starch and gelatin; here, full-fat sour cream and an overnight rest do the work. Anything wet thins it, so drain the jalapeños well and stir gently. The dried peppers and parsley soak up a little moisture as they sit.
+The dip is **4 : 1 sour cream to Cheez Whiz** by weight.
+
+The original is mostly seasoned sour cream, with cheddar under 2% on the label, so more Whiz only turns it orange. The cheesy taste comes from salt, MSG, and nutritional yeast (the label's yeast extract), and the turmeric and paprika are only for a pale colour. The store-bought version stays thick with starch and gelatin; here, full-fat sour cream and an overnight rest do the work. Anything wet thins it, so drain the jalapeños well and stir gently. The dried peppers and parsley soak up a little moisture as they sit.
 
 ## Ingredients
 
@@ -54,6 +56,6 @@ Cold, with ridged potato chips.
 
 ## Notes
 
-- If it's still too loose, replace 50 g of the sour cream with cream cheese, beaten into the Whiz first.
-- For more heat, add a spoon of the jalapeño brine or a pinch of cayenne; the brine thins it, so go slowly.
-- Finely minced fresh red pepper, patted dry, can stand in for the dried flakes.
+- **Too loose.** If it's still too loose, replace 50 g of the sour cream with cream cheese, beaten into the Whiz first.
+- **More heat.** Add a spoon of the jalapeño brine or a pinch of cayenne; the brine thins it, so go slowly.
+- **Fresh pepper.** Finely minced fresh red pepper, patted dry, can stand in for the dried flakes.

@@ -17,7 +17,9 @@ Also note that the only difference between red and green curry with this method 
 
 ## Mechanic
 
-**Cracking the coconut cream** (cooking the thick top of the tin until its fat separates) gives you oil to fry the curry paste in, which is what makes the curry taste like a restaurant's rather than a soup. The paste provides almost all the seasoning; the rest is sugar, salt, and lime to balance it.
+**Cracking the coconut cream** gives you oil to fry the curry paste in, which makes the curry taste like a restaurant's rather than a soup.
+
+To crack it, cook the thick top of the tin until its fat separates. The paste provides almost all the seasoning; the rest is sugar, salt, and lime to balance it.
 
 ## Ingredients
 
@@ -101,4 +103,4 @@ Even miso on its own is a good savoury base.
 
 ## Notes
 
-Thai curries build their base by sweating down the curry paste rather than a mirepoix. The two do a similar job, so the mirepoix here is optional.
+**No mirepoix needed.** Thai curries build their base by sweating down the curry paste rather than a mirepoix. The two do a similar job, so the mirepoix here is optional.

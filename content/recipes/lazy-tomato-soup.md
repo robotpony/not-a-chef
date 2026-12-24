@@ -15,7 +15,9 @@ A warm bowl of soup on a fall day is a wondrous thing. This is a classic fridge 
 
 ## Mechanic
 
-This is a one-pot pasta: the pasta cooks directly in the soup, with starch as the only thickener. Reduce the cooking liquid down to just what the soup needs. The released starch turns it smooth and velvety without any flour or cream.
+This is a one-pot pasta: the pasta cooks directly in the soup, with starch as the only thickener.
+
+Reduce the cooking liquid down to just what the soup needs. The released starch turns it smooth and velvety without any flour or cream.
 
 ## Ingredients
 
@@ -62,7 +64,7 @@ Fresh bread, for mopping. And I won't complain if you add fresh garlic and olive
 
 ## Notes
 
-- Flexible by design: swap the hardy veg for whatever's about to turn.
-- Grating the [[Aromatics|aromatics]] reduces the time to cook and lets them melt into the soup.
-- This started out as a pasta dish that evolved into a hearty soup, that really deserves some navy beans.
-- A vegetarian version of this can use vegan fritters (to replace the meatballs), and tempeh. The principle is the same, building fond, softening veg, and using a bright wine for balance.
+- **Flexible veg.** Swap the hardy veg for whatever's about to turn.
+- **Grated aromatics.** Grating the [[Aromatics|aromatics]] reduces the time to cook and lets them melt into the soup.
+- **Origin.** This started out as a pasta dish that evolved into a hearty soup, that really deserves some navy beans.
+- **Vegetarian version.** Use vegan fritters (to replace the meatballs), and tempeh. The principle is the same, building fond, softening veg, and using a bright wine for balance.

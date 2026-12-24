@@ -15,7 +15,9 @@ The nuts add a nice crunch to this savoury salmon main.
 
 ## Mechanic
 
-The mayo-mustard glue does two things: it binds the crust to the fish and keeps the surface moist during baking. **Toast the nuts first**: this is what makes the crust taste like a crust rather than raw nut meal.
+The mayo-mustard glue does two things: it binds the crust to the fish and keeps the surface moist during baking.
+
+**Toast the nuts first**: this is what makes the crust taste like a crust rather than raw nut meal.
 
 ## Ingredients
 

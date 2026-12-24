@@ -15,7 +15,9 @@ I love chicken sandwiches. The ground chicken patties bread nicely, but are also
 
 ## Mechanic
 
-**Two separate formulas.** The brine is for whole breast fillets pounded thin: the vinegar tenderizes and the salt firms the texture. The ground chicken follows a percentage formula per kilogram, which scales cleanly for larger batches. **Added water and a little baking soda** raise the pH, so the meat holds more moisture and turns springy and substantial, like Vietnamese or Chinese beef balls.
+**Two separate formulas**: a brine for whole breast fillets pounded thin, and a percentage formula per kilogram for ground chicken.
+
+In the brine, the vinegar tenderizes and the salt firms the texture. The ground chicken formula scales cleanly for larger batches. **Added water and a little baking soda** raise the pH, so the meat holds more moisture and turns springy and substantial, like Vietnamese or Chinese beef balls.
 
 ## Brined breast fillets
 
@@ -58,5 +60,5 @@ In toasted brioche buns with burger sauce and pickles (toast the cut sides in a 
 
 ## Notes
 
-- The brine makes a noticeable difference in juiciness. Don't skip it.
-- Grated shallot adds moisture and flavour to ground patties; grated onion works in a pinch.
+- **Brine it.** This makes a noticeable difference in juiciness. Don't skip it.
+- **Shallot or onion.** Grated shallot adds moisture and flavour to ground patties; grated onion works in a pinch.

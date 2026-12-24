@@ -17,7 +17,9 @@ draft: false
 The fried onion burger is a classic diner burger; sweet, savoury, and simple.
 ## Mechanic
 
-The onion is smashed into the patty, not cooked beside it. A ball of beef goes on a hot griddle under a pile of paper-thin onion, and a heavy press drives the onion into the meat. The beef browns underneath while the onion steams in its juices on top; after the flip, the onion fries in the beef fat until it's sweet and browned at the edges. Use **about 2 parts beef to 1 part onion by weight**: less onion and it's a smash burger with a garnish, more and the patty won't hold together. The onion has to be sliced paper thin, or it won't cook through before the beef is done.
+The onion is smashed into the patty, not cooked beside it.
+
+A ball of beef goes on a hot griddle under a pile of paper-thin onion, and a heavy press drives the onion into the meat. The beef browns underneath while the onion steams in its juices on top; after the flip, the onion fries in the beef fat until it's sweet and browned at the edges. Use **about 2 parts beef to 1 part onion by weight**: less onion and it's a smash burger with a garnish, more and the patty won't hold together. The onion has to be sliced paper thin, or it won't cook through before the beef is done.
 
 ```formula
 patty   | Beef  | 2
@@ -63,7 +65,7 @@ Two 75 g patties, one onion pile each, cheese on one, stacked on one bun. More c
 
 ## Notes
 
-- Salting the sliced onion and squeezing it in a towel takes out water, so it browns faster and doesn't steam the crust off the beef.
-- A burger press, a heavy pot, or a second spatula stacked on the first all work. Thin spatulas bend.
-- Don't oil the griddle. The beef renders enough fat for the onion.
-- [Fried onion burger](https://en.wikipedia.org/wiki/Fried_onion_burger) on Wikipedia
+- **Drier onion.** Salting the sliced onion and squeezing it in a towel takes out water, so it browns faster and doesn't steam the crust off the beef.
+- **Pressing tools.** A burger press, a heavy pot, or a second spatula stacked on the first all work. Thin spatulas bend.
+- **No oil.** Don't oil the griddle. The beef renders enough fat for the onion.
+- **See also.** [Fried onion burger](https://en.wikipedia.org/wiki/Fried_onion_burger) on Wikipedia

@@ -43,6 +43,6 @@ Transfer to a serving bowl and add the garnishes. Serve warm or at room temperat
 
 ## Notes
 
-- Canned corn works, but it's too wet to brown well. Drain it and let it dry out in the fridge overnight first.
-- Swap parsley for the cilantro for anyone who can't stand cilantro.
-- Go light on the dressing. This isn't meant to be coated thickly with mayo like potato salad; the mayo and sour cream melt on the hot corn into a thin dressing.
+- **Canned corn.** Works, but it's too wet to brown well. Drain it and let it dry out in the fridge overnight first.
+- **Cilantro swap.** Swap parsley for the cilantro for anyone who can't stand cilantro.
+- **Light dressing.** This isn't meant to be coated thickly with mayo like potato salad; the mayo and sour cream melt on the hot corn into a thin dressing.

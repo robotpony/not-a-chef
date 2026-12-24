@@ -15,7 +15,9 @@ This is one of my favourite stews. It's slightly sweet and savoury, and complete
 
 ## Mechanic
 
-The **paprika load here is 4 tablespoons per kg of meat**, not the 1 tablespoon most North American recipes use. That's what makes this taste like goulash and not like beef stew with a little paprika. Caraway is more traditional than cumin; either works but they produce different results. Bacon fat is optional; fatty pork shoulder brings enough of its own.
+The **paprika load here is 4 tablespoons per kg of meat**, not the 1 tablespoon most North American recipes use.
+
+The heavy paprika is what makes this taste like goulash and not like beef stew with a little paprika. Caraway is more traditional than cumin; either works but they produce different results. Bacon fat is optional; fatty pork shoulder brings enough of its own.
 
 ## Ingredients
 
@@ -73,5 +75,5 @@ A pantry version with less paprika and a sherry and vinegar finish, simmered low
 
 ## Notes
 
-- Pork shoulder is more forgiving than chuck; equally good result.
-- Oven-roasting the meat skips the flour and the batch browning, and the drippings carry the browned flavour into the pot. Don't leave them on the pan.
+- **Shoulder or chuck.** Pork shoulder is more forgiving than chuck; equally good result.
+- **Oven-roasting.** This skips the flour and the batch browning, and the drippings carry the browned flavour into the pot. Don't leave them on the pan.

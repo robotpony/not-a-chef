@@ -13,7 +13,9 @@ I grew up on oatmeal, and love it prepared pretty much any way, but baked is bes
 
 ## Mechanic
 
-**2 cups oats to 1½ cups milk to 2 eggs** is the ratio that gives you a result creamy in the middle and firm enough to slice. Less milk makes it denser; more makes it spoonable. The butter matters: without some fat, the texture turns rubbery. Fruit goes on top rather than stirred in so it steams and softens while the oat base sets underneath.
+**2 cups oats to 1½ cups milk to 2 eggs** is the ratio that gives you a result creamy in the middle and firm enough to slice.
+
+Less milk makes it denser; more makes it spoonable. The butter matters: without some fat, the texture turns rubbery. Fruit goes on top rather than stirred in so it steams and softens while the oat base sets underneath.
 
 ```formula
 oats  | Oats | 2 cups
@@ -64,7 +66,7 @@ Skip the topping fruit. Press 1 sliced banana across the top before baking. Afte
 
 ## Notes
 
-- Mix and bake immediately. Oats absorb liquid fast; batter left to sit produces a dry, uneven result.
-- For gluten-free, use oats labelled gluten-free. Regular oats are often processed alongside wheat.
-- Keeps refrigerated 5 days. 
-- Frozen fruit works straight from the bag. Add 3–5 minutes to the bake time.
+- **Bake immediately.** Oats absorb liquid fast; batter left to sit produces a dry, uneven result.
+- **Gluten-free.** Use oats labelled gluten-free. Regular oats are often processed alongside wheat.
+- **Storage.** Keeps refrigerated 5 days. 
+- **Frozen fruit.** Works straight from the bag. Add 3–5 minutes to the bake time.

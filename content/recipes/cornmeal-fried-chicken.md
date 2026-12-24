@@ -16,7 +16,9 @@ draft: false
 This is a crunchier version of a classic fried chicken, with a version for making patties that work especially well in sandwiches.
 ## Mechanic
 
-**Equal parts cornmeal and flour** by volume. The flour sticks to the wet buttermilk and holds the coating on; the cornmeal stays in coarse grains that fry into a dark, gritty crunch.
+**Equal parts cornmeal and flour** by volume.
+
+The flour sticks to the wet buttermilk and holds the coating on; the cornmeal stays in coarse grains that fry into a dark, gritty crunch.
 
 ```formula
 cornmeal | Cornmeal | 1
@@ -89,6 +91,6 @@ Hot, at room temperature, or cold from the fridge the next day.
 
 ## Notes
 
-- A rack for holding cooked patties keeps the bottom crust crisp; paper towels steam it soft.
-- The shortening keeps the oil temperature steadier and gives a drier crust than liquid oil. Strain and reuse it (lasts 1-2 months in the fridge if strained/sealed, or 5 days unsealed and minimally strained)
-- Adapted from a classic buttermilk and shortening pan-fry.
+- **Crisp bottom.** A rack for holding cooked patties keeps the bottom crust crisp; paper towels steam it soft.
+- **Shortening.** Keeps the oil temperature steadier and gives a drier crust than liquid oil. Strain and reuse it (lasts 1-2 months in the fridge if strained/sealed, or 5 days unsealed and minimally strained)
+- **Source.** Adapted from a classic buttermilk and shortening pan-fry.

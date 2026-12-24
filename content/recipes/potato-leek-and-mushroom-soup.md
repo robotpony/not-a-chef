@@ -11,7 +11,9 @@ For the 2021 Christmas season, we made a variety of soups. This one was one of t
 
 ## Mechanic
 
-This soup is an [[Emulsify|emulsion]] of potato starch and slowly stewed leeks. The easiest way to get it smooth at home is to blend with an immersion blender, then run the soup through a fine-mesh strainer (or a chinois).
+This soup is an [[Emulsify|emulsion]] of potato starch and slowly stewed leeks.
+
+The easiest way to get it smooth at home is to blend with an immersion blender, then run the soup through a fine-mesh strainer (or a chinois).
 
 ## Soup
 

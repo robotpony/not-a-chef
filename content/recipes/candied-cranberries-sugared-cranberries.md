@@ -36,5 +36,5 @@ Spread them on a baking sheet and let them dry completely, a couple of hours or 
 
 ## Notes
 
-- Best served the same day. To store, leave them uncovered at room temperature, or in an airtight container if it's humid.
-- If they look wet when you go to serve them after storing, give them a quick roll in sugar.
+- **Storage.** Best served the same day. To store, leave them uncovered at room temperature, or in an airtight container if it's humid.
+- **Sugar refresh.** If they look wet when you go to serve them after storing, give them a quick roll in sugar.

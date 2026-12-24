@@ -37,4 +37,4 @@ Cool on a rack. Toss in a bowl of icing sugar if eating right away; otherwise, w
 
 ## Notes
 
-- Best eaten fresh or within a few days. Store airtight and reheat in the oven.
+- **Storage.** Best eaten fresh or within a few days. Store airtight and reheat in the oven.

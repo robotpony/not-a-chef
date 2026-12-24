@@ -12,7 +12,9 @@ This is an improved dough tuned to work easily with a 6 L stand mixer. It's high
 
 ## Mechanic
 
-This is a **high-hydration dough** (~67%), which trades easy handling for better ferment and lift. The **diastatic malt powder** supplies enzymes that break starches down into sugars, giving the yeast more to work with and helping the crust brown. If you can't find it (specialty baking stores and online sell it), replace it with the same weight of flour and give the dough a bit more ferment time.
+This is a **high-hydration dough** (~67%), which trades easy handling for better ferment and lift.
+
+The **diastatic malt powder** supplies enzymes that break starches down into sugars, giving the yeast more to work with and helping the crust brown. If you can't find it (specialty baking stores and online sell it), replace it with the same weight of flour and give the dough a bit more ferment time.
 
 ```formula
 flour   | Flour | 100
@@ -55,5 +57,5 @@ Bake one of two ways. Grandma-style pizza is easiest in a home oven: 175°C (350
 
 ## Notes
 
-- For more flavour, start with a [[Poolish|poolish]]: mix 200 g of the flour, 200 g of the water, and a pinch of the yeast, and leave it covered at room temperature overnight, until it just starts to sink. Then mix the dough with everything that's left.
-- See also [[The Aldersons’ epic 12 days of pizza]], our family's 12-pizza Christmas marathon.
+- **Poolish for flavour.** For more flavour, start with a [[Poolish|poolish]]: mix 200 g of the flour, 200 g of the water, and a pinch of the yeast, and leave it covered at room temperature overnight, until it just starts to sink. Then mix the dough with everything that's left.
+- **See also.** [[The Aldersons’ epic 12 days of pizza]], our family's 12-pizza Christmas marathon.

@@ -38,8 +38,8 @@ Lift out the solids and strain. Taste a little in a small bowl with a pinch of s
 
 ## Notes
 
-- The reduced stock should set solid and gelatinous as it cools. I don't bother skimming off the fat, as I use it to start soups with a bit of extra flavour.
-- To speed up cooling, set a smaller pot filled with ice and water in the stock, or use a cooling paddle.
+- **Gelatin and fat.** The reduced stock should set solid and gelatinous as it cools. I don't bother skimming off the fat, as I use it to start soups with a bit of extra flavour.
+- **Faster cooling.** To speed up cooling, set a smaller pot filled with ice and water in the stock, or use a cooling paddle.
 
 ## Equipment
 

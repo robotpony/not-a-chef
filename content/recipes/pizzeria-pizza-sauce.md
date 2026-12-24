@@ -13,7 +13,9 @@ Our pizza sauce continues to evolve. This version uses [[Passata|passata]] and i
 
 ## Mechanic
 
-Built on strained tomatoes rather than crushed, so the sauce is smooth without blending. **All quantities by weight**: this scales cleanly. The balsamic adds body and a mild acidity that a straight tomato sauce lacks.
+Built on strained tomatoes rather than crushed, so the sauce is smooth without blending.
+
+**All quantities by weight**: this scales cleanly. The balsamic adds body and a mild acidity that a straight tomato sauce lacks.
 
 ## Ingredients
 
@@ -40,6 +42,6 @@ Spread thin on pizza dough (about 100 ml per medium pizza). Keeps refrigerated f
 
 ## Notes
 
-- Garlic potency varies, even granulated. Start with the listed amounts and adjust the garlic, salt, and sugar up to taste.
-- See also [[Quick pizza sauce]] for a smaller-batch, paste-only version.
-- See also [[The Aldersons’ epic 12 days of pizza]], our family's 12-pizza Christmas marathon.
+- **Garlic strength.** Garlic potency varies, even granulated. Start with the listed amounts and adjust the garlic, salt, and sugar up to taste.
+- **See also.** [[Quick pizza sauce]] for a smaller-batch, paste-only version.
+- **See also.** [[The Aldersons’ epic 12 days of pizza]], our family's 12-pizza Christmas marathon.

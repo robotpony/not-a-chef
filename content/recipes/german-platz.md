@@ -44,7 +44,7 @@ Bake until golden and a skewer in the cake layer comes out clean, 25–35 minute
 
 ## Notes
 
-- Strawberries and rhubarb were the best fruit, as I remember it; blueberries were also quite good. The fruit amount is a guess, since the old recipe card didn't give one.
-- All-purpose flour works in place of cake flour, but the cake will be slightly chewier.
-- Parchment over the greased pan makes it much easier to get out.
-- The neighbours' house (and its two kitchens) turns up in [[The smells of India]].
+- **Fruit.** Strawberries and rhubarb were the best fruit, as I remember it; blueberries were also quite good. The fruit amount is a guess, since the old recipe card didn't give one.
+- **Flour.** All-purpose flour works in place of cake flour, but the cake will be slightly chewier.
+- **Parchment.** A sheet over the greased pan makes it much easier to get out.
+- **See also.** The neighbours' house (and its two kitchens) turns up in [[The smells of India]].
