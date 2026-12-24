@@ -34,6 +34,8 @@ Ideas:
 
 - Passive time (chill, rest, rise, marinate) as its own frontmatter field beside prep and cook. Needs `FORMAT.md`, Fugu's meta row, and the index.
 - Make-ahead and storage: an optional `## Make ahead` section in `FORMAT.md`, or a convention inside Notes.
+- Recipes that list better, for grocery lists and nutrition (`docs/FORMAT.md` › How a recipe gets used): a rough amount on ingredient lines that have none (Focaccia's "a generous amount" of olive oil), and a variation's ingredient changes written as a short list, not prose (2026-12-23).
+- A quicker poolish option in the pizza dough notes, once Bruce's short-ferment test has a result (December 2026 food log).
 - "Previously" on Food Log months: the same month in earlier years.
 - "Surprise me": a random recipe, from the recipe index.
 - Saved batches: the site keeps each copied ingredient set as an instance of the recipe, to track how it changes and how each batch turned out. Builds on the copy button below; needs storage, which Fugu defers on purpose (reader-side change tracking, `SPEC.md` §10).
