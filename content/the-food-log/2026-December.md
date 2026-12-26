@@ -25,6 +25,13 @@ Batch cooking for salads and soups to start the month: marinated chicken frozen 
 		- 16h
 	- rise/warm
 		- 2h
+	- Note: this cooked up (½ of it) reasonably well (needed to be lower-oven, will do next time)
+- breakfast wraps
+	- eggs, bacon, sausage, potatoes, cheese
+	- arugula, corn, avocado
+	- notes: 
+		- potatoes worked well (baked → mashed)
+		- eggs were extra nice (fluffy, just added water and a splash of cream, and S&P)
 
 
 ## Week of Sunday, December 20th
