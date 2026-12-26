@@ -48,4 +48,5 @@ A cold ferment of 24–48 hours develops flavour. The autolyse (30-minute rest b
 - **Less chewy.** Reducing gluten slightly (toward 12.5% total protein) gives a less chewy crumb.
 - **Shorter autolyse.** Autolyse can run 5 minutes shorter without significant difference.
 - **Poolish for flavour.** For more flavour, start with a [[Poolish|poolish]]: mix 200 g of the flour, 200 g of the water, and a pinch of the yeast, and leave it covered at room temperature overnight, until it just starts to sink. Then mix the dough with everything that's left.
+- **Source.** The ratios are influenced by [Jim Lahey's no-knead pizza dough](https://www.seriouseats.com/jim-laheys-no-knead-pizza-dough-recipe) (Serious Eats). It also reinforced the long rise, which I found by mistake after leaving a batch in the cupboard. [[No-knead pizza dough]] is the version without the kneading.
 - **See also.** [[The Aldersons’ epic 12 days of pizza]], our family's 12-pizza Christmas marathon.
